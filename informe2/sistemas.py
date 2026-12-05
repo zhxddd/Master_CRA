@@ -1,35 +1,30 @@
-"""
-VUESTRA ESPECIFICACIÓN: Biotem (dos versiones) y el Zonificador.
 
-Rellenad las partes marcadas con TODO a partir de vuestra especificación
-(Sección 1.1 del Informe 2). Cada elemento debe coincidir EXACTAMENTE con
-lo que figura en el informe. Mirad ejemplo_incendio.py para ver el formato.
-"""
 import numpy as np
 from motor_difuso import (VariableLinguistica, es, Y, O, NO, inferir_mamdani,
                           inferir_tsk, clasificar, mostrar_traza, procesar_csv)
 
-# ===========================================================================
-# BIOTEM
-# ===========================================================================
+REGIONES_LAT = ("tropical", "subtropical", "templada_calida", "templada_fria",
+                "boreal", "subpolar", "polar")
+FRONTERAS_LAT = (0, 13, 27.5, 43, 58.5, 63.75, 66, 90)
+ABT_NIVEL_MAR = (30, 24, 18, 12, 6, 3, 1.5, 0)
+# Anchura TOTAL del solapamiento: 25% de la franja vecina mas estrecha.
+_anchuras = np.diff(FRONTERAS_LAT)
+_semianchos = 0.125 * np.minimum(_anchuras[:-1], _anchuras[1:])
+_transiciones = [(0, 0)] + [(float(f-d), float(f+d))
+    for f, d in zip(FRONTERAS_LAT[1:-1], _semianchos)] + [(90, 90)]
 LATITUD = VariableLinguistica("latitud", (0, 90), {
-    "tropical": ("trapecio", [0, 0, 11.375, 14.625]),
-    "subtropical": ("trapecio", [11.375, 14.625, 25.5125, 29.0875]),
-    "templada_calida": ("trapecio", [25.5125, 29.0875, 40.2125, 43.7875]),
-    "templada_fria": ("trapecio", [40.2125, 43.7875, 55.40625, 57.19375]),
-    "boreal": ("trapecio", [55.40625, 57.19375, 62.978125, 63.921875]),
-    "subpolar": ("trapecio", [62.978125, 63.921875, 66.753125, 67.696875]),
-    "polar": ("trapecio", [66.753125, 67.696875, 90, 90]),
+    region: ("trapecio", [*_transiciones[i], *_transiciones[i+1]])
+    for i, region in enumerate(REGIONES_LAT)
 })
 
 ALTITUD = VariableLinguistica("altitud", (0, 8849), {
-    "a_nivel_del_mar": ("trapecio", [0, 0, 875, 1125]),
-    "en_torno_a_1000m": ("trapecio", [875, 1125, 1875, 2125]),
-    "en_torno_a_2000m": ("trapecio", [1875, 2125, 2875, 3125]),
-    "en_torno_a_3000m": ("trapecio", [2875, 3125, 3937.5, 4062.5]),
-    "en_torno_a_4000m": ("trapecio", [3937.5, 4062.5, 4468.75, 4531.25]),
-    "en_torno_a_4500m": ("trapecio", [4468.75, 4531.25, 4718.75, 4781.25]),
-    "4750_mas": ("trapecio", [4718.75, 4781.25, 8849, 8849]),
+    "a_nivel_del_mar": ("trapecio", [0, 0, 0, 1000]),
+    "en_torno_a_1000m": ("triangulo", [0, 1000, 2000]),
+    "en_torno_a_2000m": ("triangulo", [1000, 2000, 3000]),
+    "en_torno_a_3000m": ("triangulo", [2000, 3000, 4000]),
+    "en_torno_a_4000m": ("triangulo", [3000, 4000, 4500]),
+    "en_torno_a_4500m": ("triangulo", [4000, 4500, 4750]),
+    "4750_mas": ("trapecio", [4500, 4750, 8849, 8849]),
 })
 
 BIOTEMPERATURA = VariableLinguistica("biotemperatura", (0, 30), {
@@ -44,9 +39,6 @@ BIOTEMPERATURA = VariableLinguistica("biotemperatura", (0, 30), {
 })
 VARIABLES_BIOTEM = {"latitud": LATITUD, "altitud": ALTITUD}
 
-# Versión Mamdani, en dos formas: (antecedente, etiqueta de biotemperatura)
-# Base canónica: una regla por combinación de etiquetas, siempre con la forma
-#   (Y(es("latitud", "..."), es("altitud", "...")), "...")
 REGLAS_BIOTEM_CANONICA = [
     (Y(es("latitud", "tropical"), es("altitud", "a_nivel_del_mar")), "calida"),
     (Y(es("latitud", "tropical"), es("altitud", "en_torno_a_1000m")), "semicalida"),
@@ -105,8 +97,6 @@ REGLAS_BIOTEM_CANONICA = [
     (Y(es("latitud", "polar"), es("altitud", "4750_mas")), "fria_extrema"),
 ]
 
-# Base no canónica: reglas parciales y reglas con O / NO, por ejemplo
-#   (es("latitud", "..."), "...")   o   (Y(O(es(...), es(...)), NO(es(...))), "...")
 REGLAS_BIOTEM_NO_CANONICA = [
     (es("altitud", "en_torno_a_4500m"), "fria_extrema"),
     (es("altitud", "4750_mas"), "fria_extrema"),
@@ -144,22 +134,23 @@ REGLAS_BIOTEM_NO_CANONICA = [
     (Y(es("latitud", "boreal"), es("altitud", "a_nivel_del_mar")), "fria"),
     (Y(es("latitud", "subpolar"), es("altitud", "a_nivel_del_mar")), "muy_fria"),
 ]
-VARIABLES_BIOTEM = {"latitud": LATITUD, "altitud": ALTITUD}
+
 
 
 TIPO_BIOTEM_V2 = "tsk"
+def _consecuente_tsk(l0, l1, t0, t1):
+    """Recta por los dos extremos de Tabla 2, con gradiente de -6 °C/km."""
+    pendiente = (t1 - t0) / (l1 - l0)
+    return lambda e: t0 + pendiente * (e["latitud"] - l0) - 0.006 * e["altitud"]
+
+
 REGLAS_BIOTEM_V2 = [
-    (es("latitud", "tropical"), lambda e: 30 - 0.4615 * e["latitud"] - 0.006 * e["altitud"]),
-    (es("latitud", "subtropical"), lambda e: 29.379 - 0.4138 * e["latitud"] - 0.006 * e["altitud"]),
-    (es("latitud", "templada_calida"), lambda e: 29.379 - 0.4138 * e["latitud"] - 0.006 * e["altitud"]),
-    (es("latitud", "templada_fria"), lambda e: 27.273 - 0.3636 * e["latitud"] - 0.006 * e["altitud"]),
-    (es("latitud", "boreal"), lambda e: 39.429 - 0.5714 * e["latitud"] - 0.006 * e["altitud"]),
-    (es("latitud", "subpolar"), lambda e: 25.5 - 0.3529 * e["latitud"] - 0.006 * e["altitud"]),
-    (es("latitud", "polar"), lambda e: 6.136 - 0.0682 * e["latitud"] - 0.006 * e["altitud"]),
+    (es("latitud", region), _consecuente_tsk(
+        FRONTERAS_LAT[i], FRONTERAS_LAT[i+1], ABT_NIVEL_MAR[i], ABT_NIVEL_MAR[i+1]))
+    for i, region in enumerate(REGIONES_LAT)
 ]
 
-# Mecanismo de inferencia de la versión Mamdani (basta indicarlo si es el clásico)
-TRIPLA, IMPLICACION, DEFUZZIFICADOR = "zadeh", "mamdani", "centroide"   # lo dejamos pero no se usa
+TRIPLA, IMPLICACION, DEFUZZIFICADOR = "zadeh", "mamdani", "centroide"
 
 def biotem(latitud, altitud, version=1, traza=False):
     """Biotemperatura media anual inferida (°C).
@@ -185,9 +176,6 @@ def biotem(latitud, altitud, version=1, traza=False):
         mostrar_traza(t)
     return valor
 
-# ===========================================================================
-# ZONIFICADOR
-# ===========================================================================
 ABT = VariableLinguistica("abt", BIOTEMPERATURA.universo, BIOTEMPERATURA.etiquetas)
 APP = VariableLinguistica("app", (-1, 7), {
     "extremadamente_baja": ("trapecio", [-1, -1, -0.125, 0.125]),
@@ -251,7 +239,6 @@ NOMBRES_ZONAS = {
     37: "Selva muy húmeda tropical",
     38: "Selva pluvial tropical",
 }
-# Tabla C1: una regla por combinación de biotemperatura y precipitación.
 REGLAS_ZONIFICADOR = [
     (Y(es("abt", "fria_extrema"), es("app", "extremadamente_baja")), 1),
     (Y(es("abt", "fria_extrema"), es("app", "muy_baja")), 1),
@@ -331,33 +318,57 @@ def zonify(abt, app, traza=False):
     resultado.update({f"grado_{c:02d}": g for c, g in grados.items()})
     return resultado
 
-# ===========================================================================
-# Uso por lotes (ejemplos; ajustad nombres de columnas y archivos)
-# ===========================================================================
 if __name__ == "__main__":
     from pathlib import Path
-    # Verificación: comparad con vuestros cálculos a mano
     for v in (1, 2, 3):
         print(v, biotem(42.75, 971, v, traza=True))
-    #
-    # Estaciones: biotemperatura medida (de los datos mensuales) e inferida
+
     from datos import leer_estaciones, leer_mensuales, abt_app
-    ruta_estaciones = (
-    Path(__file__).resolve().parent / "ESTACIONES" / "LISTA-ESTACIONES.csv"
-    )   
-    est = leer_estaciones(ruta_estaciones)
-    print(est)
-    ruta = (
-        Path(__file__).resolve().parent
-        / "DATOS CLIMATICOS"
-        / "(7929)CONOCIMIENTOYRAZONAMIENTOA"
-        / "BU02_Valle_de_Valdelucio_01_01_2018_01_08_2024.csv"
-    )
-    abt, app, anios = abt_app(leer_mensuales(ruta))
-    print(abt, app, [biotem(42.75, 971, v) for v in (1, 2, 3)], zonify(abt, app))
-    #
-    # Cuadrícula: Biotem -> Zonificador, por lotes
     import pandas as pd
+    import re
+    base = Path(__file__).resolve().parent
+    ruta_estaciones = base / "ESTACIONES" / "LISTA-ESTACIONES.csv"
+    est = leer_estaciones(ruta_estaciones)
+    import unicodedata
+    def normalizar(texto):
+        texto = unicodedata.normalize("NFKD", str(texto))
+        return re.sub(r"[^a-z0-9]", "", texto.encode("ascii", "ignore").decode().lower())
+
+    columnas = {normalizar(c): c for c in est.columns}
+    def columna(*alternativas):
+        for nombre in alternativas:
+            if nombre in columnas:
+                return columnas[nombre]
+        raise ValueError(f"No se encuentra ninguna columna {alternativas} en {list(est.columns)}")
+
+    cod = columna("codigo", "codigoestacion", "codestacion", "cod", "estacion", "id", "indicativo", "idEstacion".lower())
+    lat = columna("latitud", "lat")
+    alt = columna("altitud", "alt", "altura", "elevacion", "altitudm")
+    climaticos = base / "DATOS CLIMATICOS"
+    archivos = {}
+    for ruta in sorted(climaticos.rglob("*.csv")):
+        clave = ruta.stem.split("_", 1)[0].strip().upper()
+        archivos.setdefault(clave, []).append(ruta)
+    filas = []
+    for _, estacion in est.iterrows():
+        fila = estacion.to_dict()
+        clave = str(estacion[cod]).strip().upper()
+        try:
+            la, al = float(estacion[lat]), float(estacion[alt])
+            for v in (1, 2, 3):
+                fila[f"abt_biotem_v{v}"] = biotem(la, al, v)
+            candidatos = archivos.get(clave, [])
+            if len(candidatos) != 1:
+                raise ValueError(f"{len(candidatos)} archivos climáticos para {clave}; se requiere uno")
+            abt, app, anios = abt_app(leer_mensuales(candidatos[0]))
+            fila.update(abt=abt, app=app, anios=anios)
+            fila.update(zonify(abt, app))
+            fila["error"] = ""
+        except Exception as exc:
+            fila["error"] = str(exc)
+            print(f"Estación {clave}: {exc}")
+        filas.append(fila)
+    pd.DataFrame(filas).to_csv("estaciones_zonas.csv", index=False)
     from datos import leer_cuadricula
     ruta2 = (
         Path(__file__).resolve().parent
@@ -368,8 +379,7 @@ if __name__ == "__main__":
     cua["abt"] = [biotem(la, al, 1) for la, al in zip(cua["latitud"], cua["altitud"])]
     res = pd.concat([cua, pd.DataFrame([zonify(a, p) for a, p in zip(cua["abt"], cua["app"])])], axis=1)
     res.to_csv("cuadricula_zonas.csv", index=False)
-    #
-    # Mapas (ver mapas.py)
+
     ruta3 = (
     Path(__file__).resolve().parent
     / "IGN"
