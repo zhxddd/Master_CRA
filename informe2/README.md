@@ -8,6 +8,11 @@ python sistemas.py
 
 El script procesa los datos de estación y de cuadrícula. Guarda `cuadricula_zonas.csv`, `mapa_zonas.png` y `mapa_margen.png` en el directorio de trabajo.
 
+Para ejecutar el otro script local de comprobación hay que ejecutar de la misma manera que antes:
+
+```powershell
+python verificar_biotem.py
+```
 ## Estructura de carpetas y archivos
 
 ```text
