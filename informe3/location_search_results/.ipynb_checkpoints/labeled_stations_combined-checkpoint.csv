@@ -1,0 +1,880 @@
+station_id,latitude,longitude,altitude,ABT,APP,PER,n_years,holdridge_zone,name,search_location,zone_name,zone_degree,zone_margin
+3918R,49.11,-125.92,11,9.7685,2923.0214,0.1969,14,16,Lennard Island,Tofino,Bosque pluvial templado frío,1.0,1.0
+79CS3,48.95,-125.53,40,9.7802,3285.0167,0.1754,24,16,Ucluelet Kennedy Camp,Tofino,Bosque pluvial templado frío,1.0,1.0
+71894,49.38,-126.54,6,9.7583,2550.2864,0.2255,22,16,Estevan Point CS,Tofino,Bosque pluvial templado frío,1.0,1.0
+DK4IK,49.38,-126.54,6,9.8861,2988.6375,0.1949,24,16,Estevan Point,Tofino,Bosque pluvial templado frío,1.0,1.0
+356D4,48.79,-125.22,26,10.0016,2705.9962,0.2178,26,16,Cape Beale Light,Tofino,Bosque pluvial templado frío,1.0,1.0
+GVQ4D,49.34,-124.98,74,10.0438,1942.2375,0.3047,24,15,Alberni Robertson Creek,Tofino,Bosque muy húmedo templado frío,0.6691214933216081,0.33824298664321617
+XV7X4,49.6,-126.62,16,10.2978,3000.85,0.2022,26,16,Nootka Lightstation,Tofino,Bosque pluvial templado frío,1.0,1.0
+83738,-22.4833,-44.4667,440,21.766,1550.2154,0.8274,13,28,Resende,Paraty,Selva húmeda subtropical,1.0,1.0
+80144,5.7167,-76.6167,53,26.6725,8330.1,0.1887,20,38,Quibdo / El Carano,Quibdo,Selva pluvial tropical,0.733335259020258,0.46667051804051596
+80110,6.2167,-75.6,1490,23.084,1763.825,0.7712,12,28,Medellin / Olaya Herrera,Quibdo,Selva húmeda subtropical,1.0,1.0
+80210,4.8167,-75.7333,1342,22.1402,2526.5909,0.5164,22,29,Pereira / Matecana,Quibdo,Selva muy húmeda subtropical,1.0,1.0
+80112,6.1333,-75.4333,2140,16.819,2116.2,0.4684,25,22,Rionegro / J. M. Cordova,Quibdo,Bosque muy húmedo templado cálido,0.8259039263918346,0.6518078527836693
+85406,-18.3333,-70.3333,58,18.9121,2.5682,433.9612,22,24,Arica,Arica,Desierto subtropical,1.0,1.0
+84782,-18.0667,-70.3,468,17.9258,18.5,57.1009,21,17,Tacna,Arica,Desierto templado cálido,0.5494666666666674,0.09893333333333487
+71917,79.99,-85.81,83,1.2215,81.0632,0.888,19,1,Eureka Airport,Eureka Nunavut,Desierto polar,1.0,1.0
+42027,34.0833,74.8333,1585,14.2147,700.6731,1.1955,26,20,Srinagar,Kargil,Bosque seco templado cálido,1.0,1.0
+71109,50.68,-127.37,22,8.5583,1789.508,0.2818,25,15,Port Hardy Airport,Port Hardy,Bosque muy húmedo templado frío,1.0,1.0
+2OFV8,50.53,-127.65,3,9.242,1979.8773,0.2751,22,15,Quatsino,Port Hardy,Bosque muy húmedo templado frío,0.5583559033595318,0.11671180671906356
+71485,50.94,-127.63,14,9.183,1064.8182,0.5082,22,15,Herbert Island,Port Hardy,Bosque muy húmedo templado frío,0.862428541157314,0.7248570823146281
+E0CQD,50.39,-127.46,21,9.7839,3179.9357,0.1813,14,16,Port Alice,Port Hardy,Bosque pluvial templado frío,1.0,1.0
+85418,-20.5333,-70.1833,52,18.312,2.0,539.5618,23,24,Iquique / Diego Arac,Iquique,Desierto subtropical,0.7080000000000007,0.41600000000000154
+71924,74.72,-94.97,68,0.7127,147.3435,0.285,23,1,Resolute Bay Airport,Resolute,Desierto polar,1.0,1.0
+71022,54.29,-130.44,35,8.1738,2121.7786,0.227,14,16,Prince Rupert,Prince Rupert,Bosque pluvial templado frío,0.8410964961770482,0.6821929923540964
+FG31E,54.17,-130.36,6,8.55,1201.7692,0.4193,13,15,Holland Rock,Prince Rupert,Bosque muy húmedo templado frío,1.0,1.0
+5PPU4,54.29,-130.88,21,8.8008,1182.705,0.4385,20,15,Triple Island,Prince Rupert,Bosque muy húmedo templado frío,1.0,1.0
+71476,54.58,-130.7,10,8.6766,1600.9812,0.3194,16,15,Grey Islet,Prince Rupert,Bosque muy húmedo templado frío,1.0,1.0
+80259,3.55,-76.3833,961,23.7141,892.0769,1.5665,26,27,Cali / Alfonso Bonillaaragon,Buenaventura,Bosque seco subtropical,0.6906000000000011,0.38120000000000215
+85442,-23.4333,-70.4333,135,16.4727,4.0455,239.9577,22,17,Antofagasta,Antofagasta,Desierto templado cálido,1.0,1.0
+71971,76.42,-82.9,44,0.8113,227.7571,0.2099,14,1,Grise Fiord,Grise Fiord,Desierto polar,1.0,1.0
+70371,57.05,-135.3667,6,7.5909,2157.8476,0.2073,21,16,Sitka Airport,Sitka,Bosque pluvial templado frío,0.9383719069623027,0.8767438139246053
+Q71W6,72.69,-77.96,65,1.3911,201.3312,0.4072,16,1,Pond Inlet,Pond Inlet,Desierto polar,0.7904,0.5808
+71095,72.69,-77.97,62,1.3058,166.495,0.4622,20,1,Pond Inlet Airport,Pond Inlet,Desierto polar,1.0,1.0
+70361,59.5,-139.6667,10,5.6107,3227.648,0.1024,25,10,Yakutat Airport,Yakutat,Bosque boreal pluvial,1.0,1.0
+83780,-23.6167,-46.65,803,20.6967,873.5,1.3963,10,27,Sao Paulo/Congonhas Aeroporto,Santos,Bosque seco subtropical,1.0,1.0
+83781,-23.5,-46.6167,792,20.7218,1612.5952,0.7572,21,28,Sao Paulo,Santos,Selva húmeda subtropical,1.0,1.0
+80342,1.4167,-77.2667,1826,19.1817,1253.84,0.9015,25,28,Pasto / Antonio Narin,Guapi,Selva húmeda subtropical,1.0,1.0
+84628,-12.0,-77.1167,12,19.4856,6.2115,184.8632,26,24,Lima-Callao / Aerop. Internacional Jorgechavez,Lima,Desierto subtropical,1.0,1.0
+71090,70.49,-68.52,26,1.1039,189.7059,0.3429,17,1,Clyde River Airport,Clyde River,Desierto polar,1.0,1.0
+55591,29.6667,91.1333,3650,9.5308,456.8462,1.2294,26,13,Lhasa,Lhasa,Estepa templada fría,1.0,1.0
+70381,58.35,-134.5667,6,6.2487,1737.9231,0.2119,26,15,Juneau International Airport,Juneau,Bosque muy húmedo templado frío,0.8316000000000004,0.6632000000000009
+80211,4.5,-75.7167,1204,22.5697,2149.7273,0.6187,11,29,Armenia / El Eden,Istmina,Selva muy húmeda subtropical,0.9166146431843494,0.8332292863686988
+71288,69.11,-105.14,19,1.8121,168.8182,0.6326,22,3,Cambridge Bay Gsn,Cambridge Bay,Tundra húmeda,1.0,1.0
+71925,69.11,-105.14,31,1.7867,129.316,0.8142,25,3,Cambridge Bay Airport,Cambridge Bay,Tundra húmeda,0.6958907718578234,0.3917815437156469
+70395,55.35,-131.7167,27,7.7647,4021.9571,0.1138,21,16,Ketchikan International Airport,Ketchikan,Bosque pluvial templado frío,0.5315907731694445,0.5315907731694445
+70398,55.0333,-131.5833,36,8.2431,2640.0,0.184,17,16,Annette Island Airport,Ketchikan,Bosque pluvial templado frío,1.0,1.0
+5NEY8,55.94,-129.99,7,6.872,1818.3643,0.2227,14,15,Stewart Airport,Ketchikan,Bosque muy húmedo templado frío,1.0,1.0
+83842,-25.4333,-49.2667,924,17.956,1635.5944,0.647,18,21,Curitiba,Antonina,Bosque húmedo templado cálido,0.5293333333333337,0.05866666666666731
+62414,23.9667,32.7833,200,25.5937,2.0714,728.1129,21,31,Asswan,Aswan,Desierto tropical,1.0,1.0
+71938,67.82,-115.14,23,2.6247,231.508,0.6681,25,3,Kugluktuk Airport,Kugluktuk,Tundra húmeda,0.9434641868443872,0.8869283736887743
+55228,32.5,80.0833,4279,5.1629,88.825,3.4253,20,6,Shiquanhe,Shiquanhe,Desierto boreal,1.0,1.0
+70277,60.1167,-149.45,9,5.2433,1614.82,0.1913,10,10,Seward,Whittier Alaska,Bosque boreal pluvial,1.0,1.0
+70273,61.1667,-150.0333,44,5.7224,460.0385,0.733,26,8,Anchorage Ted Stevens Airport,Whittier Alaska,Bosque boreal húmedo,0.8701333333333329,0.7402666666666657
+70274,61.6,-149.1,76,5.6921,326.8789,1.0262,19,8,Palmer Municipal Airport,Whittier Alaska,Bosque boreal húmedo,0.9105333333333334,0.8210666666666668
+78767,10.0,-83.05,5,25.8638,3604.65,0.4228,20,36,Puerto Limon,Bocas del Toro,Selva húmeda tropical,1.0,1.0
+62600,21.8167,31.4833,183,26.1458,1.0,1540.774,18,31,Wadi Halfa,Wadi Halfa,Desierto tropical,1.0,1.0
+ROGZ7,64.32,-96.0,51,2.9382,242.6917,0.7134,12,3,Baker Lake,Baker Lake,Tundra húmeda,0.6647999999999996,0.3295999999999992
+71926,64.3,-96.08,19,2.7873,243.2524,0.6752,21,3,Baker Lake Airport,Baker Lake,Tundra húmeda,0.6578962230220773,0.3157924460441546
+70350,57.75,-152.4833,22,5.9722,1833.95,0.1919,18,10,Kodiak Airport,Kodiak,Bosque boreal pluvial,0.5370666666666667,0.07413333333333344
+62721,15.6,32.55,382,28.6339,119.75,14.091,16,31,Khartoum,Khartoum,Desierto tropical,0.7476097557036274,0.49521951140725484
+71083,62.81,-92.11,32,2.6807,309.4474,0.5105,19,4,Rankin Inlet Airport,Rankin Inlet,Tundra muy húmeda,1.0,1.0
+56029,33.0167,97.0167,3682,5.4878,504.1154,0.6415,26,9,Yushu,Yushu Qinghai,Bosque boreal muy húmedo,0.5473037295616976,0.09460745912339519
+70296,60.5,-145.4833,13,5.371,2133.9217,0.1483,23,10,Merle K. Smith Airport,Valdez,Bosque boreal pluvial,0.8740289612676229,0.8740289612676229
+70271,62.15,-145.45,481,4.7206,350.1867,0.7944,15,8,Gulkana Airport,Valdez,Bosque boreal húmedo,1.0,1.0
+83897,-27.5833,-48.5667,2,21.1744,1881.5,0.6632,14,28,Florianopolis,Blumenau,Selva húmeda subtropical,0.852466842376824,0.704933684753648
+78762,10.0,-84.2167,920,22.6328,1847.0882,0.7221,17,28,Juan Santamaria,Limon Costa Rica,Selva húmeda subtropical,0.9589889685799626,0.9179779371599253
+62680,17.7,33.9667,347,28.2147,49.5294,33.5698,17,31,Atbara,Atbara,Desierto tropical,1.0,1.0
+71321,63.75,-68.54,34,1.9022,343.7895,0.3261,19,4,Iqaluit,Iqaluit,Tundra muy húmeda,1.0,1.0
+71909,63.75,-68.55,22,1.87,391.6067,0.2814,15,4,Iqaluit Ua,Iqaluit,Tundra muy húmeda,1.0,1.0
+52818,36.4167,94.9,2809,8.1389,61.8444,7.7553,18,11,Golmud,Golmud,Desierto templado frío,1.0,1.0
+01317,60.3833,5.3333,12,8.6574,2516.0,0.2028,26,16,Bergen / Florida,Bergen,Bosque pluvial templado frío,1.0,1.0
+61442,18.1,-15.95,2,25.9763,104.6368,14.6295,19,31,Nouakchott,Nouakchott,Desierto tropical,1.0,1.0
+71364,68.32,-133.52,103,3.6893,239.5905,0.9074,21,7,Inuvik,Inuvik,Matorral boreal seco,0.7454295596404048,0.4908591192808096
+71683,68.75,-133.5,85,3.1625,199.4333,0.9345,12,7,Trail Valley,Inuvik,Matorral boreal seco,0.9333333333333336,0.8666666666666671
+52866,36.6167,101.7667,2262,7.7106,442.9154,1.0259,26,13,Xining,Xining,Estepa templada fría,1.0,1.0
+52787,37.2,102.8667,3044,4.2801,588.6611,0.4285,18,9,Wushaoling,Xining,Bosque boreal muy húmedo,1.0,1.0
+52955,35.5833,100.75,3201,5.5956,461.8765,0.7139,17,8,Mangqu / Guinan,Xining,Bosque boreal húmedo,0.9576838011747775,0.9153676023495549
+01210,62.5667,6.1167,2,10.4567,748.98,0.8227,10,14,Alesund / Vigra,Alesund,Bosque húmedo templado frío,1.0,1.0
+01203,62.0333,4.9833,41,27.3383,2596.4,0.6205,10,36,Krakenes,Alesund,Selva húmeda tropical,1.0,1.0
+83746,-22.8167,-43.25,6,24.7848,775.3636,1.8837,11,34,Galeao,Nova Friburgo,Bosque muy seco tropical,1.0,1.0
+51709,39.4667,75.9833,1291,13.7115,92.3269,8.7517,26,17,Kashi,Kashgar,Desierto templado cálido,1.0,1.0
+64700,12.1333,15.0333,295,27.8913,618.6818,2.6567,22,34,Ndjamena,Ndjamena,Bosque muy seco tropical,1.0,1.0
+FY8BZ,62.45,-114.38,200,5.8261,388.0533,0.8848,15,8,Yellowknife-Henderson,Yellowknife,Bosque boreal húmedo,0.7318666666666663,0.4637333333333326
+71936,62.46,-114.44,206,5.0231,252.1955,1.1737,22,8,Yellowknife Airport,Yellowknife,Bosque boreal húmedo,0.5504577542712417,0.10091550854248332
+71162,61.92,-113.73,165,4.3853,142.8154,1.8095,13,7,Inner Whalebacks,Yellowknife,Matorral boreal seco,1.0,1.0
+51463,43.7833,87.6167,919,10.7689,303.4423,2.0914,26,13,Urumqi,Urumqi,Estepa templada fría,1.0,1.0
+04082,64.3,-15.2167,17,5.3786,1559.8,0.2032,16,10,Akurnes,Hofn,Bosque boreal pluvial,1.0,1.0
+94791,-30.3,153.1,5,18.909,1672.5833,0.6662,12,28,Coffs Harbour Airport,Dorrigo,Selva húmeda subtropical,1.0,1.0
+42515,25.25,91.7333,1312,18.2936,10600.2059,0.1017,17,30,Cherrapunji,Cherrapunji,Selva pluvial subtropical,0.6957333333333343,0.3914666666666686
+41891,24.9,91.8833,34,24.7442,4383.8462,0.3326,13,37,Sylhet,Cherrapunji,Selva muy húmeda tropical,0.9961333333333329,0.9922666666666657
+42410,26.1,91.5833,47,25.1532,1603.9423,0.9241,26,35,Gauhati,Cherrapunji,Bosque seco tropical,1.0,1.0
+42619,24.75,92.8,21,25.8083,3054.0,0.498,14,36,Silchar,Cherrapunji,Selva húmeda tropical,1.0,1.0
+61024,16.9667,7.9833,501,27.6852,176.9167,9.2218,18,32,Agadez,Agadez,Matorral xerófilo tropical,1.0,1.0
+70026,71.2833,-156.7667,13,1.2043,166.048,0.4274,25,1,Post Rogers Memorial Airport,Utqiagvik,Desierto polar,1.0,1.0
+52203,42.8167,93.5167,739,12.7487,43.3462,17.3321,26,17,Hami,Hami,Desierto templado cálido,0.999133333333333,0.998266666666666
+94589,-29.4,153.4,29,20.0948,1442.7,0.8208,24,28,Yamba,Coffs Harbour,Selva húmeda subtropical,1.0,1.0
+61052,13.4833,2.1667,223,28.7237,525.62,3.2204,25,34,Niamey-Aero,Niamey,Bosque muy seco tropical,0.7883683072000522,0.5767366144001045
+61036,14.2,1.45,209,28.9329,486.9474,3.5014,19,33,Tillabery,Niamey,Floresta espinosa tropical,0.6526486156379816,0.3052972312759632
+61053,13.0333,3.3,223,28.4182,637.5909,2.6266,11,34,Dosso / Kountoudèye,Niamey,Bosque muy seco tropical,1.0,1.0
+52418,40.15,94.6833,1140,12.0753,46.9583,15.1539,24,17,Dunhuang,Dunhuang,Desierto templado cálido,0.5502000000000002,0.10040000000000049
+03100,56.5,-6.8833,12,9.739,1240.92,0.4625,25,15,Tiree,Fort William,Bosque muy húmedo templado frío,1.0,1.0
+60680,22.7833,5.5167,1378,22.9154,60.25,22.4133,26,24,Tamanrasset,Tamanrasset,Desierto subtropical,1.0,1.0
+70133,66.8833,-162.6,3,3.434,317.4231,0.6375,26,8,Wien Memorial Airport,Kotzebue,Bosque boreal húmedo,1.0,1.0
+51573,42.9333,89.2,37,16.4806,14.1167,68.798,18,17,Turpan,Turpan,Desierto templado cálido,1.0,1.0
+51379,44.0167,89.5667,794,10.0956,296.9765,2.0033,17,13,Qitai,Turpan,Estepa templada fría,1.0,1.0
+60630,27.2,2.4667,293,24.6862,11.5192,126.2896,26,31,In Salah,Ain Salah,Desierto tropical,0.9574666666666664,0.9149333333333327
+70200,64.5167,-165.4333,11,3.4244,462.0769,0.4367,26,8,Nome Airport,Nome,Bosque boreal húmedo,0.9551805053096158,0.9103610106192317
+44292,47.9167,106.8667,1307,6.5901,272.0962,1.4273,26,13,Ulaan-Baator,Ulaanbaatar,Estepa templada fría,0.9887548546739531,0.9775097093479062
+44294,47.3,107.4833,1429,6.0399,240.3478,1.4809,23,12,Maanti,Ulaanbaatar,Matorral templado frío,0.5532000000000004,0.10640000000000072
+44241,48.9167,106.0667,811,7.3202,293.3654,1.4704,26,13,Baruunkharaa,Ulaanbaatar,Estepa templada fría,1.0,1.0
+03026,58.2167,-6.3167,9,9.0862,1214.3885,0.4409,26,15,Stornoway,Mallaig,Bosque muy húmedo templado frío,1.0,1.0
+40438,24.7167,46.7333,635,24.9701,83.2333,17.6791,12,31,Riyadh,Riyadh,Desierto tropical,1.0,1.0
+40437,24.9333,46.7167,614,24.546,95.913,15.0813,23,31,King Khaled International Airport,Riyadh,Desierto tropical,0.8639999999999995,0.7279999999999991
+70261,64.8,-147.8667,132,5.6163,311.3269,1.0631,26,8,Fairbanks Airport,Fairbanks,Bosque boreal húmedo,1.0,1.0
+70267,64.0,-145.7167,389,5.1812,248.2792,1.2298,24,7,Allen Army Airfield,Fairbanks,Matorral boreal seco,0.539858769878717,0.0797175397574339
+44373,43.5833,104.4167,1465,9.1997,140.4808,3.8592,26,12,Dalanzadgad,Dalanzadgad,Matorral templado frío,1.0,1.0
+44347,44.4167,105.3167,1297,9.0277,100.82,5.2767,25,11,Tsogt-Ovoo,Dalanzadgad,Desierto templado frío,1.0,1.0
+42314,27.4833,95.0167,110,23.9217,2412.1739,0.5844,23,29,Dibrugarh / Mohanbari,Pasighat,Selva muy húmeda subtropical,0.5521999999999991,0.10439999999999827
+41194,25.25,55.3333,8,26.9955,85.7364,18.555,11,31,Dubai International Airport,Dubai,Desierto tropical,1.0,1.0
+41196,25.3333,55.5167,35,26.2125,90.9,16.9934,10,31,Sharjah International Airport,Dubai,Desierto tropical,1.0,1.0
+41217,24.4333,54.65,16,26.6534,48.0682,32.6762,22,31,Abu Dhabi International Airport,Dubai,Desierto tropical,1.0,1.0
+41242,25.6156,56.2472,20,26.6736,109.5167,14.3528,12,31,Diba  / Gharb?yah,Dubai,Desierto tropical,1.0,1.0
+41244,24.2333,55.7833,299,26.5542,85.6857,18.2625,14,31,Buraimi,Dubai,Desierto tropical,1.0,1.0
+20107,78.0667,14.25,49,1.4563,573.8524,0.1496,21,1,Barencburg,Longyearbyen Svalbard,Desierto polar,0.6165333333333335,0.23306666666666703
+01007,78.9167,11.9333,0,1.421,493.3348,0.1697,23,1,New Alesund,Longyearbyen Svalbard,Desierto polar,0.5774441431197683,0.2881108097864349
+44277,46.4,96.25,2182,5.2401,174.6154,1.7684,26,7,Altai,Altai Mongolia,Matorral boreal seco,1.0,1.0
+44275,46.8333,98.0833,2255,4.3619,132.9038,1.9341,26,7,Bayanbulag,Altai Mongolia,Matorral boreal seco,0.8538170400440018,0.7076340800880037
+93615,-42.7167,170.9833,45,12.0924,2854.9545,0.2496,22,22,Hokitika Aerodrome Aws,Hokitika,Bosque muy húmedo templado cálido,0.5615999999999998,0.12319999999999948
+41256,23.5833,58.2833,8,27.1754,77.9682,20.5397,22,31,"Seeb, International Airport",Muscat,Desierto tropical,1.0,1.0
+41257,23.3089,57.9481,414,26.9633,112.8867,14.0756,15,31,Samail / ?ayl,Muscat,Desierto tropical,1.0,1.0
+41265,22.7406,58.5053,469,26.9328,169.3176,9.3738,17,32,Ibra / Mu?ayb,Muscat,Matorral xerófilo tropical,1.0,1.0
+41253,23.4092,57.4286,322,26.9113,134.65,11.7778,14,32,Rustaq / D??iz,Muscat,Matorral xerófilo tropical,0.9291445398088894,0.8582890796177789
+41255,22.8592,57.5464,460,26.9387,94.3857,16.8193,14,31,Nizwa  / Jill ar Raddah,Muscat,Desierto tropical,1.0,1.0
+41263,22.9933,57.3158,589,26.8785,106.7333,14.8402,12,31,Bahla / Bahl?’,Muscat,Desierto tropical,1.0,1.0
+44218,48.0167,91.5667,1406,7.7423,127.1538,3.5882,26,12,Hovd,Khovd,Matorral templado frío,0.5985859312991121,0.19717186259822417
+44215,49.0167,91.7167,1590,6.1895,129.7826,2.8104,23,12,Omno-Gobi,Khovd,Matorral templado frío,0.7166755150803195,0.433351030160639
+01026,69.65,18.9333,103,4.567,1122.6667,0.2397,24,10,Tromso,Tromso,Bosque boreal pluvial,1.0,1.0
+01025,69.6833,18.9167,1,4.4649,1068.6667,0.2462,24,10,Tromso Airport,Tromso,Bosque boreal pluvial,0.8832478790845979,0.7664957581691958
+44214,48.9333,89.9333,1716,6.3663,107.0,3.5063,26,11,Uigi,Olgii,Desierto templado frío,0.9883999999999998,0.9767999999999997
+36259,50.0,88.6667,1758,4.9564,128.5423,2.2723,26,7,Kos-Agac,Olgii,Matorral boreal seco,0.66126038756144,0.32252077512287997
+41992,21.4333,91.9667,2,25.9618,3538.1833,0.4324,12,36,Cox's Bazar,Coxs Bazar,Selva húmeda tropical,1.0,1.0
+41978,22.2667,91.8167,4,25.9314,3045.2077,0.5018,13,36,Chittagong Patenga,Coxs Bazar,Selva húmeda tropical,1.0,1.0
+72274,32.1333,-110.95,805,21.4583,259.8462,4.8665,26,26,Tucson International Airport,Tucson,Floresta espinosa subtropical,0.7229194649980935,0.4458389299961869
+02080,68.45,22.5,327,3.9982,513.3,0.459,14,9,Karesuando,Kiruna,Bosque boreal muy húmedo,0.6514966626444796,0.30299332528895917
+02801,69.05,20.7833,478,3.3881,521.3077,0.383,26,9,Kilpisjarvi,Kiruna,Bosque boreal muy húmedo,0.7408282983966732,0.4816565967933464
+35188,51.1333,71.3667,348,8.375,357.8462,1.3792,26,13,Akmola,Astana,Estepa templada fría,1.0,1.0
+47827,31.55,130.55,4,19.0234,2477.6923,0.4525,26,29,Kagoshima,Yakushima,Selva muy húmeda subtropical,1.0,1.0
+41943,23.0333,91.4167,6,24.9621,2853.1818,0.5156,11,36,Feni,Chittagong,Selva húmeda tropical,1.0,1.0
+72387,36.6333,-116.0333,1010,18.2896,110.95,9.7143,16,24,Desert Rock Airport,Death Valley,Desierto subtropical,0.6930666666666667,0.38613333333333344
+72386,36.1167,-115.2667,663,20.6144,97.3269,12.4817,26,24,McCarran International Airport,Death Valley,Desierto subtropical,1.0,1.0
+35394,49.8,73.15,553,7.9516,407.9808,1.1486,26,13,Karaganda,Karaganda,Estepa templada fría,1.0,1.0
+93845,-46.4167,168.3333,0,10.3462,1090.5792,0.5591,24,15,Invercargill Airport Aws,Te Anau,Bosque muy húmedo templado frío,1.0,1.0
+47893,33.55,133.5333,2,17.5741,2690.3333,0.3849,18,22,Kochi,Kochi Japan,Bosque muy húmedo templado cálido,0.7839333333333324,0.5678666666666647
+47887,33.8333,132.7833,32,17.0176,1434.9615,0.6989,26,21,Matsuyama,Kochi Japan,Bosque húmedo templado cálido,1.0,1.0
+47891,34.3167,134.05,9,16.9891,1128.8077,0.8869,26,21,Takamatsu,Kochi Japan,Bosque húmedo templado cálido,1.0,1.0
+48062,20.1333,92.8833,4,25.866,4482.85,0.34,12,37,Sittwe,Sittwe,Selva muy húmeda tropical,1.0,1.0
+94326,-23.8,133.9,545,21.3861,317.675,3.9672,24,26,Alice Springs Airport,Alice Springs,Floresta espinosa subtropical,1.0,1.0
+02812,66.5333,24.65,91,5.1393,551.9048,0.5488,21,9,Ylitornio Meltosjarvi / Meltosjärvi,Rovaniemi,Bosque boreal muy húmedo,1.0,1.0
+36096,51.7167,94.5,629,7.5465,232.3692,1.9138,26,12,Kyzyl,Kyzyl,Matorral templado frío,0.9220369574541745,0.8440739149083489
+85864,-45.5833,-72.1167,310,8.3026,1002.6538,0.488,26,15,Coyhaique,Puerto Aysen,Bosque muy húmedo templado frío,0.5152942114729377,0.030588422945875493
+85874,-45.9167,-71.6833,520,6.8149,496.8421,0.8083,19,13,Balmaceda,Puerto Aysen,Estepa templada fría,0.536562676557022,0.07312535311404389
+47184,33.5167,126.5333,22,16.4878,1473.6154,0.6593,26,21,Cheju,Seogwipo,Bosque húmedo templado cálido,1.0,1.0
+48008,25.3667,97.4,145,24.7227,2353.0364,0.6192,11,36,Myitkyina,Myitkyina,Selva húmeda tropical,0.9817999999999998,0.9635999999999996
+56739,25.1167,98.4833,1649,15.7426,1432.4615,0.6476,26,21,Tengchong,Myitkyina,Bosque húmedo templado cálido,1.0,1.0
+94476,-27.6,135.4,118,22.4399,164.0316,8.0618,19,25,Oodnadatta,Oodnadatta,Matorral xerófilo subtropical,1.0,1.0
+02836,67.3667,26.65,179,4.7288,549.9615,0.5067,26,9,Sodankyla,Sodankyla,Bosque boreal muy húmedo,1.0,1.0
+30710,52.2667,104.3167,513,6.6071,476.5115,0.8171,26,13,Irkutsk,Irkutsk,Estepa templada fría,0.7776682508762205,0.555336501752441
+30727,52.0333,105.4,461,5.4567,264.86,1.2141,10,8,Bolsoje-Goloustnoj,Irkutsk,Bosque boreal húmedo,0.8332075395007879,0.6664150790015757
+30815,51.5333,103.6,1442,4.0171,1366.3333,0.1733,21,10,Hamar-Daban,Irkutsk,Bosque boreal pluvial,1.0,1.0
+30822,51.7167,105.85,469,5.3986,552.4722,0.5758,18,9,Babuskin,Irkutsk,Bosque boreal muy húmedo,1.0,1.0
+30627,53.1,105.5333,761,5.658,343.9522,0.9694,23,8,Bajandaj,Irkutsk,Bosque boreal húmedo,0.9559999999999995,0.911999999999999
+30811,51.7333,102.5333,722,5.8122,407.9077,0.8397,13,8,Tunka,Irkutsk,Bosque boreal húmedo,0.7504000000000003,0.5008000000000006
+85799,-41.4167,-73.0833,85,10.0783,1467.04,0.4048,25,15,Puerto Montt,Puerto Montt,Bosque muy húmedo templado frío,1.0,1.0
+85782,-40.6,-73.05,65,11.1013,1141.0,0.5734,19,15,Osorno,Puerto Montt,Bosque muy húmedo templado frío,1.0,1.0
+02805,69.75,27.0333,107,4.0593,421.4615,0.5676,26,8,Kevo,Utsjoki,Bosque boreal húmedo,1.0,1.0
+01065,69.4667,25.5,129,4.0873,459.3158,0.5244,19,8,Karasjok,Utsjoki,Bosque boreal húmedo,0.9897667328856627,0.9795334657713255
+29638,54.9056,82.9569,131,6.9769,452.0692,0.9095,13,13,Elitnyy / Ogrtsovo,Novosibirsk,Estepa templada fría,1.0,1.0
+85766,-39.6167,-73.0833,19,11.3689,1577.8947,0.4246,19,15,Valdivia,Valdivia,Bosque muy húmedo templado frío,0.9207333333333333,0.8414666666666666
+85743,-38.75,-72.6333,114,11.245,1065.4,0.622,20,15,Temuco,Valdivia,Bosque muy húmedo templado frío,0.8655807440468006,0.7311614880936013
+95482,-25.9,139.3,47,23.6179,162.3462,8.5731,13,25,Birdsville,Birdsville,Matorral xerófilo subtropical,0.7547333333333341,0.5094666666666683
+22113,68.9667,33.05,51,4.3699,552.6923,0.4659,26,9,Murmansk,Murmansk,Bosque boreal muy húmedo,1.0,1.0
+22019,69.0833,33.45,20,3.9292,565.1917,0.4097,12,9,Severomorsk,Murmansk,Bosque boreal muy húmedo,1.0,1.0
+22028,69.2,35.1167,29,4.0436,501.9636,0.4747,22,9,Teriberka,Murmansk,Bosque boreal muy húmedo,0.5226186229437584,0.045237245887516764
+22003,69.95,32.0333,8,3.8006,534.1923,0.4193,13,9,Vaida Guba Bay,Murmansk,Bosque boreal muy húmedo,0.8817243432728059,0.7634486865456118
+87803,-42.9333,-71.15,789,8.8061,450.4808,1.152,26,13,Esquel Aerodrome,Chaiten,Estepa templada fría,1.0,1.0
+22550,64.5,40.7333,13,5.5635,632.7308,0.5182,26,9,Arhangel'Sk,Arkhangelsk,Bosque boreal muy húmedo,1.0,1.0
+22641,63.9,38.1167,8,5.9295,637.4462,0.5482,26,9,Onega,Arkhangelsk,Bosque boreal muy húmedo,0.594,0.188
+87852,-46.5167,-71.0167,429,9.097,148.1364,3.6189,22,12,Perito Moreno Aerodrome,Coyhaique,Matorral templado frío,1.0,1.0
+48112,9.9667,98.5833,46,26.5455,4086.2727,0.3828,11,37,Victoria Point,Ranong,Selva muy húmeda tropical,0.6231419458094685,0.24628389161893693
+48517,10.4833,99.1833,3,27.342,2021.4,0.7971,25,36,Chumphon,Ranong,Selva húmeda tropical,0.5614193371738558,0.12283867434771167
+48565,8.1167,98.3167,6,28.2235,2829.2059,0.5879,17,36,Phuket Airport,Phuket,Selva húmeda tropical,1.0,1.0
+20674,73.5,80.4,47,1.4821,383.1923,0.2279,26,1,Ostrov Dikson,Dikson,Desierto polar,0.5477333333333334,0.09546666666666681
+21824,71.5833,128.9167,8,2.0307,305.0316,0.3923,19,4,Tiksi,Tiksi,Tundra muy húmeda,1.0,1.0
+21921,70.6833,127.4,39,3.192,353.8609,0.5316,23,8,Kjusjur,Tiksi,Bosque boreal húmedo,1.0,1.0
+96413,1.4833,110.3333,27,26.6824,4335.0,0.3627,26,37,Kuching,Kuching,Selva muy húmeda tropical,0.9641279737884396,0.9282559475768792
+24959,62.0167,129.7167,103,5.6939,232.6923,1.442,26,7,Jakutsk,Yakutsk,Matorral boreal seco,0.9081333333333331,0.8162666666666663
+96421,2.3333,111.8333,8,26.6606,3667.5,0.4284,26,36,Sibu,Sibu,Selva húmeda tropical,1.0,1.0
+24266,67.55,133.3833,137,4.304,185.98,1.3638,25,7,Verhojansk,Verkhoyansk,Matorral boreal seco,1.0,1.0
+96441,3.2,113.0333,2,26.9244,3983.5,0.3983,26,36,Bintulu,Bintulu,Selva húmeda tropical,0.5238537003253363,0.04770740065067258
+24688,63.25,143.15,745,3.866,236.9308,0.9616,26,7,Ojmjakon,Oymyakon,Matorral boreal seco,0.8098493595052916,0.6196987190105832
+96449,4.3333,113.9833,17,27.2061,2910.0769,0.5509,26,36,Miri,Miri,Selva húmeda tropical,1.0,1.0
+96315,4.9333,114.9333,22,27.6479,3230.875,0.5043,24,36,Brunei Airport,Miri,Selva húmeda tropical,1.0,1.0
+25563,64.7833,177.5667,62,2.9904,381.9615,0.4614,26,4,Anadyr,Anadyr,Tundra muy húmeda,0.5255999999999995,0.05119999999999908
+96491,5.9,118.0667,12,27.6513,3285.9038,0.4959,26,36,Sandakan,Sandakan,Selva húmeda tropical,1.0,1.0
+25042,69.8333,168.6667,16,1.5096,111.8077,0.7957,13,2,Ajon Island,Pevek,Tundra seca,0.5256000000000002,0.0512000000000003
+96481,4.2667,117.8833,18,26.9067,1996.3077,0.7943,26,35,Tawau,Tawau,Bosque seco tropical,0.5106635721072639,0.02132714421452775
+96509,3.3333,117.5667,6,27.5784,4008.8864,0.4054,22,37,Tarakan / Juwata,Tawau,Selva muy húmeda tropical,0.5128061454062625,0.025612290812524918
+25913,59.55,150.7833,118,3.7275,620.77,0.3539,20,9,Magadan,Magadan,Bosque boreal muy húmedo,1.0,1.0
+25916,58.8333,151.35,64,2.8325,515.67,0.3237,10,5,Yamsk-In-Magadan / Bogurchan,Magadan,Tundra pluvial,0.6780800871817991,0.35616017436359826
+31092,59.8,148.8333,19,4.1201,772.3583,0.3144,12,9,Talon,Magadan,Bosque boreal muy húmedo,1.0,1.0
+96525,2.85,117.3333,50,27.5906,2972.6875,0.547,16,36,Tanjung Selor,Tarakan,Selva húmeda tropical,1.0,1.0
+96529,2.1167,117.45,26,26.9894,2431.0667,0.6542,15,36,Tanjung Redep / Berau,Tarakan,Selva húmeda tropical,1.0,1.0
+96581,-0.15,109.4,3,26.9576,3286.613,0.4834,23,36,Pontianak / Supadio,Pontianak,Selva húmeda tropical,1.0,1.0
+96163,-0.8833,100.35,3,26.7317,4241.4,0.3714,25,37,Padang / Tabing,Padang,Selva muy húmeda tropical,0.83816219092515,0.6763243818503
+96253,-3.8833,102.3333,16,26.995,3269.8,0.4865,20,36,Bengkulu / Padangkemiling,Bengkulu,Selva húmeda tropical,1.0,1.0
+96015,4.25,96.1167,90,26.7465,3906.4833,0.4035,12,36,Meulaboh / Cut Nyak Dhien,Meulaboh,Selva húmeda tropical,0.6365182129524669,0.2730364259049338
+96073,1.55,98.8833,3,26.469,4618.464,0.3377,25,37,Sibolga / Pinangsori,Sibolga,Selva muy húmeda tropical,1.0,1.0
+96075,1.5,97.6333,6,26.4052,3116.8188,0.4992,16,36,Gunung Sitoli / Binaka,Sibolga,Selva húmeda tropical,1.0,1.0
+97530,-0.8833,134.05,3,27.7702,2725.1357,0.6005,14,36,Manokwari / Rendani,Manokwari,Selva húmeda tropical,1.0,1.0
+97690,-2.5667,140.4833,99,27.3385,1889.9048,0.8525,21,35,Jayapura / Sentani,Jayapura,Bosque seco tropical,0.826745745869756,0.653491491739512
+91683,-18.05,178.5667,5,25.1067,3043.4,0.4861,25,36,Nausori,Suva,Selva húmeda tropical,1.0,1.0
+91680,-17.75,177.45,13,25.6522,2167.8269,0.6973,26,36,Nandi,Suva,Selva húmeda tropical,0.9649982509705559,0.9299965019411118
+91765,-14.3333,-170.7167,3,27.9237,3382.2692,0.4865,26,36,Pago Pago / Int. Airport,Apia,Selva húmeda tropical,1.0,1.0
+91348,6.9833,158.2,2,27.6382,4857.4917,0.3353,24,37,"Pohnpei Island, Pohnpei Int. Airp.",Pohnpei,Selva muy húmeda tropical,1.0,1.0
+91334,7.4667,151.85,3,28.1731,3694.0769,0.4494,26,36,"Weno Island, Chuuk Int. Airp.",Chuuk,Selva húmeda tropical,0.9591444025108231,0.9182888050216462
+91408,7.3667,134.5333,54,27.784,3786.7917,0.4324,24,36,"Babelthuap Island, Babelthuap/Koror Airport",Koror,Selva húmeda tropical,0.8160957396071424,0.6321914792142849
+91285,19.7167,-155.05,12,23.6894,2851.4231,0.4896,26,29,Hilo International Airport,Hilo,Selva muy húmeda subtropical,0.7070666666666673,0.4141333333333345
+91165,21.9833,-159.3333,45,24.6045,847.7385,1.7104,26,34,Lihue Airport,Hanalei,Bosque muy seco tropical,0.903000000000001,0.806000000000002
+67095,-18.1167,49.4,5,24.3678,3267.5182,0.4395,22,36,Tamatave,Toamasina,Selva húmeda tropical,0.7451999999999993,0.49039999999999867
+61980,-20.8833,55.5167,21,24.3939,1538.4231,0.9344,26,35,Saint-Denis / Gillot,Saint Benoit Reunion,Bosque seco tropical,0.7625999999999991,0.5251999999999981
+64500,0.45,9.4167,12,26.7639,2820.4,0.5592,15,36,Libreville,Libreville,Selva húmeda tropical,1.0,1.0
+64501,-0.7,8.75,3,26.6848,1792.1818,0.8774,11,35,Port-Gentil,Libreville,Bosque seco tropical,1.0,1.0
+89066,-68.1333,-67.1333,4,0.3576,506.6739,0.0416,23,1,Base San Martin,Rothera Research Station,Desierto polar,0.5765176766827107,0.5765176766827107
+89063,-65.25,-64.2667,11,0.2211,659.0526,0.0198,19,1,Vernadsky,Palmer Station,Desierto polar,1.0,1.0
+89611,-66.3,110.5,40,0.0292,241.125,0.0071,12,1,Casey,Casey Station,Desierto polar,0.7085874264519338,0.7085874264519338
+89571,-68.6,78.0,18,0.1454,58.3611,0.1468,18,1,Davis,Davis Station,Desierto polar,1.0,1.0
+89574,-69.4,76.4,64,0.0798,196.1667,0.024,21,1,Progress,Davis Station,Desierto polar,1.0,1.0
+88968,-60.75,-44.7167,6,0.3274,1007.0,0.0192,24,1,Base Orcadas,Orcadas Station,Desierto polar,0.5402547333787897,0.5402547333787897
+88889,-51.8167,-58.45,74,6.7625,568.7591,0.7007,22,14,Mount Pleasant Airport,Stanley Falklands,Bosque húmedo templado frío,1.0,1.0
+61998,-49.35,70.25,29,5.0237,710.8462,0.4165,26,9,Port-Aux-Francais Iles Kerguelen,Port aux Francais Kerguelen,Bosque boreal muy húmedo,1.0,1.0
+61997,-46.4333,51.8667,143,5.3614,2257.9421,0.1399,19,10,Alfred Faure Iles Crozet,Crozet Island Port Alfred,Bosque boreal pluvial,1.0,1.0
+94998,-54.5,158.9,6,5.123,1113.16,0.2712,25,10,Macquarie Island*,Macquarie Island,Bosque boreal pluvial,1.0,1.0
+93947,-52.55,169.15,15,7.3371,1433.5409,0.3016,22,15,Campbell Island Aws,Campbell Island,Bosque muy húmedo templado frío,1.0,1.0
+68994,-46.8833,37.8667,22,6.208,1875.8174,0.195,23,15,Marion Island,Marion Island,Bosque muy húmedo templado frío,0.7773333333333335,0.5546666666666671
+89050,-62.2,-58.9333,16,0.35,687.8846,0.03,26,1,Bellingshausen,King George Island,Desierto polar,1.0,1.0
+89053,-62.2333,-58.6333,4,0.5708,386.9167,0.0869,24,1,Base Jubany,King George Island,Desierto polar,1.0,1.0
+89056,-62.4167,-58.8833,10,0.2579,535.0048,0.0284,21,1,"Centro Met. Antartico "" Pdte. Eduardo Frei """,King George Island,Desierto polar,0.8904949614973265,0.8904949614973265
+04339,70.4833,-21.95,65,1.3521,529.7375,0.1504,16,1,Scoresbysund,Ittoqqortoormiit,Desierto polar,0.8333981816980849,0.7277981816980846
+04270,61.1667,-45.4167,34,3.9696,622.3176,0.3759,17,9,Narsarsuaq,Narsarsuaq,Bosque boreal muy húmedo,1.0,1.0
+04220,68.7,-52.75,43,1.726,383.3706,0.2653,17,4,Egedesminde,Ilulissat,Tundra muy húmeda,1.0,1.0
+06011,62.0167,-6.7667,54,7.2619,1347.7429,0.3175,21,15,Thorshavn,Torshavn Faroe Islands,Bosque muy húmedo templado frío,1.0,1.0
+03005,60.1333,-1.1833,82,7.9567,1244.4615,0.3768,26,15,Lerwick,Lerwick Shetland,Bosque muy húmedo templado frío,1.0,1.0
+03017,58.95,-2.9,21,8.689,1006.1818,0.5089,22,15,Kirkwall Airport,Kirkwall Orkney,Bosque muy húmedo templado frío,0.5355639969636368,0.07112799392727354
+03075,58.45,-3.0833,39,8.4671,798.1667,0.6251,18,14,Wick,Kirkwall Orkney,Bosque húmedo templado frío,1.0,1.0
+71913,58.73,-94.07,28,3.6008,485.56,0.437,10,8,Churchill Ua,Churchill Manitoba,Bosque boreal húmedo,0.6691140653211063,0.3382281306422126
+71906,58.09,-68.42,40,3.6471,561.0692,0.3831,26,9,Kuujjuaq Airport,Kuujjuaq Nunavik,Bosque boreal muy húmedo,1.0,1.0
+IY2NW,61.31,-73.67,503,1.8947,249.9636,0.4467,11,3,Parc National Des Pingualuit,Salluit Nunavik,Tundra húmeda,0.5008402867661745,0.0016805735323490723
+71592,72.99,-85.01,10,1.1814,109.6923,0.6347,13,1,Arctic Bay CS,Arctic Bay Nunavut,Desierto polar,1.0,1.0
+0W9CU,68.78,-81.24,8,1.2992,176.595,0.4335,20,1,Sanirajak,Igloolik Nunavut,Desierto polar,1.0,1.0
+2LW1J,68.78,-81.24,9,1.3653,585.3917,0.1374,12,1,Hall Beach Airport,Igloolik Nunavut,Desierto polar,0.8592000000000001,0.7184000000000001
+70231,62.95,-155.6,103,5.0904,458.6962,0.654,26,8,McGrath Airport,McGrath Alaska,Bosque boreal húmedo,0.9975565568362823,0.9951131136725646
+70219,60.7833,-161.8333,37,4.4953,533.12,0.4969,25,9,Bethel Airport,Bethel Alaska,Bosque boreal muy húmedo,0.8701288437149444,0.7402576874298887
+70316,55.2167,-162.7333,30,4.7747,1105.4885,0.2545,26,10,Cold Bay Airport,Cold Bay Alaska,Bosque boreal pluvial,1.0,1.0
+70326,58.6833,-156.65,17,4.9522,585.6808,0.4983,26,9,King Salmon Airport,Dillingham Alaska,Bosque boreal muy húmedo,1.0,1.0
+70291,62.9667,-141.938,523,4.7464,289.7312,0.9654,16,8,Northway Airport,Tok Alaska,Bosque boreal húmedo,1.0,1.0
+23330,66.5333,66.6667,16,3.8878,472.8462,0.4845,26,8,Salehard,Salekhard,Bosque boreal húmedo,0.8222283690054208,0.6444567380108417
+23220,67.8333,64.75,116,3.2821,607.9,0.3182,13,9,Zeleznodorozny,Vorkuta,Bosque boreal muy húmedo,1.0,1.0
+23205,67.6333,53.0333,7,3.8615,519.6538,0.4379,26,9,Nar'Jan-Mar,Naryan Mar,Bosque boreal muy húmedo,0.7224908260817902,0.4449816521635803
+20891,71.9833,102.4667,33,2.9071,284.6731,0.6018,26,4,Hatanga,Khatanga,Tundra muy húmeda,0.7477333333333339,0.4954666666666678
+21946,70.6167,147.8833,61,2.4207,193.968,0.7354,25,3,Chokurdah,Chokurdakh,Tundra húmeda,1.0,1.0
+25034,69.6167,162.3,0,2.0135,163.8308,0.7242,13,3,Buhta Ambarcik,Chersky,Tundra húmeda,1.0,1.0
+25138,68.1167,164.1667,98,3.8128,239.0962,0.9397,26,7,Ostrovnoye / Ostrovnoje,Chersky,Matorral boreal seco,0.7573475746958325,0.5146951493916649
+25400,65.7333,150.9,43,4.3968,332.7231,0.7787,26,8,Zyrjanka,Zyryanka Sakha,Bosque boreal húmedo,1.0,1.0
+24726,62.5333,113.8667,347,4.784,326.0769,0.8646,13,8,Mirnvy,Mirny Sakha,Bosque boreal húmedo,1.0,1.0
+01098,70.3667,31.1,14,3.826,607.5,0.3711,26,9,Vardo,Vardo Norway,Bosque boreal muy húmedo,1.0,1.0
+40821,31.9,54.4,1238,20.285,52.51,22.7651,20,24,Yazd,Yazd,Desierto subtropical,1.0,1.0
+40841,30.25,56.9667,1748,17.4446,107.9808,9.5203,26,17,Kerman,Kerman,Desierto templado cálido,0.8702666666666659,0.7405333333333317
+40856,29.4667,60.8833,1370,19.8807,67.44,17.372,25,24,Zahedan,Zahedan,Desierto subtropical,1.0,1.0
+40809,32.8667,59.2,1491,17.4287,135.3333,7.5892,18,18,Birjand,Birjand,Matorral xerófilo templado cálido,0.8808666666666672,0.7617333333333345
+62271,24.2167,23.3,417,24.1724,5.8846,242.0688,13,31,Kufra,Al Kufrah,Desierto tropical,0.6149333333333331,0.22986666666666622
+62124,27.0167,14.45,435,23.4483,7.97,173.3764,10,24,Sebha,Brak Libya,Desierto subtropical,0.8678000000000002,0.7356000000000005
+38683,39.7167,64.6167,230,16.2237,135.58,7.0516,25,18,Buhara,Bukhara,Matorral xerófilo templado cálido,0.968865124055666,0.9377302481113321
+38687,39.0833,63.6,193,16.6471,122.8269,7.987,26,17,Chardzhev,Bukhara,Desierto templado cálido,0.6012061547426285,0.202412309485257
+38396,41.5667,60.5667,99,14.1628,131.2731,6.3579,26,18,Urgench,Khiva,Matorral xerófilo templado cálido,0.7825728795070201,0.5651457590140403
+38392,41.75,59.8167,88,14.8532,79.3889,11.0255,18,17,Dashkhovuz,Khiva,Desierto templado cálido,1.0,1.0
+38895,37.6,62.1833,241,17.9319,143.9722,7.3398,18,18,Bajramaly,Mary Turkmenistan,Matorral xerófilo templado cálido,0.5454000000000008,0.09080000000000155
+38974,36.5333,61.2167,279,18.6574,171.2222,6.4214,18,25,Saragt,Mary Turkmenistan,Matorral xerófilo subtropical,0.938266666666666,0.876533333333332
+38507,40.05,53.0,89,15.8721,112.25,8.3327,26,17,Turkmenbashi,Balkanabat,Desierto templado cálido,1.0,1.0
+38880,37.9667,58.3333,210,17.0373,205.3059,4.8903,17,18,Ashgabat Keshi,Ashgabat,Matorral xerófilo templado cálido,1.0,1.0
+40723,37.4667,57.3333,1074,13.9347,216.35,3.7956,18,18,Bojnourd,Ashgabat,Matorral xerófilo templado cálido,1.0,1.0
+35671,47.8,67.7167,345,10.0404,180.1731,3.284,26,12,Zhezkazgan,Zhezkazgan,Matorral templado frío,1.0,1.0
+38062,44.85,65.5,129,13.1663,136.3846,5.689,26,18,Kzyl-Orda,Kyzylorda,Matorral xerófilo templado cálido,1.0,1.0
+38069,44.1667,66.75,0,13.1478,139.1154,5.5695,26,18,Ciili,Kyzylorda,Matorral xerófilo templado cálido,1.0,1.0
+35953,45.5,64.0833,101,12.4535,127.9077,5.7376,26,18,Dzhusaly,Kyzylorda,Matorral xerófilo templado cálido,0.6327000867872841,0.26540017357456813
+35229,50.2833,57.15,227,9.3763,336.25,1.6433,26,13,Aktjubinsk,Aktobe,Estepa templada fría,1.0,1.0
+35426,49.15,57.1167,236,9.8047,271.06,2.1316,25,13,Temir,Aktobe,Estepa templada fría,0.9667365488540938,0.9334730977081875
+35127,51.0167,55.6333,144,9.3553,330.9545,1.6658,22,13,Ak-Bulak,Aktobe,Estepa templada fría,1.0,1.0
+85242,-17.9667,-67.0667,3072,10.1344,435.6375,1.3709,16,13,Oruro,Oruro,Estepa templada fría,1.0,1.0
+85223,-17.4167,-66.1833,2548,18.2183,512.204,2.0961,25,27,Cochabamba,Oruro,Bosque seco subtropical,0.6391616986319857,0.2783233972639714
+85201,-16.5167,-68.1833,4058,7.8453,638.704,0.7238,25,14,La Paz / Alto,Patacamaya,Bosque húmedo templado frío,1.0,1.0
+87007,-22.1,-65.6,3462,10.5976,325.0714,1.9212,21,13,La Quiaca Observatorio,Abra Pampa,Estepa templada fría,1.0,1.0
+87016,-23.15,-64.3167,357,21.8781,933.2292,1.3815,24,27,Oran Aerodrome,Abra Pampa,Bosque seco subtropical,0.898786584311015,0.79757316862203
+87047,-24.85,-65.4833,1238,17.0837,757.2692,1.3294,26,20,Salta Aerodrome,San Antonio de los Cobres,Bosque seco templado cálido,1.0,1.0
+87046,-24.3833,-65.0833,921,19.2326,707.0625,1.6029,24,27,Jujuy Aerodrome,San Antonio de los Cobres,Bosque seco subtropical,1.0,1.0
+84501,-8.1,-79.0333,26,19.5333,17.3095,66.5009,21,24,Trujillo,Cajamarca,Desierto subtropical,1.0,1.0
+80370,0.8167,-77.6333,2961,11.4375,882.1667,0.764,24,14,Ipiales / San Luis,Tulcan,Bosque húmedo templado frío,0.875,0.75
+84036,0.6042,-77.8194,2860,12.45,1010.2273,0.7263,11,21,San Gabriel,Tulcan,Bosque húmedo templado cálido,0.55871973701203,0.11743947402406008
+87904,-50.2667,-72.05,199,7.6667,160.7955,2.8098,22,12,El Calafate Aero / Charles Fuhr,El Calafate,Matorral templado frío,1.0,1.0
+87896,-47.7333,-65.9167,81,10.3921,216.4474,2.8294,19,12,Puerto Deseado Aerodrome,Puerto Deseado,Matorral templado frío,1.0,1.0
+87909,-49.3167,-67.75,58,9.8718,251.6154,2.312,26,13,San Julian Aerodrome,Puerto San Julian,Estepa templada fría,0.5371685179633969,0.07433703592679386
+87938,-54.8,-68.3167,16,6.0288,407.375,0.8721,24,13,Ushuaia Aerodrome,Rio Grande Tierra del Fuego,Estepa templada fría,0.5384000000000005,0.07680000000000103
+64650,4.4,18.5167,365,26.3614,1455.0,1.0677,11,35,Bangui,Bangui,Bosque seco tropical,1.0,1.0
+64459,1.6167,18.0667,335,26.3108,1641.6,0.9445,10,35,Impfondo,Impfondo,Bosque seco tropical,1.0,1.0
+63820,-4.0333,39.6167,57,26.9214,1051.4688,1.5088,16,35,Mombasa,Mombasa Kenya,Bosque seco tropical,0.7896241677420655,0.5792483354841309
+63894,-6.8667,39.2,55,26.3304,1107.35,1.4012,20,35,Dar Es Salaam Airport,Zanzibar,Bosque seco tropical,1.0,1.0
+67005,-12.8,45.2833,8,27.0728,1181.9615,1.3498,26,35,Dzaoudzi / Pamanzi Mayotte,Mamoudzou Mayotte,Bosque seco tropical,1.0,1.0
+63980,-4.6667,55.5167,3,27.4387,2366.788,0.6832,25,36,Seychelles International Airport,Victoria Seychelles,Selva húmeda tropical,1.0,1.0
+61988,-19.6833,63.4167,58,24.9981,1094.6538,1.3458,26,35,Rodrigues,Port Mathurin Rodrigues,Bosque seco tropical,1.0,1.0
+61995,-20.3,57.5,423,21.865,1998.7,0.6447,20,28,Vacoas Mauritius,Curepipe Mauritius,Selva húmeda subtropical,0.5037522267121446,0.007504453424289181
+61990,-20.4333,57.6667,55,24.6478,1676.8462,0.8662,26,35,Plaisance Mauritius,Curepipe Mauritius,Bosque seco tropical,0.9318666666666667,0.8637333333333335
+67197,-25.0333,46.95,8,23.9397,1624.8048,0.8683,21,28,Fort-Dauphin,Tolagnaro Madagascar,Selva húmeda subtropical,0.540200000000001,0.08040000000000208
+68828,-34.0,22.3833,193,16.7032,658.0538,1.4958,26,20,"George, George Airport",Knysna,Bosque seco templado cálido,1.0,1.0
+68842,-33.9833,25.6,61,17.7817,589.6385,1.7772,26,20,"Port Elizabeth, Port E Apt",Gqeberha,Bosque seco templado cálido,0.6455333333333328,0.2910666666666657
+68858,-33.0333,27.8333,125,18.8593,860.58,1.2914,25,27,East London Airport,East London South Africa,Bosque seco subtropical,1.0,1.0
+91554,-15.5167,167.2167,41,26.0938,3029.3417,0.5076,12,36,Pekoa Airport Santo,Luganville Vanuatu,Selva húmeda tropical,1.0,1.0
+85469,-27.15,-109.4167,51,20.6779,1044.3478,1.1668,23,28,Isla De Pascua,Hanga Roa Easter Island,Selva húmeda subtropical,0.7504090153462037,0.5008180306924075
+97876,-6.1,140.3,16,26.9487,4660.0385,0.3408,13,37,Tanah Merah / Tanah Merah,Kiunga Papua New Guinea,Selva muy húmeda tropical,1.0,1.0
+97502,-0.9333,131.1167,3,27.0759,3358.5556,0.4751,18,36,Sorong / Jefman,Sorong West Papua,Selva húmeda tropical,1.0,1.0
+97630,-2.8833,132.25,130,25.9089,3713.9571,0.4111,14,36,Fak-Fak / Torea,Fakfak West Papua,Selva húmeda tropical,0.9281713969300434,0.8563427938600867
+97560,-1.1833,136.1167,11,27.1112,2933.6,0.5446,20,36,Biak / Mokmer,Biak Papua,Selva húmeda tropical,1.0,1.0
+97796,-4.7167,136.4333,3,26.434,6104.6923,0.2552,13,37,Kokonao / Timuka,Timika Papua,Selva muy húmeda tropical,1.0,1.0
+97686,-4.0667,138.95,1660,19.55,1863.0,0.6184,10,28,Wamena / Wamena,Wamena Papua,Selva húmeda subtropical,0.9094893028817985,0.818978605763597
+97430,0.7833,127.3833,23,27.3377,2372.619,0.679,21,36,Ternate / Babullah,Ternate,Selva húmeda tropical,1.0,1.0
+97406,1.8167,127.8333,8,26.65,2618.775,0.5997,12,36,Galela / Gamarmalamu,Ternate,Selva húmeda tropical,1.0,1.0
+97072,-0.6833,119.7333,6,27.5627,779.9524,2.0825,21,34,Palu / Mutiara,Palu,Bosque muy seco tropical,1.0,1.0
+97096,-1.3833,120.7333,2,27.3965,2581.5833,0.6254,12,36,Poso / Kasiguncu,Palu,Selva húmeda tropical,1.0,1.0
+96655,-1.0,114.0,27,27.49,3121.75,0.5189,20,36,Palangkaraya / Panarung,Palangkaraya,Selva húmeda tropical,1.0,1.0
+96645,-2.7,110.7,25,26.7193,3163.2105,0.4978,19,36,Pangkalan Bun / Iskandar,Pangkalan Bun,Selva húmeda tropical,1.0,1.0
+96615,-1.85,109.9667,9,27.7506,3279.2,0.4987,13,36,Ketapang / Rahadi Usmaman,Ketapang Kalimantan,Selva húmeda tropical,1.0,1.0
+96535,-1.7,109.3,15,27.3311,2907.8267,0.5539,15,36,Paloh,Ketapang Kalimantan,Selva húmeda tropical,1.0,1.0
+96249,-2.75,107.75,44,26.5785,3242.5053,0.483,19,36,Tanjungpandan / Buluh Tumbang,Tanjung Pandan,Selva húmeda tropical,1.0,1.0
+96237,-2.1667,106.1333,33,27.096,2396.1429,0.6664,21,36,Pangkalpinang / Pangkalpinang,Pangkalpinang,Selva húmeda tropical,1.0,1.0
+96195,-1.6333,103.65,25,27.194,2269.6667,0.7061,21,36,Jambi / Sultan Taha,Jambi,Selva húmeda tropical,1.0,1.0
+96109,0.4667,101.45,31,27.3897,2914.6,0.5538,25,36,Pakanbaru / Simpangtiga,Pekanbaru,Selva húmeda tropical,1.0,1.0
+96171,0.4667,102.3167,46,26.9983,2518.444,0.6317,25,36,Rengat / Japura,Pekanbaru,Selva húmeda tropical,1.0,1.0
+96805,-7.7333,109.0167,6,27.281,3370.5,0.477,21,36,Cilacap,Banjarnegara Java,Selva húmeda tropical,1.0,1.0
+96797,-6.85,109.15,10,27.8852,1799.5833,0.9131,18,35,Tegal,Banjarnegara Java,Bosque seco tropical,1.0,1.0
+96839,-6.9833,110.3833,3,28.1481,2243.75,0.7393,22,36,Semarang / Ahmadyani,Banjarnegara Java,Selva húmeda tropical,1.0,1.0
+96837,-6.9667,110.4167,3,28.4531,2221.9625,0.7546,16,36,Semarang,Banjarnegara Java,Selva húmeda tropical,1.0,1.0
+48620,4.2167,100.7,7,27.5532,1881.8077,0.8628,26,35,Sitiawan,Cameron Highlands,Bosque seco tropical,0.8515231677151505,0.7030463354303009
+94367,-21.2,149.2,30,22.9865,1522.35,0.8898,16,28,Mackay Racecourse,Mackay Queensland,Selva húmeda subtropical,1.0,1.0
+94374,-23.4,150.5,10,22.9633,791.06,1.7107,25,27,Rockhampton,Rockhampton Queensland,Bosque seco subtropical,1.0,1.0
+94380,-23.9,151.3,75,23.1658,867.19,1.5742,20,27,Gladstone,Rockhampton Queensland,Bosque seco subtropical,1.0,1.0
+94346,-23.4,144.3,192,23.8325,419.8333,3.3453,21,26,Longreach,Longreach Queensland,Floresta espinosa subtropical,0.6116666666666669,0.22333333333333388
+94332,-20.7,139.5,342,24.6247,500.5154,2.8993,26,34,Mount Isa,Mount Isa Queensland,Bosque muy seco tropical,0.5059454564305241,0.011890912861048264
+94238,-19.6,134.2,375,25.4211,591.8579,2.5311,19,34,Tennant Creek,Tennant Creek,Bosque muy seco tropical,1.0,1.0
+94131,-14.5,132.4,135,26.9742,1141.5636,1.3925,11,35,Tindal,Katherine Northern Territory,Bosque seco tropical,1.0,1.0
+94120,-12.4,130.9,31,27.7096,1792.25,0.9111,26,35,Darwin Airport,Darwin,Bosque seco tropical,1.0,1.0
+94203,-18.0,122.2,17,23.4097,433.4792,3.1825,24,26,Broome Port,Broome Western Australia,Floresta espinosa subtropical,0.8935333333333327,0.7870666666666655
+95204,-17.8964,122.3122,32,23.7167,2753.3636,0.5076,11,29,West Roebuck / Broome,Broome Western Australia,Selva muy húmeda subtropical,0.6888666666666671,0.3777333333333341
+94202,-18.6833,121.7667,11,23.5764,1603.9167,0.8662,24,28,La Grange,Broome Western Australia,Selva húmeda subtropical,0.7824000000000003,0.5648000000000006
+94302,-22.2,114.1,5,24.6087,210.2826,6.8964,23,32,Learmonth,Exmouth Western Australia,Matorral xerófilo tropical,0.9057999999999993,0.8115999999999985
+94403,-28.8,114.7,37,20.001,372.5385,3.1639,26,26,Geraldton Airport,Geraldton Western Australia,Floresta espinosa subtropical,1.0,1.0
+94638,-33.9,121.9,25,16.4417,618.8158,1.5657,19,20,Esperance Harbour,Esperance Western Australia,Bosque seco templado cálido,1.0,1.0
+95959,-41.9,146.7,1057,6.9567,919.2667,0.446,15,14,Liawenee,Strahan Tasmania,Bosque húmedo templado frío,0.9857784571168082,0.9715569142336165
+94975,-42.8,147.5,4,13.1684,460.6042,1.6848,24,19,Hobart Airport,Hobart Tasmania,Matorral espinoso templado cálido,0.9736021141706113,0.9472042283412225
+95966,-41.5,147.2,171,12.2628,641.5333,1.1264,15,20,Launceston Airport,Launceston Tasmania,Bosque seco templado cálido,0.6752000000000002,0.3504000000000005
+94968,-41.5333,147.2,171,11.8093,632.4111,1.1004,18,14,Launceston Airport,Launceston Tasmania,Bosque húmedo templado frío,0.6271333333333331,0.2542666666666662
+95964,-41.1,146.8,3,13.704,680.4913,1.1868,23,20,Low Head,Launceston Tasmania,Bosque seco templado cálido,1.0,1.0
+78397,17.9333,-76.7833,3,28.0125,862.2292,1.9145,24,34,Kingston / Norman Manley,Kingston Jamaica,Bosque muy seco tropical,1.0,1.0
+78388,18.5,-77.9167,1,27.3827,1149.3077,1.404,26,35,Montego Bay / Sangster,Kingston Jamaica,Bosque seco tropical,1.0,1.0
+78922,14.7667,-60.8833,33,27.1908,1126.9,1.4219,10,35,Caravelle,Roseau Dominica,Bosque seco tropical,1.0,1.0
+78925,14.6,-61.0,5,26.8929,2006.9615,0.7897,26,36,Le Lamentin,Roseau Dominica,Selva húmeda tropical,0.5200517656724237,0.040103531344847454
+78897,16.2667,-61.5167,11,26.3718,1571.8077,0.9887,26,35,"Le Raizet, Guadeloupe",Roseau Dominica,Bosque seco tropical,1.0,1.0
+78954,13.0667,-59.4833,50,27.2517,1300.5,1.2349,20,35,Grantley Adams,Bridgetown Barbados,Bosque seco tropical,1.0,1.0
+78970,10.6167,-61.35,12,27.018,1813.64,0.8779,25,35,"Piarco International Airport, Trinidad",Port of Spain,Bosque seco tropical,1.0,1.0
+78988,12.2,-68.9667,9,28.0176,567.7692,2.908,26,34,"Hato Airport, Curacao",Willemstad Curacao,Bosque muy seco tropical,1.0,1.0
+80403,11.4167,-69.6833,16,28.4118,482.325,3.4713,12,33,Coro,Willemstad Curacao,Floresta espinosa tropical,0.7076900187581021,0.4153800375162042
+78526,18.4333,-66.0,3,27.3119,1579.3462,1.0191,26,35,"San Juan / Int., Puerto Rico",San Juan Puerto Rico,Bosque seco tropical,1.0,1.0
+78543,18.3333,-64.9833,7,27.1982,1055.8571,1.518,14,35,C. Amalie / St. Thomas Airport,San Juan Puerto Rico,Bosque seco tropical,0.8136583726049125,0.6273167452098249
+78486,18.4333,-69.8833,14,27.0661,1526.9,1.0446,15,35,Santo Domingo,Santo Domingo,Bosque seco tropical,1.0,1.0
+78458,19.75,-70.55,5,26.1923,1706.6538,0.9044,13,35,Puerto Plata,Puerto Plata,Bosque seco tropical,1.0,1.0
+78325,23.1667,-82.35,50,25.4786,1215.75,1.235,16,35,"Casa Blanca, La Habana",Havana Cuba,Bosque seco tropical,1.0,1.0
+78369,20.25,-74.15,10,27.41,873.2,1.8498,15,34,"Punta De Maisi, Guantanamo",Baracoa Cuba,Bosque muy seco tropical,1.0,1.0
+78073,25.05,-77.4667,3,25.85,1474.0909,1.0334,22,35,Nassau Airport,Nassau Bahamas,Bosque seco tropical,1.0,1.0
+72203,26.6833,-80.1,6,24.7163,1516.2308,0.9606,26,35,Palm Beach International,Freeport Bahamas,Bosque seco tropical,0.9775333333333336,0.9550666666666672
+78384,19.2833,-81.35,3,28.2303,1259.1818,1.3212,11,35,Owen Roberts Airportgrand Cayman,George Town Cayman Islands,Bosque seco tropical,1.0,1.0
+78894,17.9,-62.85,48,26.9875,876.7857,1.8139,14,34,"Gustavia, Saint Barthelemy",Saint Johns Antigua,Bosque muy seco tropical,1.0,1.0
+78866,18.05,-63.1167,4,27.2992,1085.1818,1.4825,22,35,"Juliana Airport, Saint Maarten",Philipsburg Saint Maarten,Bosque seco tropical,0.9717470277747591,0.9434940555495182
+78708,15.45,-87.9333,31,26.6125,1112.7417,1.4094,12,35,La Mesa San Pedro Sula,La Ceiba Honduras,Bosque seco tropical,1.0,1.0
+78583,17.5333,-88.3,5,27.0497,2002.8462,0.7959,26,36,Belize / Phillip Goldston Intl. Airport,Dangriga Belize,Selva húmeda tropical,0.508206559257534,0.016413118515067993
+78650,13.5667,-89.8333,15,28.2569,1754.6647,0.949,17,35,Acajutla,Puerto San Jose Guatemala,Bosque seco tropical,1.0,1.0
+80084,7.8167,-76.7,20,27.443,3421.8947,0.4726,19,36,Apartado / Los Cedros,Puerto Obaldia Panama,Selva húmeda tropical,1.0,1.0
+65599,4.95,-6.0833,62,26.575,1580.2545,0.991,11,35,Sassandra,San Pedro Ivory Coast,Bosque seco tropical,1.0,1.0
+65592,4.4167,-7.3667,21,26.325,2265.31,0.6848,10,36,Tabou,San Pedro Ivory Coast,Selva húmeda tropical,1.0,1.0
+65578,5.25,-3.9333,7,27.2428,1804.0533,0.8899,15,35,Abidjan,Abidjan,Bosque seco tropical,1.0,1.0
+65585,5.3,-3.3,33,26.7858,1692.46,0.9327,10,35,Adiake,Abidjan,Bosque seco tropical,1.0,1.0
+72278,33.4333,-112.05,345,23.1853,163.4038,8.3615,26,25,Phoenix Sky Harbor Airport,"Phoenix, Arizona",Matorral xerófilo subtropical,1.0,1.0
+04030,64.1333,-21.9,54,5.4333,894.4231,0.358,26,9,Reykjavik,Reykjavik,Bosque boreal muy húmedo,1.0,1.0
+04018,63.9667,-22.6,52,5.401,1089.1538,0.2922,26,10,Keflavikurflugvollur,Reykjavik,Bosque boreal pluvial,0.9928307687636124,0.9856615375272249
+04013,65.0833,-22.7333,8,4.8317,748.816,0.3802,25,9,Stykkisholmur,Reykjavik,Bosque boreal muy húmedo,1.0,1.0
+04048,63.4,-20.2833,118,5.83,1520.77,0.2259,10,10,Vestmannaeyjar,Reykjavik,Bosque boreal pluvial,0.7266666666666666,0.45333333333333314
+59287,23.1667,113.3333,8,22.4429,2020.2885,0.6546,26,29,Guangzhou,Guangzhou,Selva muy húmeda subtropical,0.5582453061650376,0.1164906123300753
+45011,22.1667,113.5667,114,22.8635,1939.8462,0.6946,26,28,Taipa,Guangzhou,Selva húmeda subtropical,0.6762309064187413,0.35246181283748257
+45004,22.3167,114.1667,65,23.3731,2373.2115,0.5804,26,29,King's Park,Guangzhou,Selva muy húmeda subtropical,0.9179333333333327,0.8358666666666654
+43279,13.0,80.1833,10,28.5365,1525.0962,1.1027,26,35,Madras / Minambakkam,Chennai,Bosque seco tropical,1.0,1.0
+9TF5S,46.4439,14.2492,1097,7.4679,2224.4231,0.1978,26,16,Loibl Tunnel,Loibl Tunnel,Bosque pluvial templado frío,1.0,1.0
+SKL6E,46.5311,14.3142,459,9.738,1234.24,0.465,25,15,Ferlach,Loibl Tunnel,Bosque muy húmedo templado frío,1.0,1.0
+11331,46.6483,14.3183,450,9.9696,956.2308,0.6144,26,14,Klagenfurt Flughafen,Loibl Tunnel,Bosque húmedo templado frío,0.7582768781555629,0.5165537563111258
+11231,46.65,14.3333,448,9.8801,1065.8261,0.5463,23,15,Klagenfurt,Loibl Tunnel,Bosque muy húmedo templado frío,0.867888269710507,0.7357765394210141
+14008,46.3833,13.85,2514,2.3955,2115.5192,0.0667,26,5,Kredarica,Loibl Tunnel,Tundra pluvial,0.8240471173818023,0.8240471173818023
+XDW17,46.6772,13.9019,1520,6.1163,1212.2308,0.2973,26,15,Kanzelhöhe,Loibl Tunnel,Bosque muy húmedo templado frío,0.6550666666666665,0.31013333333333293
+08546,41.1333,-8.6,93,15.2356,1274.3909,0.7045,11,21,Porto / Serra Do Pilar,Porto,Bosque húmedo templado cálido,1.0,1.0
+08548,40.15,-8.4667,179,15.105,870.52,1.0225,15,20,Coimbra / Cernache,Porto,Bosque seco templado cálido,1.0,1.0
+08045,42.2167,-8.6333,264,14.5099,1718.7885,0.4975,26,21,Vigo / Peinador,Porto,Bosque húmedo templado cálido,1.0,1.0
+08044,42.4333,-8.6167,108,15.0087,1602.7308,0.5518,26,21,Pontevedra,Porto,Bosque húmedo templado cálido,1.0,1.0
+48698,1.3667,103.9833,5,27.8869,2194.4423,0.7489,26,36,Singapore / Changi Airport,Singapore,Selva húmeda tropical,1.0,1.0
+96087,1.1167,104.1167,24,27.6023,2293.0111,0.7094,18,36,"Batan, Sumatra",Singapore,Selva húmeda tropical,1.0,1.0
+96091,0.9167,104.5333,18,27.2381,3201.9929,0.5013,14,36,Tanjungpinang / Kijang,Singapore,Selva húmeda tropical,1.0,1.0
+11021,48.9546,15.0383,558,8.5109,767.4615,0.6535,26,14,Litschau,Litschau,Bosque húmedo templado frío,1.0,1.0
+11019,48.6908,15.3669,599,8.6423,669.7308,0.7604,26,14,Allentsteig,Litschau,Bosque húmedo templado frío,1.0,1.0
+GETI3,48.675,15.6439,308,9.8986,518.2778,1.1255,18,14,Horn Wasserwerk,Litschau,Bosque húmedo templado frío,0.7071900140495408,0.4143800280990817
+80222,4.7167,-74.15,2547,13.6576,925.5217,0.8696,23,20,Bogota / Eldorado,Bogota,Bosque seco templado cálido,0.9466451145074899,0.8932902290149798
+80234,4.1667,-73.6167,423,26.1071,4303.6667,0.3575,21,37,Villavicencio / Vanguardia,Bogota,Selva muy húmeda tropical,0.9222654074178216,0.8445308148356432
+80214,4.4333,-75.15,928,24.2132,1675.0526,0.8518,19,35,Ibague / Perales,Bogota,Bosque seco tropical,0.6421333333333337,0.28426666666666733
+72370,35.25,-113.9333,1050,17.4646,191.3625,5.3782,16,18,Kingman Airport,Las Vegas,Matorral xerófilo templado cálido,0.8569333333333328,0.7138666666666655
+03969,53.4333,-6.25,68,9.7314,782.1538,0.7332,26,14,Dublin Airport,Dublin,Bosque húmedo templado frío,1.0,1.0
+03967,53.3,-6.4333,97,9.9321,784.8077,0.7458,26,14,Casement Aerodrome,Dublin,Bosque húmedo templado frío,1.0,1.0
+03971,53.5333,-7.3667,101,9.3811,971.6364,0.569,11,14,Mullingar,Dublin,Bosque húmedo templado frío,0.6660462273290211,0.33209245465804216
+03302,53.25,-4.5333,1,10.9449,884.0,0.7296,26,14,Valley,Dublin,Bosque húmedo templado frío,1.0,1.0
+03956,52.2978,-6.4967,62,10.352,1099.4118,0.5549,17,15,Johnstown Castle / Ballykilliane,Dublin,Bosque muy húmedo templado frío,1.0,1.0
+58847,26.0833,119.2833,85,20.8529,1469.0538,0.8365,26,28,Fuzhou,Fuzhou,Selva húmeda subtropical,1.0,1.0
+58834,26.65,118.1667,128,20.3846,1587.7263,0.7566,19,28,Nanping,Fuzhou,Selva húmeda subtropical,1.0,1.0
+K4R3K,46.9803,10.0317,985,7.7005,1240.7222,0.3657,18,15,Gaschurn,Davos,Bosque muy húmedo templado frío,1.0,1.0
+11312,46.9681,10.1856,1587,5.188,973.08,0.3142,25,9,Galtür,Davos,Bosque boreal muy húmedo,0.6574787058392175,0.31495741167843505
+76393,25.8667,-100.2,512,23.1814,691.2773,1.9762,22,27,Monterrey,Monterrey,Bosque seco subtropical,1.0,1.0
+76390,25.45,-100.9833,1790,17.0579,486.8789,2.0646,19,19,"Saltillo, Coah.",Monterrey,Matorral espinoso templado cálido,0.6534604615325845,0.30692092306516905
+72270,31.8167,-106.3833,1206,19.2205,219.4615,5.1611,26,25,El Paso International Airport,El Paso,Matorral xerófilo subtropical,1.0,1.0
+08042,42.9,-8.4333,370,13.3359,1625.1154,0.4836,26,21,Santiago / Labacolla,Santiago de Compostela,Bosque húmedo templado cálido,1.0,1.0
+08002,43.3,-8.3833,97,14.233,1015.7727,0.8257,22,21,La Coruna / Alvedro,Santiago de Compostela,Bosque húmedo templado cálido,0.5903104223380033,0.1806208446760067
+08001,43.3667,-8.4167,58,15.2923,1035.4231,0.8703,26,21,La Coruna,Santiago de Compostela,Bosque húmedo templado cálido,0.7008816391747974,0.4017632783495948
+08048,42.3333,-7.8667,128,15.5903,840.708,1.0928,25,20,Orense,Santiago de Compostela,Bosque seco templado cálido,1.0,1.0
+08008,43.1167,-7.45,445,12.588,1055.0217,0.7031,23,21,Lugo / Rozas,Santiago de Compostela,Bosque húmedo templado cálido,0.809090692072683,0.618181384145366
+83229,-13.0167,-38.5167,51,25.5454,1796.0,0.8382,18,35,Salvador,Salvador,Bosque seco tropical,1.0,1.0
+84752,-16.3167,-71.55,2538,15.0177,91.956,9.6241,25,17,Arequipa,Arequipa,Desierto templado cálido,1.0,1.0
+61641,14.7333,-17.5,27,24.8316,454.6125,3.2188,24,33,Dakar / Yoff,Dakar,Floresta espinosa tropical,1.0,1.0
+61666,14.65,-16.2333,7,28.3865,551.5812,3.0328,16,34,Diourbel,Dakar,Bosque muy seco tropical,1.0,1.0
+82331,-3.1333,-60.0167,72,27.7142,2399.225,0.6807,20,36,Manaus,Manaus,Selva húmeda tropical,1.0,1.0
+71206,52.39,-126.6,36,8.8226,1296.4286,0.401,14,15,Bella Coola Airport,Bella Coola,Bosque muy húmedo templado frío,1.0,1.0
+X34SG,52.39,-126.59,37,8.3107,960.5286,0.5099,14,14,Bella Coola Airport,Bella Coola,Bosque húmedo templado frío,0.7323980948810505,0.4647961897621009
+71482,52.19,-127.47,26,9.0922,2328.7882,0.2301,17,16,Cathedral Point,Bella Coola,Bosque pluvial templado frío,1.0,1.0
+BBK6X,52.19,-128.11,4,9.6311,2620.7423,0.2166,26,16,Dryad Point,Bella Coola,Bosque pluvial templado frío,1.0,1.0
+3Y6TD,52.19,-128.16,43,8.6545,2696.6615,0.1891,13,16,Bella Bella,Bella Coola,Bosque pluvial templado frío,1.0,1.0
+OXNDR,51.6,-127.86,21,9.634,3111.556,0.1825,25,16,Addenbroke Island,Bella Coola,Bosque pluvial templado frío,1.0,1.0
+84686,-13.55,-71.9833,3248,12.3931,696.0417,1.0493,24,20,Cuzco,Cusco,Bosque seco templado cálido,0.762066666666667,0.524133333333334
+72365,35.0333,-106.6,1631,14.8016,205.5577,4.2434,26,18,Albuquerque International  Airport,Albuquerque,Matorral xerófilo templado cálido,1.0,1.0
+03171,56.3833,-2.8667,12,9.2803,730.48,0.7487,25,14,Leuchars,Edinburgh,Bosque húmedo templado frío,1.0,1.0
+03162,55.3167,-3.2,242,8.0814,1861.6115,0.2558,26,15,Eskdalemuir,Edinburgh,Bosque muy húmedo templado frío,0.9137918877974496,0.8275837755948992
+59431,22.8167,108.35,73,21.8372,1273.3654,1.0106,26,28,Nanning,Nanning,Selva húmeda subtropical,1.0,1.0
+59632,21.95,108.6167,6,22.9093,2161.4722,0.6246,18,29,Qinzhou,Nanning,Selva muy húmeda subtropical,0.9480571239219806,0.8961142478439612
+44259,48.0833,114.55,747,7.8558,234.8462,1.9712,26,12,Choibalsan,Choibalsan,Matorral templado frío,0.8608473802657941,0.7216947605315882
+44314,47.1667,115.6333,907,7.526,224.8,1.9729,25,12,Matad,Choibalsan,Matorral templado frío,1.0,1.0
+84735,-15.4833,-70.15,3826,11.1511,517.1,1.2708,15,14,Juliaca,Puno,Bosque húmedo templado frío,0.6940608397357586,0.3881216794715172
+72290,32.7333,-117.1833,5,18.0183,232.4808,4.5673,26,25,San Diego International Airport,San Diego,Matorral xerófilo subtropical,0.5122,0.024399999999999977
+07510,44.8333,-0.7,49,14.0628,865.4231,0.9576,26,20,Bordeaux / Merignac,Bordeaux,Bosque seco templado cálido,1.0,1.0
+07607,43.9167,-0.5,62,13.6397,903.9808,0.8892,26,20,Mont-De-Marsan,Bordeaux,Bosque seco templado cálido,1.0,1.0
+82900,-8.05,-34.9167,7,26.0265,2172.4118,0.706,17,36,Recife,Recife,Selva húmeda tropical,0.977190419025149,0.954380838050298
+06720,46.2167,7.3333,482,11.1724,580.8269,1.1335,26,14,Sion,Zermatt,Bosque húmedo templado frío,1.0,1.0
+06717,45.8689,7.1708,2472,2.7351,2044.087,0.0789,23,5,Grand St. Bernard / Grand Saint Bernard,Zermatt,Tundra pluvial,0.625826405058028,0.625826405058028
+48647,2.7333,101.7,21,27.9551,2969.2308,0.5548,26,36,Sepang/KL International Airport,Kuala Lumpur,Selva húmeda tropical,1.0,1.0
+48665,2.2667,102.25,11,27.6029,2038.3077,0.798,26,36,Malacca,Kuala Lumpur,Selva húmeda tropical,0.6094874204522753,0.21897484090455066
+01415,58.8833,5.6333,0,8.6953,1241.92,0.4126,25,15,Stavanger / Sola,Stavanger,Bosque muy húmedo templado frío,1.0,1.0
+06260,52.1,5.1833,2,10.8606,868.5,0.7369,26,14,De Bilt,Amsterdam,Bosque húmedo templado frío,1.0,1.0
+56187,30.75,103.8667,541,16.6337,980.9727,0.9992,22,20,Liucheng / Wenjiang,Chengdu,Bosque seco templado cálido,0.6108604295824112,0.22172085916482231
+76423,24.0333,-104.6667,1872,18.4522,475.687,2.2859,23,26,"Durango, Dgo.",Durango,Floresta espinosa subtropical,0.7876619852372491,0.5753239704744981
+76471,23.6333,-103.6333,2359,16.7196,455.6176,2.1625,17,19,"Sombrerete, Zac.",Durango,Matorral espinoso templado cálido,1.0,1.0
+06601,47.5411,7.5836,316,11.3372,835.7692,0.7994,26,14,Basel / Binningen,Basel / Binningen,Bosque húmedo templado frío,0.9418666666666672,0.8837333333333344
+07299,47.6,7.5167,270,11.1923,761.8462,0.8657,26,14,Bale-Mulhouse,Basel / Binningen,Bosque húmedo templado frío,1.0,1.0
+EDTR0,47.5583,7.7417,282,11.4514,986.8708,0.6838,24,14,Herten,Basel / Binningen,Bosque húmedo templado frío,0.5762674953319333,0.15253499066386667
+D0259,47.8064,7.6387,273,11.1044,830.6714,0.7878,21,14,Müllheim,Basel / Binningen,Bosque húmedo templado frío,1.0,1.0
+04063,65.6833,-18.0833,23,4.7391,597.7038,0.4672,26,9,Akureyri,Akureyri,Bosque boreal muy húmedo,1.0,1.0
+76160,29.0667,-110.95,211,25.1674,396.6917,3.7387,12,33,"Hermosillo, Son.",Hermosillo,Floresta espinosa tropical,1.0,1.0
+76256,27.9167,-110.9,11,24.9509,206.2632,7.1285,19,32,"Empalme, Son.",Hermosillo,Matorral xerófilo tropical,1.0,1.0
+04360,65.6,-37.6333,50,2.2661,959.1,0.1392,16,5,Tasiilaq,Tasiilaq,Tundra pluvial,0.7409874001910914,0.7409874001910914
+72219,33.65,-84.1,313,17.6804,1276.7308,0.8161,26,21,Hartsfield-Jackson Atlanta,Atlanta,Bosque húmedo templado cálido,0.7130666666666675,0.426133333333335
+72215,33.3667,-84.5667,262,16.3125,1257.45,0.7645,12,21,Peachtree City,Atlanta,Bosque húmedo templado cálido,1.0,1.0
+82398,-3.7833,-38.5333,25,27.9142,1174.85,1.4002,10,35,Fortaleza / pinto Martins,Fortaleza,Bosque seco tropical,1.0,1.0
+82397,-3.7667,-38.6,26,27.0651,1562.75,1.0206,16,35,Fortaleza,Fortaleza,Bosque seco tropical,1.0,1.0
+61695,12.55,-16.2667,26,27.0246,1436.885,1.1083,20,35,Ziguinchor,Ziguinchor,Bosque seco tropical,1.0,1.0
+61697,12.4,-16.75,16,26.1328,1435.0312,1.0732,16,35,Cap-Skirring,Ziguinchor,Bosque seco tropical,1.0,1.0
+61698,12.8833,-14.9667,10,27.9854,1129.3812,1.4603,16,35,Kolda,Ziguinchor,Bosque seco tropical,1.0,1.0
+82191,-1.45,-48.4667,10,27.0149,3452.4167,0.4611,24,36,Belem,Belem,Selva húmeda tropical,1.0,1.0
+82193,-1.3833,-48.4833,16,27.1076,2522.7273,0.6332,11,36,Belem Aeroporto,Belem,Selva húmeda tropical,1.0,1.0
+76225,28.6333,-106.0833,1435,19.9623,361.8238,3.2512,21,26,"University De Chihuahua, Chihuahua, Chih.",Chihuahua,Floresta espinosa subtropical,1.0,1.0
+29570,56.0333,92.75,276,6.435,525.3333,0.7219,15,14,Krasnojarsk Opytnoe Pole,Krasnoyarsk,Bosque húmedo templado frío,0.7852197701262664,0.5704395402525329
+12375,52.1667,20.9667,106,9.8429,552.1538,1.0505,26,14,Warszawa-Okecie,Warsaw,Bosque húmedo templado frío,1.0,1.0
+12385,52.1833,22.2667,146,9.1689,563.8077,0.9583,26,14,Siedlce,Warsaw,Bosque húmedo templado frío,1.0,1.0
+56778,25.0167,102.6833,1892,16.2154,979.7115,0.9754,26,20,Kunming,Kunming,Bosque seco templado cálido,0.6182844797645703,0.2365689595291407
+56768,25.0167,101.5333,1773,16.8094,880.7375,1.1247,16,20,Chuxiong,Kunming,Bosque seco templado cálido,1.0,1.0
+62378,29.8667,31.3333,139,22.6089,18.1071,73.5811,14,24,Helwan,Cairo,Desierto subtropical,1.0,1.0
+43371,8.4833,76.95,60,28.1183,1922.1346,0.8621,26,35,Thiruvananthapuram,Thiruvananthapuram,Bosque seco tropical,0.7291625349430362,0.45832506988607236
+63450,8.9833,38.8,2355,17.4594,1215.46,0.8465,15,21,Addis Ababa,Addis Ababa,Bosque húmedo templado cálido,0.8604000000000008,0.7208000000000017
+72231,30.0,-90.0833,2,21.5936,1600.3462,0.7951,26,28,New Orleans Airport,New Orleans,Selva húmeda subtropical,1.0,1.0
+83377,-15.7833,-47.9333,1159,21.5992,1505.3182,0.8456,22,28,Brasilia,Brasilia,Selva húmeda subtropical,1.0,1.0
+63331,12.5333,37.4333,1985,20.878,1160.9364,1.0598,11,28,Gondar,Gondar,Selva húmeda subtropical,1.0,1.0
+08487,36.85,-2.3833,15,19.4577,195.5577,5.8634,26,25,Almeria / Aeropuerto,Almeria,Matorral xerófilo subtropical,1.0,1.0
+08420,37.1372,-3.6314,687,16.1694,359.3125,2.6519,24,19,Granada / Caserío Hospicio,Almeria,Matorral espinoso templado cálido,1.0,1.0
+08419,37.1833,-3.7833,567,16.1427,368.34,2.5826,25,19,Granada / Aeropuerto,Almeria,Matorral espinoso templado cálido,1.0,1.0
+76405,24.2667,-110.4167,18,25.1763,184.2885,8.0506,26,32,"La Paz, B. C. S.","La Paz, Baja California Sur",Matorral xerófilo tropical,1.0,1.0
+08430,38.0,-1.1667,61,19.503,302.1,3.8044,25,26,Murcia,Murcia,Floresta espinosa subtropical,1.0,1.0
+08429,37.95,-1.2333,75,18.9269,303.1731,3.679,26,26,Murcia / Alcantarilla,Murcia,Floresta espinosa subtropical,1.0,1.0
+08433,37.7833,-0.8,5,18.239,305.26,3.521,25,26,Murcia / San Javier,Murcia,Floresta espinosa subtropical,0.6593333333333339,0.3186666666666677
+08360,38.2833,-0.55,43,18.5547,295.3,3.7028,25,26,Alicante / El Altet,Murcia,Floresta espinosa subtropical,0.8698000000000002,0.7396000000000005
+08359,38.3667,-0.5,81,18.8401,288.7308,3.8453,26,26,Alicante,Murcia,Floresta espinosa subtropical,1.0,1.0
+08280,38.95,-1.85,702,15.0468,349.7115,2.5355,26,19,Albacete / Los Llanos,Murcia,Matorral espinoso templado cálido,1.0,1.0
+72208,32.9,-80.0333,14,19.3904,1288.6538,0.8867,26,28,Charleston Airport,"Charleston, South Carolina",Selva húmeda subtropical,1.0,1.0
+83587,-19.9333,-43.9333,850,22.276,1579.3125,0.8312,24,28,Belo Horizonte,Belo Horizonte,Selva húmeda subtropical,1.0,1.0
+83566,-19.6167,-43.5667,827,22.4308,870.7692,1.518,13,27,Confis Intnl Airport,Belo Horizonte,Bosque seco subtropical,1.0,1.0
+61291,12.5333,-7.95,380,27.4373,971.8412,1.6637,17,34,Bamako / Senou,Bamako,Bosque muy seco tropical,0.6648299994889157,0.3296599989778315
+61296,11.4167,-7.5,350,27.8868,1139.1667,1.4426,12,35,Bougouni,Bamako,Bosque seco tropical,1.0,1.0
+82246,-2.6333,-54.95,176,26.2825,1946.03,0.7959,20,35,Belterra,Santarem,Bosque seco tropical,0.6578641964866652,0.31572839297333033
+10020,55.0167,8.4167,26,9.8718,702.3346,0.8283,26,14,List / Sylt,List / Sylt,Bosque húmedo templado frío,1.0,1.0
+10022,54.8,8.95,7,9.5096,891.7368,0.6284,19,14,Leck,List / Sylt,Bosque húmedo templado frío,1.0,1.0
+D7298,54.5268,9.0425,5,9.7129,896.22,0.6387,20,14,Hattstedt,List / Sylt,Bosque húmedo templado frío,1.0,1.0
+63740,-1.3167,36.9333,1624,19.881,783.6238,1.4951,21,27,Nairobi ACC/FIC/RCC/MET/COM/,Nairobi,Bosque seco subtropical,1.0,1.0
+40199,29.55,34.95,12,24.8462,20.6731,70.8256,26,31,Eilat,Eilat,Desierto tropical,1.0,1.0
+40310,30.1667,35.7833,1069,18.5123,37.187,29.3364,23,24,Ma'An,Eilat,Desierto subtropical,0.8415333333333331,0.6830666666666663
+10865,48.1333,11.55,520,10.4728,948.9115,0.6504,26,14,München,Munich,Bosque húmedo templado frío,0.8026182158742845,0.605236431748569
+D7431,48.013,11.5524,604,8.9782,1074.9,0.4922,18,15,Oberhaching-Laufzorn,Munich,Bosque muy húmedo templado frío,0.9168097975297727,0.8336195950595453
+10866,48.35,11.7833,453,9.6157,757.1154,0.7484,26,14,Munich Airport,Munich,Bosque húmedo templado frío,1.0,1.0
+D6346,48.207,11.2035,530,9.4346,861.6947,0.6452,19,14,Maisach-Galgen,Munich,Bosque húmedo templado frío,1.0,1.0
+48455,13.7333,100.5667,2,28.9553,1760.68,0.9691,25,35,Bangkok,Bangkok,Bosque seco tropical,1.0,1.0
+48453,13.6664,100.6061,1,28.9289,1749.5,0.9744,15,35,Bangna Agromet / Ban Khlong Samrong,Bangkok,Bosque seco tropical,1.0,1.0
+D2201,54.575,13.1044,1,9.718,581.972,0.984,25,14,Hiddensee-Vitte,Hiddensee-Vitte,Bosque húmedo templado frío,1.0,1.0
+10091,54.6833,13.4333,42,9.3647,552.2538,0.9993,26,14,Arkona,Hiddensee-Vitte,Bosque húmedo templado frío,1.0,1.0
+10093,54.3667,13.4833,40,9.4475,671.15,0.8295,20,14,Putbus,Hiddensee-Vitte,Bosque húmedo templado frío,1.0,1.0
+D6199,54.2484,13.0418,16,9.2358,670.4917,0.8117,24,14,Steinhagen-Negast,Hiddensee-Vitte,Bosque húmedo templado frío,1.0,1.0
+10180,54.3333,12.7167,7,9.3548,640.7308,0.8604,26,14,Barth,Hiddensee-Vitte,Bosque húmedo templado frío,1.0,1.0
+10184,54.1,13.4,2,9.6561,610.2385,0.9325,26,14,Greifswald,Hiddensee-Vitte,Bosque húmedo templado frío,1.0,1.0
+D5097,54.0661,12.7675,10,9.2754,610.8727,0.8948,22,14,Tribsees,Hiddensee-Vitte,Bosque húmedo templado frío,1.0,1.0
+63661,1.0167,35.0,1890,19.4951,1433.2917,0.8015,12,28,Kitale,Eldoret,Selva húmeda subtropical,1.0,1.0
+40800,32.4667,51.7167,1590,17.7393,131.38,7.9569,25,18,Esfahan,Isfahan,Matorral xerófilo templado cálido,0.6738,0.3475999999999999
+40798,32.3333,50.85,2078,12.1294,288.1412,2.4807,17,19,Shahre-Kord,Isfahan,Matorral espinoso templado cálido,0.5862666666666669,0.17253333333333387
+72493,37.7167,-122.2333,2,14.4189,412.2333,2.0612,15,19,Metro Oakland International  Airport,San Francisco,Matorral espinoso templado cálido,1.0,1.0
+72494,37.6167,-122.3667,3,14.9186,473.2885,1.8575,26,19,San Francisco Airport,San Francisco,Matorral espinoso templado cálido,0.8168329083965356,0.6336658167930711
+72585,37.6589,-122.1218,16,15.313,393.648,2.2924,25,19,Hayward / Russell City,San Francisco,Matorral espinoso templado cálido,1.0,1.0
+96471,5.9333,116.05,3,27.5516,2876.4615,0.5644,26,36,Kota Kinabalu,Kota Kinabalu,Selva húmeda tropical,1.0,1.0
+96465,5.3,115.25,30,27.7644,3514.5,0.4655,26,36,Labuan,Kota Kinabalu,Selva húmeda tropical,1.0,1.0
+47605,36.5833,136.6333,6,15.3221,2445.9231,0.3692,26,22,Kanazawa,Kanazawa,Bosque muy húmedo templado cálido,1.0,1.0
+47600,37.3833,136.9,5,14.0426,2235.9615,0.3701,26,22,Wajima,Kanazawa,Bosque muy húmedo templado cálido,1.0,1.0
+87418,-32.8333,-68.7833,705,17.5112,231.1923,4.4635,26,18,Mendoza Aerodrome,Mendoza,Matorral xerófilo templado cálido,0.8258666666666675,0.651733333333335
+87311,-31.5667,-68.8667,597,18.2131,96.3462,11.14,26,24,San Juan Aerodrome,Mendoza,Desierto subtropical,0.6420666666666671,0.2841333333333343
+32583,52.9833,158.65,0,4.89,1175.1067,0.2452,15,10,Petropavlovsk-Kamchatskij,Petropavlovsk-Kamchatsky,Bosque boreal pluvial,1.0,1.0
+32562,52.9333,156.5667,27,4.1792,814.775,0.3023,12,9,Bol'Sheretskiy,Petropavlovsk-Kamchatsky,Bosque boreal muy húmedo,1.0,1.0
+27612,55.8333,37.6167,156,8.1779,732.4615,0.6579,26,14,Moskva,Moscow,Bosque húmedo templado frío,1.0,1.0
+42807,22.5333,88.3333,5,27.1059,1829.8958,0.8729,24,35,Calcutta / Alipore,Kolkata,Bosque seco tropical,1.0,1.0
+41936,23.1833,89.1667,6,25.3139,1627.1917,0.9168,12,35,Jessore,Kolkata,Bosque seco tropical,1.0,1.0
+47604,37.9167,139.05,2,14.3773,1874.3333,0.452,18,21,Niigata,Niigata,Bosque húmedo templado cálido,0.8744899179978951,0.7489798359957902
+47570,37.4833,139.9167,212,12.3897,1245.6538,0.5861,26,21,Wakamatsu,Niigata,Bosque húmedo templado cálido,0.7597999999999997,0.5195999999999994
+85488,-29.9,-71.2,142,13.7493,77.1087,10.5078,23,17,La Serena,La Serena,Desierto templado cálido,1.0,1.0
+47662,35.6833,139.7667,5,16.6699,1633.7115,0.6013,26,21,Tokyo,Tokyo,Bosque húmedo templado cálido,1.0,1.0
+83361,-15.55,-56.1167,151,26.8877,1409.0294,1.1245,17,35,Cuiaba,Cuiaba,Bosque seco tropical,1.0,1.0
+65503,12.35,-1.5167,316,28.2694,839.7619,1.9838,21,34,Ouagadougou,Ouagadougou,Bosque muy seco tropical,1.0,1.0
+65518,11.15,-1.15,320,27.7929,1022.775,1.6014,20,35,Po,Ouagadougou,Bosque seco tropical,0.6299552075602666,0.25991041512053314
+82098,0.0333,-50.05,15,27.5563,2487.7381,0.6528,21,36,Macapa,Macapa,Selva húmeda tropical,1.0,1.0
+60686,21.3333,0.95,398,26.2883,34.25,45.2313,10,31,Bordji B. Mokhtar,Bordji B. Mokhtar,Desierto tropical,1.0,1.0
+26063,59.9667,30.3,4,7.8692,699.5,0.663,26,14,St. Peterburg,Saint Petersburg,Bosque húmedo templado frío,1.0,1.0
+26069,59.35,30.1333,91,6.792,689.9,0.5802,22,14,Belogorka,Saint Petersburg,Bosque húmedo templado frío,1.0,1.0
+22892,60.7167,28.7333,15,7.1688,727.9826,0.5803,23,14,Vyborg,Saint Petersburg,Bosque húmedo templado frío,1.0,1.0
+60355,36.9333,6.95,7,19.3481,661.0,1.7249,18,27,Skikda,Skikda,Bosque seco subtropical,1.0,1.0
+60403,36.4667,7.4667,227,18.1,578.6818,1.8432,22,27,Guelma,Skikda,Bosque seco subtropical,0.5666666666666677,0.13333333333333525
+60360,36.8333,7.8167,4,18.0651,642.0769,1.658,26,27,Annaba,Skikda,Bosque seco subtropical,0.5434000000000007,0.08680000000000138
+60419,36.2833,6.6167,694,16.0154,467.3462,2.0195,26,19,Constantine,Skikda,Matorral espinoso templado cálido,0.8897457259983597,0.7794914519967193
+60405,36.5,7.7167,0,18.9722,611.6667,1.8278,12,27,Guelma / Bouchegouf,Skikda,Bosque seco subtropical,1.0,1.0
+60351,36.8833,5.8167,2,18.5785,976.6731,1.121,26,27,Jijel Achouat,Skikda,Bosque seco subtropical,0.6362093321135287,0.2724186642270574
+60423,36.2833,7.9667,680,15.9466,842.1364,1.1159,22,20,Souk Ahras,Skikda,Bosque seco templado cálido,1.0,1.0
+60421,35.8833,7.1167,889,15.9536,364.1957,2.5814,23,19,Oum El Bouaghi,Skikda,Matorral espinoso templado cálido,1.0,1.0
+47772,34.6833,135.5167,23,17.3141,1360.7885,0.7498,26,21,Osaka,Osaka,Bosque húmedo templado cálido,0.9572666666666668,0.9145333333333336
+86218,-25.2667,-57.6333,101,23.1923,1421.76,0.9613,25,28,Asuncion / Aeropuerto,Asuncion,Selva húmeda subtropical,1.0,1.0
+86221,-25.6333,-57.1333,116,22.7906,1442.5,0.9311,16,28,Paraguari / Establecimiento La Norma,Asuncion,Selva húmeda subtropical,1.0,1.0
+87162,-26.2,-58.2333,59,22.5813,1335.34,0.9965,25,28,Formosa Aerodrome,Asuncion,Selva húmeda subtropical,1.0,1.0
+86234,-25.45,-56.3667,0,22.2036,1621.4286,0.807,14,28,Cnel. Oviedo,Asuncion,Selva húmeda subtropical,1.0,1.0
+86233,-25.75,-56.4333,161,22.4315,1657.5087,0.7975,23,28,Villarrica,Asuncion,Selva húmeda subtropical,1.0,1.0
+86192,-24.65,-56.4333,0,23.3396,1678.6875,0.8193,16,28,San Estanislao,Asuncion,Selva húmeda subtropical,0.9402666666666661,0.8805333333333323
+86170,-24.75,-58.8333,92,22.7175,1237.1789,1.0821,19,28,Gral. Bruguez  / Colonia General Bruguez,Asuncion,Selva húmeda subtropical,1.0,1.0
+86185,-24.0833,-57.0833,80,23.2167,1407.6,0.972,15,28,San Pedro / Antequera,Asuncion,Selva húmeda subtropical,1.0,1.0
+71964,60.71,-135.07,706,4.7083,290.3231,0.9557,13,8,Whitehorse Airport,Whitehorse,Bosque boreal húmedo,1.0,1.0
+71773,60.73,-135.1,707,5.038,288.5312,1.029,16,8,Whitehorse,Whitehorse,Bosque boreal húmedo,1.0,1.0
+C0IZC,60.88,-135.18,655,4.8283,332.6733,0.8553,15,8,Mayo Road,Whitehorse,Bosque boreal húmedo,1.0,1.0
+J32S7,60.95,-135.57,671,4.4114,291.0,0.8933,11,8,Takhini River Ranch,Whitehorse,Bosque boreal húmedo,1.0,1.0
+83WTR,61.03,-137.05,830,4.4542,296.7333,0.8846,12,8,Otter Falls Ncpc,Whitehorse,Bosque boreal húmedo,1.0,1.0
+71045,60.17,-132.73,705,4.5696,315.5647,0.8533,17,8,Teslin,Whitehorse,Bosque boreal húmedo,1.0,1.0
+72793,47.45,-122.3167,131,11.7583,987.8462,0.7014,26,14,Seattle-Tacoma Airport,Seattle,Bosque húmedo templado frío,0.5705666081371543,0.14113321627430864
+43057,18.9,72.8167,10,27.8538,2424.875,0.6769,24,36,Bombay / Colaba,Mumbai,Selva húmeda tropical,1.0,1.0
+43063,18.5333,73.85,555,25.1287,888.86,1.666,25,34,Poona,Mumbai,Bosque muy seco tropical,1.0,1.0
+42647,23.0667,72.6333,55,27.0946,853.1154,1.8716,26,34,Ahmadabad,Ahmedabad,Bosque muy seco tropical,1.0,1.0
+47108,37.5667,126.9667,86,13.3718,1419.6923,0.555,26,21,Seoul,Seoul,Bosque húmedo templado cálido,1.0,1.0
+47112,37.4833,126.6333,69,13.0745,1211.25,0.6361,16,21,Inchon,Seoul,Bosque húmedo templado cálido,1.0,1.0
+85245,-17.8,-63.1833,418,24.6276,1408.1562,1.0306,16,35,Santa Cruz / El Trompillo,Santa Cruz de la Sierra,Bosque seco tropical,0.9184000000000007,0.8368000000000013
+85244,-17.6333,-63.1333,373,24.7608,1311.7235,1.1124,17,35,Viru-Viru,Santa Cruz de la Sierra,Bosque seco tropical,1.0,1.0
+82915,-9.9667,-67.8,160,25.4982,2003.2895,0.7501,19,36,Rio Branco,Rio Branco,Selva húmeda tropical,0.509483693657625,0.01896738731525005
+60656,27.6667,-8.1333,431,23.1373,52.12,26.1605,25,24,Tindouf,Tindouf,Desierto subtropical,1.0,1.0
+ZTGMX,53.88,-122.77,579,7.0379,581.8682,0.7128,22,14,Prince George Stp,Prince George,Bosque húmedo templado frío,1.0,1.0
+CXWHR,53.89,-122.67,680,6.365,519.2267,0.7224,15,14,Prince George Airport,Prince George,Bosque húmedo templado frío,0.717745910094413,0.43549182018882604
+71896,53.88,-122.68,691,6.2662,439.3765,0.8404,17,13,Prince George,Prince George,Estepa templada fría,0.8549333333333339,0.7098666666666678
+I5VMQ,54.03,-124.02,638,6.8142,478.345,0.8395,20,13,Vanderhoof,Prince George,Estepa templada fría,0.7555063062615197,0.5110126125230394
+71103,53.0333,-122.5167,545,6.875,500.99,0.8087,10,14,Quesnel Airport,Prince George,Bosque húmedo templado frío,0.5114148477501121,0.02282969550022429
+71192,53.03,-122.51,545,7.2103,441.7231,0.9619,13,13,Quesnel,Prince George,Estepa templada fría,1.0,1.0
+71779,53.03,-122.51,545,7.2083,436.9562,0.9722,16,13,Quesnel Airport,Prince George,Estepa templada fría,1.0,1.0
+JUL7G,54.46,-124.29,688,6.6743,373.7333,1.0524,12,13,Fort St James,Prince George,Estepa templada fría,1.0,1.0
+72698,45.5833,-122.6,8,12.8792,913.1923,0.8311,26,20,Portland International  Airport,"Portland, Oregon",Bosque seco templado cálido,1.0,1.0
+72694,44.9,-123.0,64,12.2697,963.152,0.7507,25,20,Salem McNary Field,"Portland, Oregon",Bosque seco templado cálido,0.6798000000000002,0.35960000000000036
+41923,23.7667,90.3833,8,26.025,1983.7667,0.7731,15,35,Dhaka,Dhaka,Bosque seco tropical,0.5470305272298361,0.09406105445967228
+41950,22.75,90.3667,3,25.2583,2116.5273,0.7033,11,36,Barisal,Dhaka,Selva húmeda tropical,0.8267963894386732,0.6535927788773463
+41907,24.1333,89.05,13,24.734,1441.1083,1.0114,12,35,Ishurdi,Dhaka,Bosque seco tropical,0.9893333333333345,0.978666666666669
+48097,16.7667,96.1667,14,27.5167,2868.3929,0.5653,14,36,Yangon,Yangon,Selva húmeda tropical,1.0,1.0
+47159,35.1,129.0333,69,15.174,1578.9231,0.5663,26,21,Pusan,Busan,Bosque húmedo templado cálido,1.0,1.0
+87576,-34.8167,-58.5333,20,17.2381,987.8846,1.0283,26,20,Ezeiza Aerodrome,Buenos Aires,Bosque seco templado cálido,0.5703422881454756,0.1406845762909512
+86560,-34.45,-57.8333,23,17.465,1035.5,0.9939,10,21,Colonia,Buenos Aires,Bosque húmedo templado cálido,0.7013102142337004,0.40262042846740087
+85934,-53.0,-70.85,37,6.3756,352.0,1.0674,26,13,Punta Arenas,Punta Arenas,Estepa templada fría,1.0,1.0
+62306,31.3333,27.2167,25,20.4657,116.8269,10.3233,26,24,Mersa Matruh,Mersa Matruh,Desierto subtropical,0.8902223775979999,0.7804447551959999
+L1YUU,48.41,-89.28,200,7.07,553.3067,0.753,15,14,Thunder Bay Burwood,Thunder Bay,Bosque húmedo templado frío,1.0,1.0
+NLAUF,48.37,-89.32,199,6.8644,588.5909,0.6873,11,14,Thunder Bay,Thunder Bay,Bosque húmedo templado frío,1.0,1.0
+71667,48.37,-89.33,199,6.7767,618.195,0.646,20,14,Thunder Bay CS,Thunder Bay,Bosque húmedo templado frío,1.0,1.0
+71201,49.3,-123.12,2,11.4439,1474.3909,0.4574,22,15,Vancouver Harbour CS,Vancouver,Bosque muy húmedo templado frío,0.8707333333333338,0.7414666666666676
+71784,49.35,-123.19,170,10.7663,1902.2,0.3335,21,15,West Vancouver,Vancouver,Bosque muy húmedo templado frío,0.7893242353134617,0.5786484706269235
+71892,49.19,-123.18,4,10.5888,1130.2,0.5521,26,15,Vancouver International Airport,Vancouver,Bosque muy húmedo templado frío,1.0,1.0
+BGOOC,49.38,-123.08,1103,6.1444,2112.6778,0.1714,18,16,N Vanc Grouse Mtn Resort,Vancouver,Bosque pluvial templado frío,0.6925333333333334,0.3850666666666669
+71037,49.33,-123.26,14,11.153,1184.1,0.5551,14,15,Point Atkinson,Vancouver,Bosque muy húmedo templado frío,1.0,1.0
+Z0VYG,49.18,-123.19,2,10.995,1055.48,0.6139,10,15,Vancouver Sea Island Ccg,Vancouver,Bosque muy húmedo templado frío,0.8115969668513578,0.6231939337027157
+YGHB9,49.17,-123.09,3,10.8613,1188.52,0.5385,20,15,Richmond Nature Park,Vancouver,Bosque muy húmedo templado frío,1.0,1.0
+42867,21.1,79.05,308,26.4885,1204.2308,1.2962,26,35,Nagpur Sonegaon,Nagpur,Bosque seco tropical,1.0,1.0
+91557,-17.7,168.3,20,24.8333,2376.8909,0.6157,11,36,Bauerfield Efate,Port Vila,Selva húmeda tropical,1.0,1.0
+62337,31.0833,33.8167,31,20.6775,79.5,15.3273,17,24,El Arish,El Arish,Desierto subtropical,1.0,1.0
+40190,31.25,34.8,280,20.7685,175.7611,6.9634,18,25,Beer Sheva City / Beersheba,El Arish,Matorral xerófilo subtropical,1.0,1.0
+40179,32.0,34.8167,30,20.9051,532.9615,2.3115,26,27,Bet Dagan,El Arish,Bosque seco subtropical,0.8684128986156932,0.7368257972313863
+40180,32.0,34.9,40,21.3271,522.125,2.4071,24,27,Ben-Gurion International Airport,El Arish,Bosque seco subtropical,0.7498685740028215,0.49973714800564295
+94767,-33.9,151.2,6,18.875,1039.5192,1.07,26,28,Sydney Airport,Sydney,Selva húmeda subtropical,0.7236656205252956,0.4473312410505912
+87344,-31.3167,-64.2167,484,17.2593,796.75,1.2765,26,20,Cordoba Aerodrome,Cordoba,Bosque seco templado cálido,0.9938000000000002,0.9876000000000005
+87349,-31.6667,-63.8833,338,17.4899,671.8043,1.5342,23,20,Pilar Observatorio,Cordoba,Bosque seco templado cálido,0.8400666666666675,0.680133333333335
+87328,-31.95,-65.1333,561,18.564,626.5,1.7462,25,27,Villa Dolores Aerodrome,Cordoba,Bosque seco subtropical,0.876,0.752
+61091,12.9833,8.9333,402,26.8392,655.2353,2.4138,17,34,Magaria,Kano,Bosque muy seco tropical,1.0,1.0
+84377,-3.75,-73.25,125,25.9437,3348.16,0.4566,25,36,Iquitos,Iquitos,Selva húmeda tropical,1.0,1.0
+60001,27.8167,-17.8833,32,21.6493,181.875,7.0147,24,25,Hierro / Aeropuerto,Hierro / Aeropuerto,Matorral xerófilo subtropical,1.0,1.0
+60005,28.6167,-17.75,29,21.1803,326.4318,3.8236,22,26,La Palma / Aeropuerto,Hierro / Aeropuerto,Floresta espinosa subtropical,1.0,1.0
+60025,28.05,-16.5667,64,21.7007,123.76,10.3331,25,24,Tenerife Sur,Hierro / Aeropuerto,Desierto subtropical,0.5575319719511038,0.11506394390220764
+60010,28.3,-16.5,2367,10.6737,297.1316,2.1169,19,13,Izana,Hierro / Aeropuerto,Estepa templada fría,1.0,1.0
+71612,45.5,-73.58,73,9.642,1122.5625,0.5062,24,15,Montreal McTavish,Montreal,Bosque muy húmedo templado frío,1.0,1.0
+71371,45.52,-73.42,27,9.2062,892.0438,0.6082,16,14,Montreal Saint Hubert Airport,Montreal,Bosque húmedo templado frío,1.0,1.0
+71627,45.47,-73.74,36,9.4321,1050.6615,0.529,26,15,Montreal International Airport,Montreal,Bosque muy húmedo templado frío,0.785191758338069,0.570383516676138
+SOK6B,45.47,-73.74,32,9.3971,930.1529,0.5954,17,14,Montreal/pierre Elliott Trudeau Intl,Montreal,Bosque húmedo templado frío,0.9178408267508544,0.8356816535017089
+3NDQ8,45.38,-73.43,30,9.1711,868.4765,0.6223,17,14,Laprairie,Montreal,Bosque húmedo templado frío,1.0,1.0
+ADI6G,45.65,-73.73,53,9.2109,882.8,0.6149,13,14,Auteuil,Montreal,Bosque húmedo templado frío,1.0,1.0
+N4D49,45.5,-73.85,23,9.281,1021.4571,0.5354,14,15,Ste Genevieve,Montreal,Bosque muy húmedo templado frío,0.6225144553763915,0.245028910752783
+JVOIG,45.7,-73.5,9,9.2114,1004.9,0.5402,19,15,Riviere Des Prairies,Montreal,Bosque muy húmedo templado frío,0.5282077700659595,0.05641554013191907
+48820,21.0167,105.8,6,24.4571,1638.7769,0.8795,13,35,Ha Noi,Hanoi,Bosque seco tropical,0.8047333333333336,0.6094666666666673
+48825,20.9667,105.7667,6,24.6994,1875.8846,0.7759,13,35,Haiphong / Cat Bi / Catbi / Dong Ya,Hanoi,Bosque seco tropical,0.8697156824643635,0.739431364928727
+48826,20.8,106.6333,119,23.6314,1666.7308,0.8355,26,28,Phu Lien,Hanoi,Selva húmeda subtropical,0.7457333333333338,0.4914666666666676
+48830,21.8333,106.7667,258,21.8046,1405.575,0.9142,20,28,Lang Son,Hanoi,Selva húmeda subtropical,1.0,1.0
+48840,19.8,105.7833,7,24.2897,1747.2857,0.8192,21,35,Thanh Hoa,Hanoi,Bosque seco tropical,0.6931333333333333,0.3862666666666665
+48855,16.0333,108.1833,7,26.2907,2541.75,0.6095,26,36,Da Nang,Da Nang,Selva húmeda tropical,1.0,1.0
+48852,16.4,107.6833,17,25.2937,3566.9286,0.4179,21,36,Hue,Da Nang,Selva húmeda tropical,1.0,1.0
+08011,43.55,-6.0333,127,13.9303,1057.08,0.7766,25,21,Asturias Airport,Asturias Airport,Bosque húmedo templado cálido,0.8203382570652575,0.6406765141305151
+08015,43.35,-5.8667,335,13.6202,1032.2038,0.7776,26,21,Oviedo,Asturias Airport,Bosque húmedo templado cálido,0.6829113877787982,0.36582277555759646
+08014,43.5333,-5.6333,3,15.1663,967.9231,0.9234,26,20,Gijon,Asturias Airport,Bosque seco templado cálido,0.6881426509370066,0.3762853018740131
+08055,42.5833,-5.65,926,11.4369,491.4423,1.3714,26,13,Leon / Virgen Del Camino,Asturias Airport,Estepa templada fría,0.599624217989648,0.1992484359792961
+08053,42.5333,-6.5833,550,13.6833,632.8846,1.2741,26,20,Ponferrada,Asturias Airport,Bosque seco templado cálido,1.0,1.0
+94865,-37.9,144.8,18,14.9226,482.5786,1.8223,14,19,Point Cook,Melbourne,Matorral espinoso templado cálido,0.7046566175288502,0.40931323505770045
+94866,-37.7,144.8,132,14.9186,505.8077,1.7381,26,20,Melbourne Airport,Melbourne,Bosque seco templado cálido,0.5666436187300405,0.1332872374600811
+68816,-33.9833,18.6,42,17.3333,479.6385,2.1296,26,19,Cape Town Airport,Cape Town,Matorral espinoso templado cálido,0.7399225124324831,0.47984502486496616
+78720,14.05,-87.2167,994,22.1444,928.0333,1.4062,15,27,Tegucigalpa,Tegucigalpa,Bosque seco subtropical,0.9310060853668247,0.8620121707336494
+08314,39.8667,4.2333,87,17.517,573.0,1.8015,25,20,Menorca / Mahon,Menorca / Mahon,Bosque seco templado cálido,0.8220000000000004,0.6440000000000008
+08306,39.55,2.7333,4,17.324,420.44,2.4282,25,19,Palma De Mallorca / Son San Juan,Menorca / Mahon,Matorral espinoso templado cálido,0.9506666666666655,0.9013333333333311
+OPUOY,44.63,-63.51,24,8.6525,1369.2176,0.3724,17,15,Shearwater RCS,Halifax,Bosque muy húmedo templado frío,1.0,1.0
+ELDCN,44.72,-63.48,62,8.4598,1291.8824,0.3859,17,15,Lake Major,Halifax,Bosque muy húmedo templado frío,1.0,1.0
+72202,25.7833,-80.3167,4,25.4798,1706.2308,0.88,26,35,Miami International Airport,Miami,Bosque seco tropical,1.0,1.0
+74783,26.0726,-80.1527,3,25.4042,1533.9091,0.976,22,35,Fort Lauderdale,Miami,Bosque seco tropical,1.0,1.0
+43128,17.45,78.4667,530,26.6891,919.8846,1.7098,26,34,Hyderabad Airport,Hyderabad,Bosque muy seco tropical,0.9819008368283377,0.9638016736566755
+91592,-22.2667,166.45,69,23.4631,1078.3462,1.2822,26,28,Noumea Nlle-Caledonie,Noumea,Selva húmeda subtropical,0.8579333333333329,0.7158666666666658
+08219,40.65,-3.7333,0,13.7202,556.5,1.4529,26,20,Madri-Colmenar,Madri-Colmenar,Bosque seco templado cálido,1.0,1.0
+08222,40.4167,-3.6833,655,15.7293,435.88,2.1266,25,19,Madrid,Madri-Colmenar,Matorral espinoso templado cálido,1.0,1.0
+08221,40.45,-3.55,609,15.1378,392.5385,2.2726,26,19,Madrid / Barajas,Madri-Colmenar,Matorral espinoso templado cálido,1.0,1.0
+08215,40.7833,-4.0167,1894,7.8244,1329.4231,0.3468,26,15,Navacerrada,Madri-Colmenar,Bosque muy húmedo templado frío,1.0,1.0
+08223,40.3833,-3.7833,690,15.6798,411.2885,2.2466,26,19,Madrid / Cuatro Vientos,Madri-Colmenar,Matorral espinoso templado cálido,1.0,1.0
+08227,40.4833,-3.45,607,14.9715,373.7917,2.3603,24,19,Madrid / Torrejon,Madri-Colmenar,Matorral espinoso templado cálido,1.0,1.0
+08224,40.3,-3.7167,620,15.9244,367.2308,2.5554,26,19,Madrid / Getafe,Madri-Colmenar,Matorral espinoso templado cálido,1.0,1.0
+08213,40.95,-4.1167,1005,12.8811,469.8462,1.6156,26,19,Segovia,Madri-Colmenar,Matorral espinoso templado cálido,0.8589580571510593,0.7179161143021187
+08226,40.6667,-3.1667,639,14.2514,462.8167,1.8146,12,19,Guadalajara,Madri-Colmenar,Matorral espinoso templado cálido,0.9459486886433881,0.8918973772867762
+93110,-37.0,174.8,7,16.1239,1167.1333,0.8141,15,21,Auckland Aerodrome Aws,Auckland,Bosque húmedo templado cálido,1.0,1.0
+93201,-38.1667,174.7,27,16.8899,2141.7292,0.4647,24,22,Port Taharoa,Auckland,Bosque muy húmedo templado cálido,0.8951043096805655,0.7902086193611311
+68368,-26.1333,28.2333,1694,16.6864,671.2818,1.4649,22,20,Johannesburg Airport,Johannesburg,Bosque seco templado cálido,1.0,1.0
+68263,-25.9167,28.2167,1523,18.7132,750.2583,1.4699,12,27,Pretoria Irene,Johannesburg,Bosque seco subtropical,0.975466666666667,0.9509333333333341
+68262,-25.7333,28.1833,1330,19.2367,610.35,1.8573,10,27,Pretoria,Johannesburg,Bosque seco subtropical,1.0,1.0
+87925,-51.6167,-69.2833,20,7.7917,274.8269,1.6707,26,13,Rio Gallegos Aerodrome,Rio Gallegos,Estepa templada fría,1.0,1.0
+80398,-4.1667,-69.95,84,25.9205,3373.625,0.4528,24,36,Leticia / Vasquez Cobo,Leticia,Selva húmeda tropical,1.0,1.0
+60015,28.4667,-16.3167,632,17.0667,503.4231,1.9978,26,20,Tenerife / Los Rodeos,Izana,Bosque seco templado cálido,0.5393732897105696,0.07874657942113927
+60020,28.45,-16.25,35,21.9511,224.4565,5.7632,23,25,"Santa Cruz De Tene-Rife, Cmz",Izana,Matorral xerófilo subtropical,1.0,1.0
+60030,27.9333,-15.3833,23,21.516,127.0385,9.9808,26,25,Gran Canaria - Canary Islands,Izana,Matorral xerófilo subtropical,0.5933507530620782,0.18670150612415637
+47412,43.05,141.3333,17,10.1494,1148.3846,0.5208,26,15,Sapporo,Sapporo,Bosque muy húmedo templado frío,1.0,1.0
+47421,42.8,140.2333,33,9.566,1285.1923,0.4386,26,15,Suttsu,Sapporo,Bosque muy húmedo templado frío,1.0,1.0
+41660,30.25,66.8833,1587,17.8758,212.6667,4.9534,21,18,Quetta Airport,Quetta,Matorral xerófilo templado cálido,0.5827999999999989,0.16559999999999775
+41696,29.0333,66.5833,2015,14.7667,177.2529,4.9094,17,18,Kalat / Zi?rat Sh?h-i-Mard?n,Quetta,Matorral xerófilo templado cálido,1.0,1.0
+48900,10.8167,106.6667,19,27.6518,1789.3571,0.9107,14,35,Ho Chi Minh,Ho Chi Minh City,Bosque seco tropical,1.0,1.0
+02981,59.7833,21.3833,9,7.836,548.72,0.8416,25,14,Uto,Uto,Bosque húmedo templado frío,1.0,1.0
+93439,-41.3333,174.8,12,14.2048,1003.9714,0.8338,14,21,Wellington Aerodrome Aws,Wellington,Bosque húmedo templado cálido,0.5228726880477144,0.045745376095428725
+93420,-40.9,174.9833,7,13.65,1051.25,0.7652,16,21,Paraparaumu Aws,Wellington,Bosque húmedo templado cálido,0.7884232019216775,0.576846403843355
+67341,-25.9167,32.5667,39,23.7174,841.9083,1.6601,12,27,Maputo / Mavalane,Maputo,Bosque seco subtropical,0.6883999999999991,0.3767999999999982
+67335,-25.05,33.6333,4,23.62,1064.4,1.3077,10,28,Xai Xai,Maputo,Selva húmeda subtropical,0.7533333333333326,0.5066666666666653
+36974,41.4333,76.0,2039,7.8851,324.9783,1.4299,23,13,Naryn,Naryn,Estepa templada fría,1.0,1.0
+36927,42.4667,76.1833,1660,8.9446,149.725,3.5205,20,12,Rybacje,Naryn,Matorral templado frío,1.0,1.0
+96035,3.5667,98.6833,25,27.3256,2255.2038,0.714,26,36,Medan / Polonia,Medan,Selva húmeda tropical,1.0,1.0
+96033,3.8,98.7,3,28.0162,2135.5556,0.7731,18,36,Belawan,Medan,Selva húmeda tropical,0.8784458383263356,0.7568916766526712
+47575,40.8167,140.7667,3,11.1429,1418.9615,0.4628,26,15,Aomori,Aomori,Bosque muy húmedo templado frío,1.0,1.0
+87860,-45.7833,-67.5,58,13.3109,250.4615,3.1319,26,19,Comodoro Rivadavia Aerodrome,Comodoro Rivadavia,Matorral espinoso templado cálido,0.5106430396758883,0.02128607935177662
+41675,30.2,71.4333,122,24.4096,238.0846,6.0418,26,32,Multan,Multan,Matorral xerófilo tropical,0.7730666666666673,0.5461333333333347
+91938,-17.55,-149.6167,2,26.6577,1489.1154,1.0549,26,35,Tahiti-Faaa,Papeete,Bosque seco tropical,1.0,1.0
+68588,-29.9667,30.95,14,21.1162,978.7389,1.2714,18,27,"Durban, Durban International Airport",Durban,Bosque seco subtropical,0.6240162167015768,0.24803243340315362
+68592,-29.6017,31.13,105,20.6301,960.1846,1.2661,13,27,King Shaka Int'l Airport / Densainagar,Durban,Bosque seco subtropical,0.7344651899554098,0.46893037991081954
+67083,-18.8,47.4833,1279,18.8062,1321.6391,0.8385,23,28,Antananarivo / Ivato,Antananarivo,Selva húmeda subtropical,1.0,1.0
+02778,61.8,29.317,143,6.5094,617.5696,0.6211,23,14,Punkaharju / Putikko,Punkaharju / Putikko,Bosque húmedo templado frío,1.0,1.0
+22802,61.7167,30.7167,18,6.5401,694.7769,0.5547,26,14,Sortavala,Punkaharju / Putikko,Bosque húmedo templado frío,1.0,1.0
+37126,43.7333,42.6667,2070,4.9987,625.8808,0.4707,26,9,Musht / Shadzhatmaz,Mestia,Bosque boreal muy húmedo,1.0,1.0
+37196,43.1167,41.7333,952,5.4091,1860.9545,0.1713,11,10,Zemo-Azhara / Nakhari,Mestia,Bosque boreal pluvial,0.9158288712152434,0.9158288712152434
+98425,14.5833,120.9833,16,28.5206,2386.3467,0.7043,15,36,Manila,Manila,Selva húmeda tropical,1.0,1.0
+98430,14.6333,121.0167,45,27.7705,2863.5227,0.5715,22,36,Science Garden,Manila,Selva húmeda tropical,1.0,1.0
+98429,14.5167,121.0,14,28.1076,2169.3091,0.7636,11,36,Ninoy Aquino Inter-National Airport,Manila,Selva húmeda tropical,0.9689425361815402,0.9378850723630805
+98330,15.4833,120.9667,31,28.1809,1892.9412,0.8773,17,35,Cabanatuan,Manila,Bosque seco tropical,0.8174816094752089,0.6349632189504177
+02978,60.1833,24.95,4,7.676,673.8846,0.6712,26,14,Helsinki Kaisaniemi / Harju,Helsinki Kaisaniemi / Harju,Bosque húmedo templado frío,1.0,1.0
+02974,60.3167,24.9667,51,7.3657,701.6462,0.6186,26,14,Helsinki-Vantaa,Helsinki Kaisaniemi / Harju,Bosque húmedo templado frío,1.0,1.0
+87828,-43.2,-65.2667,39,13.8346,196.2115,4.1551,26,18,Trelew Aerodrome,Trelew,Matorral xerófilo templado cálido,1.0,1.0
+96633,-1.2667,116.9,3,27.5697,2901.9091,0.5599,22,36,Balikpapan / Sepinggan,Balikpapan,Selva húmeda tropical,1.0,1.0
+96607,-0.6167,117.15,230,28.2358,2566.06,0.6484,10,36,Samarinda / Temindung,Balikpapan,Selva húmeda tropical,1.0,1.0
+91753,-13.2333,-176.1667,23,27.4823,3164.0833,0.5118,24,36,Hihifo Ile Wallis,Hihifo Ile Wallis,Selva húmeda tropical,1.0,1.0
+91843,-21.2,-159.8167,7,24.6575,1820.5421,0.7981,19,35,Rarotonga,Rarotonga,Bosque seco tropical,0.9383333333333326,0.8766666666666652
+07015,50.5667,3.1,48,11.3827,748.1923,0.8965,26,14,Lille,Lille,Bosque húmedo templado frío,0.9115333333333334,0.8230666666666668
+62941,4.8667,31.6,460,28.2908,993.81,1.6776,10,34,Juba,Juba,Bosque muy seco tropical,0.5358321444673741,0.0716642889347483
+07790,42.55,9.4833,8,16.3423,748.9615,1.2858,26,20,Bastia,Bastia,Bosque seco templado cálido,1.0,1.0
+07761,41.9167,8.8,6,16.1022,631.8077,1.5019,26,20,Ajaccio,Bastia,Bosque seco templado cálido,1.0,1.0
+98646,10.3,123.9667,23,28.0663,1763.5,0.9379,26,35,Mactan,Cebu,Bosque seco tropical,1.0,1.0
+98644,9.6,123.85,7,27.801,1640.3,0.9988,25,35,Tagbilaran,Cebu,Bosque seco tropical,1.0,1.0
+07020,49.7167,-1.9333,3,12.332,780.6,0.931,25,20,La Hague,La Hague,Bosque seco templado cálido,0.7213333333333338,0.44266666666666765
+07024,49.65,-1.4667,138,10.8341,950.2727,0.6719,11,14,Cherbourg / Maupertus,La Hague,Bosque húmedo templado frío,0.7943460458512792,0.5886920917025584
+38001,44.55,50.25,-20,13.4194,130.5,6.0598,18,18,Fort Shevchenko,Aktau,Matorral xerófilo templado cálido,0.74848684763119,0.49697369526238
+97014,1.5333,124.9167,80,26.6024,3410.325,0.4597,24,36,Menado / Dr. Sam Ratulangi,Manado,Selva húmeda tropical,1.0,1.0
+97016,1.4333,125.1833,3,28.0067,1816.6333,0.9085,15,35,Bitung,Manado,Bosque seco tropical,1.0,1.0
+07560,44.1167,3.5833,1567,6.2027,1947.624,0.1877,25,15,Mont Aigoual,Mont Aigoual,Bosque muy húmedo templado frío,0.6531392650497203,0.3062785300994406
+07558,44.1167,3.0167,715,10.7229,674.3125,0.9371,16,14,Millau,Mont Aigoual,Bosque húmedo templado frío,1.0,1.0
+07643,43.5833,3.9667,5,15.5978,615.1538,1.4942,26,20,Montpellier,Mont Aigoual,Bosque seco templado cálido,1.0,1.0
+07645,43.8667,4.4,60,15.2458,701.4417,1.2808,12,20,Nimes / Courbessac,Mont Aigoual,Bosque seco templado cálido,1.0,1.0
+40754,35.6833,51.35,1204,18.4926,220.5577,4.941,26,25,Tehran-Mehrabad,Tehran,Matorral xerófilo subtropical,0.8283999999999997,0.6567999999999994
+40731,36.25,50.0,1278,14.5187,290.519,2.945,21,19,Ghazvin,Tehran,Matorral espinoso templado cálido,1.0,1.0
+03808,50.2167,-5.3167,87,11.3689,1080.3462,0.6201,26,15,Camborne,Camborne,Bosque muy húmedo templado frío,0.9207333333333333,0.8414666666666666
+94637,-30.8,121.5,367,19.0833,266.556,4.2189,25,26,Kalgoorlie-Boulder,Kalgoorlie,Floresta espinosa subtropical,0.8700422467242142,0.7400844934484283
+81001,6.8,-58.15,1,27.6608,2462.9,0.6618,10,36,Georgetown,Georgetown,Selva húmeda tropical,1.0,1.0
+81002,6.5,-58.25,28,26.8786,2678.3071,0.5914,14,36,Timehri Airport,Georgetown,Selva húmeda tropical,1.0,1.0
+98851,6.1167,125.1833,14,27.7234,986.619,1.6559,21,34,Gen. Santos,Davao,Bosque muy seco tropical,0.577740097270965,0.15548019454192996
+71122,51.19,-115.55,1397,5.3913,424.8154,0.7479,26,8,Banff,Banff,Bosque boreal húmedo,1.0,1.0
+71232,51.08,-115.07,1298,5.9425,518.9,0.6749,20,9,Bow Valley,Banff,Bosque boreal muy húmedo,0.5766666666666668,0.1533333333333336
+02FNZ,51.03,-115.03,1391,5.7176,599.7706,0.5618,17,9,Kananaskis,Banff,Bosque boreal muy húmedo,0.8765333333333333,0.7530666666666666
+X48KL,51.27,-114.72,1268,5.2817,526.88,0.5907,10,9,Wildcat Hills,Banff,Bosque boreal muy húmedo,0.8021852886341438,0.6043705772682877
+EQZKJ,50.71,-115.12,1610,4.2729,371.6417,0.6775,12,8,Kananaskis Pocaterra,Banff,Bosque boreal húmedo,1.0,1.0
+TB4ZN,50.63,-116.06,935,7.8266,391.425,1.1783,16,13,Kootenay Np West Gate,Banff,Estepa templada fría,1.0,1.0
+97724,-3.7,128.0833,12,26.6571,3913.305,0.4014,20,36,Ambon / Pattimura,Ambon,Selva húmeda tropical,0.6264497713226689,0.25289954264533776
+97722,-3.35,128.8833,10,26.6122,3199.76,0.4901,15,36,Amahai,Ambon,Selva húmeda tropical,1.0,1.0
+97700,-3.25,127.0833,20,27.1107,1642.5714,0.9726,14,35,Namlea,Ambon,Bosque seco tropical,1.0,1.0
+63471,9.6,41.8667,1146,25.8771,628.775,2.4252,12,34,Dire Dawa,Dire Dawa,Bosque muy seco tropical,1.0,1.0
+72488,39.4833,-119.7667,1345,12.9224,189.9038,4.01,26,18,Reno/Tahoe International  Airport,"Reno, Nevada",Matorral xerófilo templado cálido,1.0,1.0
+63862,-6.1667,35.7667,1119,22.9075,608.4286,2.2187,21,27,Dodoma,Dodoma,Bosque seco subtropical,1.0,1.0
+81225,5.45,-55.2,15,26.3898,2334.2056,0.6662,18,36,Zanderij,Paramaribo,Selva húmeda tropical,1.0,1.0
+81401,5.5,-54.0333,4,26.3066,2559.0417,0.6058,24,36,Saint-Laurent-Du-Maroni,Paramaribo,Selva húmeda tropical,1.0,1.0
+16754,35.3333,25.1833,37,19.526,462.5,2.4879,26,26,Heraklion Airport,Heraklion Airport,Floresta espinosa subtropical,0.94989891703365,0.8997978340673001
+16746,35.4833,24.1167,146,18.9734,649.6154,1.7212,26,27,Souda Airport,Heraklion Airport,Bosque seco subtropical,1.0,1.0
+41024,21.7,39.1833,15,28.0701,55.8333,29.627,24,31,Jeddah King Abdul Aziz International Airport,Jeddah,Desierto tropical,1.0,1.0
+41030,21.4333,39.7667,310,28.575,113.7188,14.8078,16,31,Makkah,Jeddah,Desierto tropical,1.0,1.0
+41036,21.4833,40.55,1478,23.6261,152.0652,9.1558,23,25,Taif,Jeddah,Matorral xerófilo subtropical,0.749266666666666,0.498533333333332
+16622,40.5167,22.9667,8,17.0022,435.1346,2.3026,26,19,Thessaloniki Airport,Thessaloniki Airport,Matorral espinoso templado cálido,1.0,1.0
+16648,39.6333,22.4167,73,16.7003,429.0769,2.2936,26,19,Larissa Airport,Thessaloniki Airport,Matorral espinoso templado cálido,1.0,1.0
+76644,20.9333,-89.65,10,27.0333,1048.3958,1.5195,24,35,Merida / lic Manuel Crecencio,Merida,Bosque seco tropical,0.7727339167209504,0.5454678334419008
+76593,21.3,-89.8167,14,26.8561,696.8818,2.271,11,34,"Progreso, Yuc.",Merida,Bosque muy seco tropical,1.0,1.0
+76647,20.7,-88.2167,22,26.7487,1354.8421,1.1635,19,35,"Valladolid, Yuc.",Merida,Bosque seco tropical,1.0,1.0
+16641,39.6167,19.9167,2,18.6221,1101.6923,0.9961,26,28,Kerkyra Airport,Kerkyra Airport,Selva húmeda subtropical,0.9147333333333331,0.8294666666666661
+16360,39.8167,18.35,104,17.6116,667.0833,1.5558,18,20,S. Maria Di Leuca,Kerkyra Airport,Bosque seco templado cálido,0.7589333333333338,0.5178666666666676
+72572,40.7833,-111.9667,1288,12.7266,379.3077,1.9772,26,19,Salt Lake City International  Airport,Salt Lake City,Matorral espinoso templado cálido,0.9843999999999996,0.9687999999999992
+72575,41.2,-112.0167,1362,11.9871,422.8545,1.6706,11,13,Ogden-Hinckley Airport,Salt Lake City,Estepa templada fría,0.5086,0.01720000000000016
+63723,-0.4667,39.6333,138,28.7361,350.1,4.837,15,33,Garissa,Garissa,Floresta espinosa tropical,1.0,1.0
+91182,21.3333,-157.95,4,25.6756,410.5077,3.6858,26,33,Honolulu International Airport,Honolulu,Floresta espinosa tropical,1.0,1.0
+91186,21.15,-157.1,138,23.905,417.28,3.376,10,26,"Kaunakakai, Molokai Airport",Honolulu,Floresta espinosa subtropical,0.5633333333333326,0.12666666666666515
+16723,37.7,26.9167,2,19.5833,597.1412,1.9326,17,27,Samos Airport,Samos Airport,Bosque seco subtropical,1.0,1.0
+17234,37.85,27.85,57,18.7505,625.9167,1.7654,18,27,Aydin,Samos Airport,Bosque seco subtropical,1.0,1.0
+17220,38.4333,27.1667,25,18.8301,681.0,1.6295,23,27,Izmir,Samos Airport,Bosque seco subtropical,1.0,1.0
+81405,4.8333,-52.3667,105,26.4449,3759.5,0.4145,26,36,Cayenne / Rochambeau,Cayenne,Selva húmeda tropical,0.857836794395407,0.7156735887908141
+81408,3.8833,-51.8,6,26.1097,3427.28,0.4489,25,36,Saint Georges De L'Oyapock,Cayenne,Selva húmeda tropical,1.0,1.0
+48940,17.95,102.5667,171,26.9083,1672.2632,0.9482,19,35,Vientiane,Vientiane,Bosque seco tropical,1.0,1.0
+48354,17.3833,102.8,177,27.0103,1466.1731,1.0856,26,35,Udon Thani,Vientiane,Bosque seco tropical,1.0,1.0
+16480,36.6833,15.1333,46,19.1782,594.119,1.9023,21,27,Cozzo Spadaro,Cozzo Spadaro,Bosque seco subtropical,1.0,1.0
+16459,37.4,14.9167,22,18.0562,451.6125,2.3561,24,26,Catania / Sigonella,Cozzo Spadaro,Floresta espinosa subtropical,0.537466666666667,0.07493333333333396
+16597,35.85,14.4833,91,19.6481,509.2885,2.2735,26,27,Luqa,Cozzo Spadaro,Bosque seco subtropical,0.6062201836371006,0.21244036727420124
+16033,46.7333,12.2167,1222,7.4838,814.4176,0.5415,17,14,Dobbiaco,Dobbiaco,Bosque húmedo templado frío,1.0,1.0
+11201,46.7464,12.4236,1081,7.3715,1063.6923,0.4084,26,15,Sillian,Dobbiaco,Bosque muy húmedo templado frío,0.8563235001043044,0.7126470002086087
+OD56C,46.9169,12.3539,1383,5.6971,1049.3846,0.3199,26,10,St.Jakob im Defereggental,Dobbiaco,Bosque boreal pluvial,0.7781740932506906,0.5563481865013813
+BPG68,47.0048,12.6465,1352,6.4423,858.84,0.442,25,14,Kals,Dobbiaco,Bosque húmedo templado frío,1.0,1.0
+11322,47.1625,11.8514,640,8.974,1138.3077,0.4646,26,15,Mayrhofen,Dobbiaco,Bosque muy húmedo templado frío,1.0,1.0
+11128,47.0072,11.5108,1412,6.0997,1117.375,0.3217,24,15,Brenner,Dobbiaco,Bosque muy húmedo templado frío,0.6329333333333338,0.2658666666666676
+68242,-25.7833,25.5333,1281,19.5565,523.1913,2.2028,23,27,Mafikeng Intl. Ad,Gaborone,Bosque seco subtropical,0.7616418239228775,0.523283647845755
+16158,43.6833,10.3833,2,15.3066,898.0208,1.0045,24,20,Pisa / S. Giusto,Pisa / S. Giusto,Bosque seco templado cálido,1.0,1.0
+16134,44.2,10.7,2165,4.8149,624.2842,0.4545,19,9,Monte Cimone,Pisa / S. Giusto,Bosque boreal muy húmedo,1.0,1.0
+76843,16.75,-93.1167,528,25.1132,1015.9737,1.4567,19,35,"Tuxtla Gutierrez, Chis.",Villahermosa,Bosque seco tropical,0.5914522250911993,0.18290445018239865
+76845,16.7333,-92.6333,2276,15.8392,1137.655,0.8205,20,21,"Sn. Cristobal Las Casas, Chis.",Villahermosa,Bosque húmedo templado cálido,1.0,1.0
+60265,30.9333,-6.9,1139,20.1853,109.94,10.8197,25,24,Ouarzazate,Ouarzazate,Desierto subtropical,1.0,1.0
+60230,31.6167,-8.0333,468,20.6679,188.4423,6.4633,26,25,Marrakech,Ouarzazate,Matorral xerófilo subtropical,1.0,1.0
+68110,-22.5667,17.1,1728,20.8647,399.3846,3.0786,13,26,Windhoek,Windhoek,Floresta espinosa subtropical,1.0,1.0
+60101,35.7333,-5.9,19,18.3781,667.7083,1.622,24,27,Tanger Aerodrome,Tanger Aerodrome,Bosque seco subtropical,0.7520666666666666,0.5041333333333331
+60320,35.9,-5.3167,2,19.2321,637.9615,1.7765,13,27,Ceuta,Tanger Aerodrome,Bosque seco subtropical,1.0,1.0
+08495,36.15,-5.35,5,18.8362,730.1154,1.5203,26,27,Gibraltar,Tanger Aerodrome,Bosque seco subtropical,1.0,1.0
+08452,36.5011,-6.2567,1,19.181,484.0,2.3354,18,26,Cadiz Bay / Puntales,Tanger Aerodrome,Floresta espinosa subtropical,0.6876841895499703,0.3753683790999407
+08449,36.65,-6.35,26,18.5246,522.35,2.0899,20,27,Rota,Tanger Aerodrome,Bosque seco subtropical,0.752354848077136,0.5047096961542721
+08451,36.75,-6.0667,27,18.5019,535.0385,2.0378,26,27,Jerez De La Fronteraaeropuerto,Tanger Aerodrome,Bosque seco subtropical,0.8345999999999995,0.6691999999999989
+60120,34.3,-6.6,5,18.3315,551.4214,1.9591,14,27,Kenitra,Kenitra,Bosque seco subtropical,0.7209999999999989,0.4419999999999978
+60135,34.05,-6.7667,84,17.4681,497.5833,2.0688,24,19,Rabat-Sale,Kenitra,Matorral espinoso templado cálido,0.5279601146165911,0.055920229233182184
+60150,33.8833,-5.5333,576,17.771,423.84,2.4708,25,19,Meknes,Kenitra,Matorral espinoso templado cálido,0.6526666666666662,0.3053333333333323
+60155,33.5667,-7.6667,62,18.6402,383.3261,2.8656,23,26,Casablanca,Kenitra,Floresta espinosa subtropical,0.9268000000000001,0.8536000000000001
+41780,24.9,67.1333,21,26.9551,216.6615,7.3316,26,32,Karachi Airport,Karachi,Matorral xerófilo tropical,1.0,1.0
+60195,32.6833,-4.7333,1508,15.9569,180.3235,5.2147,17,18,Midelt,Midelt,Matorral xerófilo templado cálido,1.0,1.0
+76805,16.8333,-99.9333,13,27.8811,1368.2158,1.2009,19,35,"Acapulco, Gro.",Acapulco,Bosque seco tropical,1.0,1.0
+76762,17.55,-99.5,1865,22.5185,930.6357,1.4259,14,27,"Chilpancingo, Gro.",Acapulco,Bosque seco subtropical,0.9148462547446794,0.8296925094893588
+68424,-28.4,21.2667,839,21.1766,224.1038,5.5686,26,25,"Upington, Up-Apt",Upington,Matorral xerófilo subtropical,1.0,1.0
+82983,-9.3833,-40.4833,370,27.2542,402.55,3.9898,22,33,Petrolina,Petrolina,Floresta espinosa tropical,1.0,1.0
+61415,20.9333,-17.0333,5,21.9857,27.8286,46.5571,14,24,Nouadhibou,Nouadhibou,Desierto subtropical,1.0,1.0
+76692,19.15,-96.1167,13,26.0057,1735.024,0.8833,25,35,"Hacienda Ylang Ylangveracruz, Ver.",Veracruz,Bosque seco tropical,1.0,1.0
+76687,19.5333,-96.9167,1389,18.6237,1474.988,0.7441,25,28,"Jalapa, Ver.",Veracruz,Selva húmeda subtropical,0.9157999999999996,0.8315999999999992
+76737,18.85,-97.1,1259,19.526,2397.7,0.4799,16,29,"Orizaba, Ver.",Veracruz,Selva muy húmeda subtropical,1.0,1.0
+80415,10.6,-66.9833,43,27.2955,671.1154,2.3968,13,34,Caracas / Maiquetia Aerop. Intl. Simon Bolivar,Caracas,Bosque muy seco tropical,1.0,1.0
+80431,9.9167,-67.3333,429,25.3076,1244.4667,1.1984,12,35,San Juan De Los Morros,Caracas,Bosque seco tropical,1.0,1.0
+80413,10.25,-67.65,436,25.728,990.3455,1.5309,11,34,Maracay-B. A. Sucre,Caracas,Bosque muy seco tropical,0.5559846861354014,0.11196937227080284
+80472,10.1667,-67.9333,430,25.9955,1130.9909,1.3545,11,35,Valencia,Caracas,Bosque seco tropical,1.0,1.0
+01465,58.4,8.8,12,8.6897,971.552,0.5271,25,14,Torungen Fyr,Torungen Fyr,Bosque húmedo templado frío,0.6665475208177121,0.33309504163542414
+80425,9.8167,-70.9333,27,28.3711,1373.7,1.2171,15,35,Mene Grande,Maracaibo,Bosque seco tropical,1.0,1.0
+01001,70.9333,-8.6667,10,2.7113,663.68,0.2407,25,5,Jan Mayen,Jan Mayen,Tundra pluvial,1.0,1.0
+01238,62.1167,9.2833,972,3.5809,460.3958,0.4584,24,8,Fokstua Ii,Fokstua Ii,Bosque boreal húmedo,0.9762136898635756,0.9524273797271512
+01233,62.0719,9.1161,638,4.7422,432.5333,0.6461,15,8,Dombas,Fokstua Ii,Bosque boreal húmedo,1.0,1.0
+08522,32.6333,-16.9,58,19.8337,588.2115,1.987,26,27,Funchal,Funchal,Bosque seco subtropical,1.0,1.0
+08524,33.0667,-16.35,97,19.0368,407.6042,2.7523,24,26,Porto Santo,Funchal,Floresta espinosa subtropical,1.0,1.0
+08575,41.8,-6.7333,691,12.9449,748.4654,1.0192,26,20,Braganca,Braganca,Bosque seco templado cálido,1.0,1.0
+08130,41.5,-5.75,654,13.7446,407.0385,1.9899,26,19,Zamora,Braganca,Matorral espinoso templado cálido,1.0,1.0
+08202,40.95,-5.5,793,12.5167,361.5192,2.0403,26,19,Salamanca / Matacan,Braganca,Matorral espinoso templado cálido,0.8444666666666668,0.6889333333333336
+08501,39.45,-31.1333,28,18.0504,1777.5714,0.5984,21,28,Flores Acores,Flores Acores,Selva húmeda subtropical,0.5335999999999999,0.0671999999999997
+08554,37.0167,-7.9667,7,18.2089,470.1071,2.2826,14,26,Faro / Aeroporto,Faro / Aeroporto,Floresta espinosa subtropical,0.6392666666666665,0.27853333333333313
+08383,37.2833,-6.9167,20,18.6241,512.0,2.1436,19,27,Huelva,Faro / Aeroporto,Bosque seco subtropical,0.636862861351652,0.2737257227033041
+08562,38.0167,-7.8667,246,16.522,496.5909,1.9606,11,19,Beja,Faro / Aeroporto,Matorral espinoso templado cálido,0.5394810817398188,0.07896216347963758
+02590,57.6667,18.35,51,8.336,514.94,0.954,25,14,Visby Airport,Visby Airport,Bosque húmedo templado frío,0.6699049865638838,0.3398099731277675
+02589,58.3944,19.1978,16,8.2707,527.2609,0.9244,23,14,Gotska Sandon Lauters,Visby Airport,Bosque húmedo templado frío,0.8063556803910004,0.6127113607820007
+02468,60.3822,15.1406,493,5.5673,701.1,0.468,13,9,Stora Spaansberget Spånsfäb,Stora Spaansberget Spånsfäb,Bosque boreal muy húmedo,1.0,1.0
+02410,60.6833,13.7167,308,5.7508,775.5455,0.437,11,9,Malung,Stora Spaansberget Spånsfäb,Bosque boreal muy húmedo,0.8322666666666668,0.6645333333333336
+02287,63.8069,20.8644,6,6.1561,601.9474,0.6027,19,14,Holmon,Holmon,Bosque húmedo templado frío,0.7081333333333338,0.4162666666666676
+61612,16.65,-14.9667,6,28.519,245.0278,6.8589,18,32,Podor,Podor,Matorral xerófilo tropical,0.615930612893496,0.2318612257869921
+61627,15.3833,-15.1167,20,28.7833,478.7737,3.5428,19,33,Linguere,Podor,Floresta espinosa tropical,0.7503367622508197,0.5006735245016394
+61699,12.5667,-12.2167,178,28.4257,1210.775,1.3835,12,35,Kedougou,Kedougou,Bosque seco tropical,1.0,1.0
+61285,12.85,-11.2333,132,28.4859,1217.8769,1.3784,13,35,Kenieba,Kedougou,Bosque seco tropical,1.0,1.0
+61600,16.05,-16.45,4,25.7512,309.2286,4.9074,21,33,Saint-Louis,Saint-Louis,Floresta espinosa tropical,1.0,1.0
+60765,33.8833,10.1,4,21.0015,165.0294,7.4994,17,25,Gabes,Gabes,Matorral xerófilo subtropical,1.0,1.0
+60745,34.4167,8.8167,313,20.2708,146.6154,8.1476,26,25,Gafsa,Gabes,Matorral xerófilo subtropical,1.0,1.0
+60715,36.8333,10.2333,3,20.1035,471.1923,2.5143,26,26,Tunis-Carthage,Tunis-Carthage,Floresta espinosa subtropical,0.8424485254445564,0.6848970508891128
+60735,35.6667,10.1,60,21.2369,285.4038,4.385,26,26,Kairouan,Tunis-Carthage,Floresta espinosa subtropical,1.0,1.0
+60725,36.4833,8.8,143,19.0517,485.1,2.3144,25,26,Jendouba,Tunis-Carthage,Floresta espinosa subtropical,0.6745836614185254,0.3491673228370509
+71467,71.99,-125.25,88,1.4097,136.6611,0.6079,18,1,Sachs Harbour,Sachs Harbour,Desierto polar,0.7408000000000001,0.48160000000000025
+52713,37.85,95.3667,3174,6.2875,113.5278,3.2637,18,11,Da-Qaidam,Da-Qaidam,Desierto templado frío,0.8833333333333329,0.7666666666666657
+36278,50.3831,90.4269,1850,4.8391,104.2692,2.7349,13,6,Mugur-Aksy,Mugur-Aksy,Desierto boreal,1.0,1.0
+52533,39.7667,98.4833,1478,10.1856,96.6346,6.2114,26,11,Jiuquan,Jiuquan,Desierto templado frío,1.0,1.0
+52681,38.6333,103.0833,1367,11.1705,122.4654,5.3752,26,11,Minqin,Minqin,Desierto templado frío,0.6182155638390585,0.23643112767811703
+52495,40.75,104.5,1329,10.508,122.708,5.0464,25,11,Bayan Mod,Bayan Mod,Desierto templado frío,0.6067951428260316,0.21359028565206328
+44354,44.9,110.1167,936,9.5927,110.96,5.0946,25,11,Sainshand,Sainshand,Desierto templado frío,1.0,1.0
+51243,45.6,84.85,428,12.4199,136.5385,5.3604,26,18,Karamay,Karamay,Matorral xerófilo templado cálido,0.7799333333333335,0.559866666666667
+44265,46.1167,91.4667,1186,8.6355,85.413,5.958,23,11,Baitag,Baitag,Desierto templado frío,1.0,1.0
+52323,41.8,97.0333,1770,8.4504,61.4,8.1105,20,11,Mazong Shan,Mazong Shan,Desierto templado frío,1.0,1.0
+52436,40.2667,97.0333,1527,9.897,74.9429,7.7824,14,11,Yumenzhen,Yumenzhen,Desierto templado frío,1.0,1.0
+51334,44.6167,82.9,321,12.0392,215.5353,3.2917,17,18,Jinghe,Jinghe,Matorral xerófilo templado cálido,0.5261333333333328,0.05226666666666563
+53502,39.7833,105.75,1033,11.9181,110.3944,6.362,18,11,Jartai,Jartai,Desierto templado frío,0.5545999999999994,0.10919999999999891
+52602,38.8333,93.3833,2734,6.8676,20.4556,19.7847,18,11,Lenghu,Lenghu,Desierto templado frío,1.0,1.0
+68906,-40.35,-9.8833,54,12.2434,3199.6542,0.2255,24,22,Gough Island,Gough Island,Bosque muy húmedo templado cálido,0.6622666666666662,0.3245333333333325
+95901,-37.8,146.3,1561,15.6716,3841.7647,0.2404,17,22,Mount Baw Baw,Mount Baw Baw,Bosque muy húmedo templado cálido,0.7329233612987878,0.46584672259757554

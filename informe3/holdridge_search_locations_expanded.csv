@@ -1,0 +1,699 @@
+﻿location,country,latitude,longitude,climate_group,possible_zones,world_region,location_source
+Alert,Canada,82.5000,-62.3500,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,original_224_approximate_anchor
+Leh,India,34.1600,77.5800,cold_highland_desert,6;7;11;12;17;18,Asia,original_224_approximate_anchor
+Tofino,Canada,49.1500,-125.9000,cool_very_wet_coasts,10;16;22;23,North America,original_224_approximate_anchor
+Paraty,Brazil,-23.2200,-44.7100,subtropical_wet,22;23;29;30,South America,original_224_approximate_anchor
+Quibdo,Colombia,5.7000,-76.6500,tropical_extreme_wet,23;29;30;37;38,South America,original_224_approximate_anchor
+Arica,Chile,-18.4800,-70.3200,tropical_dry,11;12;17;18;32,South America,original_224_approximate_anchor
+Eureka Nunavut,Canada,79.9800,-85.9400,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,original_224_approximate_anchor
+Kargil,India,34.5500,76.1300,cold_highland_desert,6;7;11;12;17;18,Asia,original_224_approximate_anchor
+Port Hardy,Canada,50.7200,-127.4900,cool_very_wet_coasts,10;16;22;23,North America,original_224_approximate_anchor
+Ubatuba,Brazil,-23.4300,-45.0700,subtropical_wet,22;23;29;30,South America,original_224_approximate_anchor
+Bahia Solano,Colombia,6.2300,-77.4000,tropical_extreme_wet,23;29;30;37;38,South America,original_224_approximate_anchor
+Iquique,Chile,-20.2100,-70.1500,tropical_dry,11;12;17;18;32,South America,original_224_approximate_anchor
+Resolute,Canada,74.7200,-94.9700,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,original_224_approximate_anchor
+Srinagar,India,34.0800,74.8400,cold_highland_desert,6;7;11;12;17;18,Asia,original_224_approximate_anchor
+Prince Rupert,Canada,54.3200,-130.3200,cool_very_wet_coasts,10;16;22;23,North America,original_224_approximate_anchor
+Ilhabela,Brazil,-23.7700,-45.3500,subtropical_wet,22;23;29;30,South America,original_224_approximate_anchor
+Buenaventura,Colombia,3.8800,-77.0400,tropical_extreme_wet,23;29;30;37;38,South America,original_224_approximate_anchor
+Antofagasta,Chile,-23.6500,-70.4000,tropical_dry,11;12;17;18;32,South America,original_224_approximate_anchor
+Grise Fiord,Canada,76.4200,-82.9000,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,original_224_approximate_anchor
+Skardu,Pakistan,35.3000,75.6300,cold_highland_desert,6;7;11;12;17;18,Asia,original_224_approximate_anchor
+Sitka,United States,57.0500,-135.3300,cool_very_wet_coasts,10;16;22;23,North America,original_224_approximate_anchor
+Angra dos Reis,Brazil,-23.0000,-44.3200,subtropical_wet,22;23;29;30,South America,original_224_approximate_anchor
+Tumaco,Colombia,1.8000,-78.7600,tropical_extreme_wet,23;29;30;37;38,South America,original_224_approximate_anchor
+Calama,Chile,-22.4500,-68.9300,tropical_dry,11;12;17;18;32,South America,original_224_approximate_anchor
+Pond Inlet,Canada,72.7000,-77.9600,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,original_224_approximate_anchor
+Gilgit,Pakistan,35.9200,74.3100,cold_highland_desert,6;7;11;12;17;18,Asia,original_224_approximate_anchor
+Yakutat,United States,59.5500,-139.7300,cool_very_wet_coasts,10;16;22;23,North America,original_224_approximate_anchor
+Santos,Brazil,-23.9600,-46.3300,subtropical_wet,22;23;29;30,South America,original_224_approximate_anchor
+Guapi,Colombia,2.5700,-77.8900,tropical_extreme_wet,23;29;30;37;38,South America,original_224_approximate_anchor
+Lima,Peru,-12.0500,-77.0400,tropical_dry,11;12;17;18;32,South America,original_224_approximate_anchor
+Clyde River,Canada,70.4700,-68.5900,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,original_224_approximate_anchor
+Lhasa,China,29.6500,91.1400,cold_highland_desert,6;7;11;12;17;18,Asia,original_224_approximate_anchor
+Juneau,United States,58.3000,-134.4200,cool_very_wet_coasts,10;16;22;23,North America,original_224_approximate_anchor
+Iguape,Brazil,-24.7100,-47.5500,subtropical_wet,22;23;29;30,South America,original_224_approximate_anchor
+Istmina,Colombia,5.1600,-76.6800,tropical_extreme_wet,23;29;30;37;38,South America,original_224_approximate_anchor
+Tacna,Peru,-18.0000,-70.2500,tropical_dry,11;12;17;18;32,South America,original_224_approximate_anchor
+Cambridge Bay,Canada,69.1200,-105.0600,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,original_224_approximate_anchor
+Shigatse,China,29.2700,88.8800,cold_highland_desert,6;7;11;12;17;18,Asia,original_224_approximate_anchor
+Ketchikan,United States,55.3400,-131.6500,cool_very_wet_coasts,10;16;22;23,North America,original_224_approximate_anchor
+Antonina,Brazil,-25.4300,-48.7100,subtropical_wet,22;23;29;30,South America,original_224_approximate_anchor
+Lloro,Colombia,5.5000,-76.5300,tropical_extreme_wet,23;29;30;37;38,South America,original_224_approximate_anchor
+Aswan,Egypt,24.1000,32.9000,tropical_dry,11;12;17;18;32,Africa / Indian Ocean,original_224_approximate_anchor
+Kugluktuk,Canada,67.8300,-115.1000,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,original_224_approximate_anchor
+Shiquanhe,China,32.5000,80.0800,cold_highland_desert,6;7;11;12;17;18,Asia,original_224_approximate_anchor
+Whittier Alaska,United States,60.7700,-148.6800,cool_very_wet_coasts,10;16;22;23,North America,original_224_approximate_anchor
+Morretes,Brazil,-25.4700,-48.8300,subtropical_wet,22;23;29;30,South America,original_224_approximate_anchor
+Bocas del Toro,Panama,9.3400,-82.2400,tropical_extreme_wet,23;29;30;37;38,Central America,original_224_approximate_anchor
+Wadi Halfa,Sudan,21.8000,31.3500,tropical_dry,11;12;17;18;32,Africa / Indian Ocean,original_224_approximate_anchor
+Baker Lake,Canada,64.3200,-96.0200,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,original_224_approximate_anchor
+Nagqu,China,31.4800,92.0600,cold_highland_desert,6;7;11;12;17;18,Asia,original_224_approximate_anchor
+Kodiak,United States,57.7900,-152.4100,cool_very_wet_coasts,10;16;22;23,North America,original_224_approximate_anchor
+Joinville,Brazil,-26.3000,-48.8500,subtropical_wet,22;23;29;30,South America,original_224_approximate_anchor
+Colon Panama,Panama,9.3500,-79.9000,tropical_extreme_wet,23;29;30;37;38,Central America,original_224_approximate_anchor
+Khartoum,Sudan,15.5000,32.5600,tropical_dry,11;12;17;18;32,Africa / Indian Ocean,original_224_approximate_anchor
+Rankin Inlet,Canada,62.8100,-92.0800,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,original_224_approximate_anchor
+Yushu Qinghai,China,33.0000,97.0000,cold_highland_desert,6;7;11;12;17;18,Asia,original_224_approximate_anchor
+Valdez,United States,61.1300,-146.3500,cool_very_wet_coasts,10;16;22;23,North America,original_224_approximate_anchor
+Blumenau,Brazil,-26.9200,-49.0700,subtropical_wet,22;23;29;30,South America,original_224_approximate_anchor
+Limon Costa Rica,Costa Rica,9.9900,-83.0300,tropical_extreme_wet,23;29;30;37;38,Central America,original_224_approximate_anchor
+Atbara,Sudan,17.7000,33.9900,tropical_dry,11;12;17;18;32,Africa / Indian Ocean,original_224_approximate_anchor
+Iqaluit,Canada,63.7500,-68.5200,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,original_224_approximate_anchor
+Golmud,China,36.4100,94.9000,cold_highland_desert,6;7;11;12;17;18,Asia,original_224_approximate_anchor
+Bergen,Norway,60.3900,5.3200,cool_very_wet_coasts,10;16;22;23,Europe / North Atlantic,original_224_approximate_anchor
+Itajai,Brazil,-26.9100,-48.6700,subtropical_wet,22;23;29;30,South America,original_224_approximate_anchor
+Golfito,Costa Rica,8.6500,-83.1700,tropical_extreme_wet,23;29;30;37;38,Central America,original_224_approximate_anchor
+Nouakchott,Mauritania,18.0800,-15.9800,tropical_dry,11;12;17;18;32,Africa / Indian Ocean,original_224_approximate_anchor
+Inuvik,Canada,68.3600,-133.7200,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,original_224_approximate_anchor
+Xining,China,36.6200,101.7800,cold_highland_desert,6;7;11;12;17;18,Asia,original_224_approximate_anchor
+Alesund,Norway,62.4700,6.1500,cool_very_wet_coasts,10;16;22;23,Europe / North Atlantic,original_224_approximate_anchor
+Nova Friburgo,Brazil,-22.2900,-42.5300,subtropical_wet,22;23;29;30,South America,original_224_approximate_anchor
+Puerto Viejo Talamanca,Costa Rica,9.6500,-82.7500,tropical_extreme_wet,23;29;30;37;38,Central America,original_224_approximate_anchor
+Atar,Mauritania,20.5000,-13.0500,tropical_dry,11;12;17;18;32,Africa / Indian Ocean,original_224_approximate_anchor
+Tuktoyaktuk,Canada,69.4500,-133.0300,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,original_224_approximate_anchor
+Kashgar,China,39.4700,75.9800,cold_highland_desert,6;7;11;12;17;18,Asia,original_224_approximate_anchor
+Floro,Norway,61.6000,5.0000,cool_very_wet_coasts,10;16;22;23,Europe / North Atlantic,original_224_approximate_anchor
+Teresopolis,Brazil,-22.4200,-42.9700,subtropical_wet,22;23;29;30,South America,original_224_approximate_anchor
+Sarapiqui,Costa Rica,10.4700,-84.0200,tropical_extreme_wet,23;29;30;37;38,Central America,original_224_approximate_anchor
+Ndjamena,Chad,12.1300,15.0500,tropical_dry,11;12;17;18;32,Africa / Indian Ocean,original_224_approximate_anchor
+Yellowknife,Canada,62.4500,-114.3700,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,original_224_approximate_anchor
+Urumqi,China,43.8200,87.6200,cold_highland_desert,6;7;11;12;17;18,Asia,original_224_approximate_anchor
+Hofn,Iceland,64.2500,-15.2100,cool_very_wet_coasts,10;16;22;23,Europe / North Atlantic,original_224_approximate_anchor
+Dorrigo,Australia,-30.3400,152.7100,subtropical_wet,22;23;29;30,Oceania / Pacific,original_224_approximate_anchor
+Cherrapunji,India,25.2700,91.7300,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Agadez,Niger,16.9700,7.9900,tropical_dry,11;12;17;18;32,Africa / Indian Ocean,original_224_approximate_anchor
+Utqiagvik,United States,71.2900,-156.7900,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,original_224_approximate_anchor
+Hami,China,42.8200,93.5100,cold_highland_desert,6;7;11;12;17;18,Asia,original_224_approximate_anchor
+Seydisfjordur,Iceland,65.2600,-14.0000,cool_very_wet_coasts,10;16;22;23,Europe / North Atlantic,original_224_approximate_anchor
+Coffs Harbour,Australia,-30.3000,153.1200,subtropical_wet,22;23;29;30,Oceania / Pacific,original_224_approximate_anchor
+Mawsynram,India,25.3000,91.5800,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Niamey,Niger,13.5200,2.1100,tropical_dry,11;12;17;18;32,Africa / Indian Ocean,original_224_approximate_anchor
+Deadhorse Alaska,United States,70.2000,-148.4700,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,original_224_approximate_anchor
+Dunhuang,China,40.1400,94.6600,cold_highland_desert,6;7;11;12;17;18,Asia,original_224_approximate_anchor
+Fort William,United Kingdom,56.8200,-5.1100,cool_very_wet_coasts,10;16;22;23,Europe / North Atlantic,original_224_approximate_anchor
+Lismore,Australia,-28.8100,153.2800,subtropical_wet,22;23;29;30,Oceania / Pacific,original_224_approximate_anchor
+Shillong,India,25.5800,91.8900,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Tamanrasset,Algeria,22.7800,5.5200,tropical_dry,11;12;17;18;32,Africa / Indian Ocean,original_224_approximate_anchor
+Kotzebue,United States,66.9000,-162.6000,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,original_224_approximate_anchor
+Turpan,China,42.9400,89.1800,cold_highland_desert,6;7;11;12;17;18,Asia,original_224_approximate_anchor
+Oban,United Kingdom,56.4100,-5.4700,cool_very_wet_coasts,10;16;22;23,Europe / North Atlantic,original_224_approximate_anchor
+Byron Bay,Australia,-28.6500,153.6200,subtropical_wet,22;23;29;30,Oceania / Pacific,original_224_approximate_anchor
+Silchar,India,24.8300,92.7900,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Ain Salah,Algeria,27.2000,2.4800,tropical_dry,11;12;17;18;32,Africa / Indian Ocean,original_224_approximate_anchor
+Nome,United States,64.5000,-165.4000,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,original_224_approximate_anchor
+Ulaanbaatar,Mongolia,47.9200,106.9200,cold_highland_desert,6;7;11;12;17;18,Asia,original_224_approximate_anchor
+Mallaig,United Kingdom,57.0000,-5.8300,cool_very_wet_coasts,10;16;22;23,Europe / North Atlantic,original_224_approximate_anchor
+Gold Coast,Australia,-28.0000,153.4000,subtropical_wet,22;23;29;30,Oceania / Pacific,original_224_approximate_anchor
+Aizawl,India,23.7200,92.7200,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Riyadh,Saudi Arabia,24.7000,46.6700,tropical_dry,11;12;17;18;32,Asia,original_224_approximate_anchor
+Fairbanks,United States,64.8400,-147.7200,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,original_224_approximate_anchor
+Dalanzadgad,Mongolia,43.5700,104.4200,cold_highland_desert,6;7;11;12;17;18,Asia,original_224_approximate_anchor
+Milford Sound,New Zealand,-44.6700,167.9200,cool_very_wet_coasts,10;16;22;23,Oceania / Pacific,original_224_approximate_anchor
+Keelung,Taiwan,25.1300,121.7400,subtropical_wet,22;23;29;30,Asia,original_224_approximate_anchor
+Pasighat,India,28.0700,95.3300,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Dubai,United Arab Emirates,25.2000,55.2700,tropical_dry,11;12;17;18;32,Asia,original_224_approximate_anchor
+Longyearbyen Svalbard,Norway,78.2200,15.6500,arctic_tundra,1;2;3;4;5;6;7;8;10,Europe / North Atlantic,original_224_approximate_anchor
+Altai Mongolia,Mongolia,46.3700,96.2600,cold_highland_desert,6;7;11;12;17;18,Asia,original_224_approximate_anchor
+Hokitika,New Zealand,-42.7200,170.9700,cool_very_wet_coasts,10;16;22;23,Oceania / Pacific,original_224_approximate_anchor
+Yilan,Taiwan,24.7500,121.7500,subtropical_wet,22;23;29;30,Asia,original_224_approximate_anchor
+Itanagar,India,27.1000,93.6300,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Muscat,Oman,23.6100,58.5400,tropical_dry,11;12;17;18;32,Asia,original_224_approximate_anchor
+Ny Alesund Svalbard,Norway,78.9300,11.9200,arctic_tundra,1;2;3;4;5;6;7;8;10,Europe / North Atlantic,original_224_approximate_anchor
+Khovd,Mongolia,48.0100,91.6400,cold_highland_desert,6;7;11;12;17;18,Asia,original_224_approximate_anchor
+Westport NZ,New Zealand,-41.7500,171.6000,cool_very_wet_coasts,10;16;22;23,Oceania / Pacific,original_224_approximate_anchor
+Hualien,Taiwan,23.9900,121.6100,subtropical_wet,22;23;29;30,Asia,original_224_approximate_anchor
+Tezpur,India,26.6400,92.8000,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Yuma,United States,32.7000,-114.6200,tropical_dry,11;12;17;18;32,North America,original_224_approximate_anchor
+Tromso,Norway,69.6500,18.9600,arctic_tundra,1;2;3;4;5;6;7;8;10,Europe / North Atlantic,original_224_approximate_anchor
+Olgii,Mongolia,48.9700,89.9700,cold_highland_desert,6;7;11;12;17;18,Asia,original_224_approximate_anchor
+Greymouth,New Zealand,-42.4600,171.2000,cool_very_wet_coasts,10;16;22;23,Oceania / Pacific,original_224_approximate_anchor
+Suo Taiwan,Taiwan,24.6000,121.8500,subtropical_wet,22;23;29;30,Asia,original_224_approximate_anchor
+Coxs Bazar,Bangladesh,21.4200,91.9800,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Tucson,United States,32.2200,-110.9700,tropical_dry,11;12;17;18;32,North America,original_224_approximate_anchor
+Kiruna,Sweden,67.8600,20.2300,arctic_tundra,1;2;3;4;5;6;7;8;10,Europe / North Atlantic,original_224_approximate_anchor
+Astana,Kazakhstan,51.1600,71.4700,cold_highland_desert,6;7;11;12;17;18,Asia,original_224_approximate_anchor
+Haast,New Zealand,-43.8800,169.0400,cool_very_wet_coasts,10;16;22;23,Oceania / Pacific,original_224_approximate_anchor
+Yakushima,Japan,30.3600,130.5100,subtropical_wet,22;23;29;30,Asia,original_224_approximate_anchor
+Chittagong,Bangladesh,22.3600,91.8000,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Death Valley,United States,36.5000,-116.8300,tropical_dry,11;12;17;18;32,North America,original_224_approximate_anchor
+Abisko,Sweden,68.3600,18.8200,arctic_tundra,1;2;3;4;5;6;7;8;10,Europe / North Atlantic,original_224_approximate_anchor
+Karaganda,Kazakhstan,49.8000,73.0900,cold_highland_desert,6;7;11;12;17;18,Asia,original_224_approximate_anchor
+Te Anau,New Zealand,-45.4200,167.7200,cool_very_wet_coasts,10;16;22;23,Oceania / Pacific,original_224_approximate_anchor
+Kochi Japan,Japan,33.5500,133.5300,subtropical_wet,22;23;29;30,Asia,original_224_approximate_anchor
+Sittwe,Myanmar,20.1400,92.9000,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Alice Springs,Australia,-23.7000,133.8800,tropical_dry,11;12;17;18;32,Oceania / Pacific,original_224_approximate_anchor
+Rovaniemi,Finland,66.5000,25.7300,arctic_tundra,1;2;3;4;5;6;7;8;10,Europe / North Atlantic,original_224_approximate_anchor
+Kyzyl,Russia,51.7200,94.4400,cold_highland_desert,6;7;11;12;17;18,Asia,original_224_approximate_anchor
+Puerto Aysen,Chile,-45.4000,-72.7000,cool_very_wet_coasts,10;16;22;23,South America,original_224_approximate_anchor
+Seogwipo,South Korea,33.2500,126.5600,subtropical_wet,22;23;29;30,Asia,original_224_approximate_anchor
+Myitkyina,Myanmar,25.3800,97.4000,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Oodnadatta,Australia,-27.5500,135.4500,tropical_dry,11;12;17;18;32,Oceania / Pacific,original_224_approximate_anchor
+Sodankyla,Finland,67.3700,26.6300,arctic_tundra,1;2;3;4;5;6;7;8;10,Europe / North Atlantic,original_224_approximate_anchor
+Irkutsk,Russia,52.2800,104.3000,cold_highland_desert,6;7;11;12;17;18,Asia,original_224_approximate_anchor
+Puerto Montt,Chile,-41.4700,-72.9400,cool_very_wet_coasts,10;16;22;23,South America,original_224_approximate_anchor
+Hpa An,Myanmar,16.8900,97.6300,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Coober Pedy,Australia,-29.0100,134.7500,tropical_dry,11;12;17;18;32,Oceania / Pacific,original_224_approximate_anchor
+Utsjoki,Finland,69.9100,27.0300,arctic_tundra,1;2;3;4;5;6;7;8;10,Europe / North Atlantic,original_224_approximate_anchor
+Novosibirsk,Russia,55.0100,82.9200,cold_highland_desert,6;7;11;12;17;18,Asia,original_224_approximate_anchor
+Valdivia,Chile,-39.8200,-73.2400,cool_very_wet_coasts,10;16;22;23,South America,original_224_approximate_anchor
+Dawei,Myanmar,14.0800,98.2000,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Birdsville,Australia,-25.9000,139.3500,tropical_dry,11;12;17;18;32,Oceania / Pacific,original_224_approximate_anchor
+Murmansk,Russia,68.9700,33.0800,arctic_tundra,1;2;3;4;5;6;7;8;10,Asia,original_224_approximate_anchor
+Chaiten,Chile,-42.9200,-72.7200,cool_very_wet_coasts,10;16;22;23,South America,original_224_approximate_anchor
+Myeik,Myanmar,12.4400,98.6000,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Arkhangelsk,Russia,64.5400,40.5400,arctic_tundra,1;2;3;4;5;6;7;8;10,Asia,original_224_approximate_anchor
+Coyhaique,Chile,-45.5700,-72.0700,cool_very_wet_coasts,10;16;22;23,South America,original_224_approximate_anchor
+Ranong,Thailand,9.9600,98.6400,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Norilsk,Russia,69.3500,88.2000,arctic_tundra,1;2;3;4;5;6;7;8;10,Asia,original_224_approximate_anchor
+Phuket,Thailand,7.8800,98.3900,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Dikson,Russia,73.5100,80.5300,arctic_tundra,1;2;3;4;5;6;7;8;10,Asia,original_224_approximate_anchor
+Krabi,Thailand,8.0900,98.9100,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Tiksi,Russia,71.6400,128.8700,arctic_tundra,1;2;3;4;5;6;7;8;10,Asia,original_224_approximate_anchor
+Kuching,Malaysia,1.5500,110.3600,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Yakutsk,Russia,62.0300,129.7300,arctic_tundra,1;2;3;4;5;6;7;8;10,Asia,original_224_approximate_anchor
+Sibu,Malaysia,2.2900,111.8300,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Verkhoyansk,Russia,67.5500,133.3800,arctic_tundra,1;2;3;4;5;6;7;8;10,Asia,original_224_approximate_anchor
+Bintulu,Malaysia,3.1700,113.0400,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Oymyakon,Russia,63.4600,142.7800,arctic_tundra,1;2;3;4;5;6;7;8;10,Asia,original_224_approximate_anchor
+Miri,Malaysia,4.3900,113.9900,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Anadyr,Russia,64.7300,177.5100,arctic_tundra,1;2;3;4;5;6;7;8;10,Asia,original_224_approximate_anchor
+Sandakan,Malaysia,5.8400,118.1200,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Pevek,Russia,69.7000,170.3000,arctic_tundra,1;2;3;4;5;6;7;8;10,Asia,original_224_approximate_anchor
+Tawau,Malaysia,4.2500,117.8900,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Magadan,Russia,59.5600,150.8000,arctic_tundra,1;2;3;4;5;6;7;8;10,Asia,original_224_approximate_anchor
+Tarakan,Indonesia,3.3000,117.6000,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Pontianak,Indonesia,-0.0300,109.3400,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Putussibau,Indonesia,0.8300,112.9300,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Padang,Indonesia,-0.9500,100.3500,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Bengkulu,Indonesia,-3.8000,102.2600,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Meulaboh,Indonesia,4.1500,96.1300,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Sibolga,Indonesia,1.7400,98.7800,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Manokwari,Indonesia,-0.8600,134.0800,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Jayapura,Indonesia,-2.5400,140.7200,tropical_extreme_wet,23;29;30;37;38,Asia,original_224_approximate_anchor
+Wewak,Papua New Guinea,-3.5500,143.6300,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,original_224_approximate_anchor
+Madang,Papua New Guinea,-5.2200,145.8000,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,original_224_approximate_anchor
+Lae,Papua New Guinea,-6.7300,147.0000,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,original_224_approximate_anchor
+Popondetta,Papua New Guinea,-8.7700,148.2500,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,original_224_approximate_anchor
+Kavieng,Papua New Guinea,-2.5700,150.8000,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,original_224_approximate_anchor
+Rabaul,Papua New Guinea,-4.2000,152.1600,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,original_224_approximate_anchor
+Honiara,Solomon Islands,-9.4300,159.9600,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,original_224_approximate_anchor
+Suva,Fiji,-18.1400,178.4200,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,original_224_approximate_anchor
+Apia,Samoa,-13.8300,-171.7600,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,original_224_approximate_anchor
+Pago Pago,American Samoa,-14.2800,-170.7000,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,original_224_approximate_anchor
+Pohnpei,Micronesia,6.9600,158.2200,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,original_224_approximate_anchor
+Chuuk,Micronesia,7.4500,151.8400,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,original_224_approximate_anchor
+Koror,Palau,7.3400,134.4800,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,original_224_approximate_anchor
+Hilo,United States,19.7300,-155.0900,tropical_extreme_wet,23;29;30;37;38,North America,original_224_approximate_anchor
+Hanalei,United States,22.2000,-159.4900,tropical_extreme_wet,23;29;30;37;38,North America,original_224_approximate_anchor
+Toamasina,Madagascar,-18.1500,49.4100,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,original_224_approximate_anchor
+Maroantsetra,Madagascar,-15.4300,49.7300,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,original_224_approximate_anchor
+Antalaha,Madagascar,-14.9000,50.2800,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,original_224_approximate_anchor
+Sambava,Madagascar,-14.2700,50.1700,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,original_224_approximate_anchor
+Saint Benoit Reunion,France,-21.0400,55.7200,tropical_extreme_wet,23;29;30;37;38,Europe / North Atlantic,original_224_approximate_anchor
+Sainte Rose Reunion,France,-21.1300,55.8000,tropical_extreme_wet,23;29;30;37;38,Europe / North Atlantic,original_224_approximate_anchor
+Sao Tome,Sao Tome and Principe,0.3400,6.7300,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,original_224_approximate_anchor
+Principe,Sao Tome and Principe,1.6100,7.4000,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,original_224_approximate_anchor
+Libreville,Gabon,0.3900,9.4500,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,original_224_approximate_anchor
+Bata,Equatorial Guinea,1.8600,9.7700,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,original_224_approximate_anchor
+Malabo,Equatorial Guinea,3.7500,8.7800,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,original_224_approximate_anchor
+Douala,Cameroon,4.0500,9.7000,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,original_224_approximate_anchor
+Limbe Cameroon,Cameroon,4.0200,9.2200,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,original_224_approximate_anchor
+Debundscha,Cameroon,4.1100,8.9800,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,original_224_approximate_anchor
+Calabar,Nigeria,4.9500,8.3300,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,original_224_approximate_anchor
+Freetown,Sierra Leone,8.4800,-13.2300,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,original_224_approximate_anchor
+Monrovia,Liberia,6.3000,-10.8000,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,original_224_approximate_anchor
+Rothera Research Station,Antarctica,-67.5700,-68.1300,antarctic,1;2;3;4;5,Antarctica / subantarctic,added_approximate_geographic_anchor
+Palmer Station,Antarctica,-64.7700,-64.0500,antarctic,1;2;3;4;5,Antarctica / subantarctic,added_approximate_geographic_anchor
+Casey Station,Antarctica,-66.2800,110.5300,antarctic,1;2;3;4;5,Antarctica / subantarctic,added_approximate_geographic_anchor
+Davis Station,Antarctica,-68.5800,77.9700,antarctic,1;2;3;4;5,Antarctica / subantarctic,added_approximate_geographic_anchor
+Mawson Station,Antarctica,-67.6000,62.8800,antarctic,1;2;3;4;5,Antarctica / subantarctic,added_approximate_geographic_anchor
+Dumont d Urville Station,Antarctica,-66.6600,140.0000,antarctic,1;2;3;4;5,Antarctica / subantarctic,added_approximate_geographic_anchor
+Amundsen Scott South Pole Station,Antarctica,-90.0000,0.0000,antarctic,1;2;3;4;5,Antarctica / subantarctic,added_approximate_geographic_anchor
+Halley Research Station,Antarctica,-75.5900,-26.5700,antarctic,1;2;3;4;5,Antarctica / subantarctic,added_approximate_geographic_anchor
+Neumayer III Station,Antarctica,-70.6800,-8.2700,antarctic,1;2;3;4;5,Antarctica / subantarctic,added_approximate_geographic_anchor
+Orcadas Station,Antarctica,-60.7300,-44.7300,antarctic,1;2;3;4;5,Antarctica / subantarctic,added_approximate_geographic_anchor
+Grytviken South Georgia,South Georgia and the South Sandwich Islands,-54.2800,-36.5100,subantarctic,1;2;3;4;5;8;10;16,South America,added_approximate_geographic_anchor
+Stanley Falklands,Falkland Islands,-51.6900,-57.8500,subantarctic,1;2;3;4;5;8;10;16,South America,added_approximate_geographic_anchor
+Port aux Francais Kerguelen,French Southern Territories,-49.3500,70.2200,subantarctic,1;2;3;4;5;8;10;16,Oceania / Pacific,added_approximate_geographic_anchor
+Crozet Island Port Alfred,French Southern Territories,-46.4300,51.8500,subantarctic,1;2;3;4;5;8;10;16,Oceania / Pacific,added_approximate_geographic_anchor
+Macquarie Island,Australia,-54.5000,158.9500,subantarctic,1;2;3;4;5;8;10;16,Oceania / Pacific,added_approximate_geographic_anchor
+Campbell Island,New Zealand,-52.5400,169.1500,subantarctic,1;2;3;4;5;8;10;16,Oceania / Pacific,added_approximate_geographic_anchor
+Marion Island,South Africa,-46.8700,37.8600,subantarctic,1;2;3;4;5;8;10;16,Africa / Indian Ocean,added_approximate_geographic_anchor
+King George Island,Antarctica,-62.1900,-58.9500,antarctic,1;2;3;4;5,Antarctica / subantarctic,added_approximate_geographic_anchor
+Qaanaaq,Greenland,77.4700,-69.2300,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,added_approximate_geographic_anchor
+Ittoqqortoormiit,Greenland,70.4900,-21.9600,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,added_approximate_geographic_anchor
+Kangerlussuaq,Greenland,67.0100,-50.7100,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,added_approximate_geographic_anchor
+Narsarsuaq,Greenland,61.1600,-45.4200,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,added_approximate_geographic_anchor
+Upernavik,Greenland,72.7900,-56.1500,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,added_approximate_geographic_anchor
+Uummannaq,Greenland,70.6700,-52.1300,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,added_approximate_geographic_anchor
+Ilulissat,Greenland,69.2200,-51.1000,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,added_approximate_geographic_anchor
+Torshavn Faroe Islands,Faroe Islands,62.0100,-6.7700,cool_very_wet_coasts,10;16;22;23,Europe / North Atlantic,added_approximate_geographic_anchor
+Lerwick Shetland,United Kingdom,60.1600,-1.1500,cool_very_wet_coasts,10;16;22;23,Europe / North Atlantic,added_approximate_geographic_anchor
+Kirkwall Orkney,United Kingdom,58.9800,-2.9600,cool_very_wet_coasts,10;16;22;23,Europe / North Atlantic,added_approximate_geographic_anchor
+Churchill Manitoba,Canada,58.7700,-94.1700,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,added_approximate_geographic_anchor
+Kuujjuaq Nunavik,Canada,58.1000,-68.4000,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,added_approximate_geographic_anchor
+Kuujjuarapik,Canada,55.2800,-77.7500,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,added_approximate_geographic_anchor
+Salluit Nunavik,Canada,62.2000,-75.6400,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,added_approximate_geographic_anchor
+Arctic Bay Nunavut,Canada,73.0300,-85.1700,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,added_approximate_geographic_anchor
+Igloolik Nunavut,Canada,69.3800,-81.8000,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,added_approximate_geographic_anchor
+Fort Yukon,United States,66.5700,-145.2700,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,added_approximate_geographic_anchor
+McGrath Alaska,United States,62.9500,-155.6000,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,added_approximate_geographic_anchor
+Bethel Alaska,United States,60.7900,-161.7600,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,added_approximate_geographic_anchor
+Cold Bay Alaska,United States,55.2000,-162.7200,cool_very_wet_coasts,10;16;22;23,North America,added_approximate_geographic_anchor
+Dillingham Alaska,United States,59.0400,-158.4600,cool_very_wet_coasts,10;16;22;23,North America,added_approximate_geographic_anchor
+King Salmon Alaska,United States,58.6900,-156.6600,cool_very_wet_coasts,10;16;22;23,North America,added_approximate_geographic_anchor
+Unalakleet Alaska,United States,63.8700,-160.7900,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,added_approximate_geographic_anchor
+Tok Alaska,United States,63.3300,-142.9800,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,added_approximate_geographic_anchor
+Salekhard,Russia,66.5300,66.6000,arctic_tundra,1;2;3;4;5;6;7;8;10,Asia,added_approximate_geographic_anchor
+Vorkuta,Russia,67.5000,64.0200,arctic_tundra,1;2;3;4;5;6;7;8;10,Asia,added_approximate_geographic_anchor
+Naryan Mar,Russia,67.6400,53.0100,arctic_tundra,1;2;3;4;5;6;7;8;10,Asia,added_approximate_geographic_anchor
+Khatanga,Russia,71.9800,102.4700,arctic_tundra,1;2;3;4;5;6;7;8;10,Asia,added_approximate_geographic_anchor
+Chokurdakh,Russia,70.6200,147.9000,arctic_tundra,1;2;3;4;5;6;7;8;10,Asia,added_approximate_geographic_anchor
+Chersky,Russia,68.7500,161.3300,arctic_tundra,1;2;3;4;5;6;7;8;10,Asia,added_approximate_geographic_anchor
+Ust Nera,Russia,64.5600,143.2200,cold_highland_desert,6;7;11;12;17;18,Asia,added_approximate_geographic_anchor
+Zyryanka Sakha,Russia,65.7500,150.9000,arctic_tundra,1;2;3;4;5;6;7;8;10,Asia,added_approximate_geographic_anchor
+Mirny Sakha,Russia,62.5300,113.9500,cold_highland_desert,6;7;11;12;17;18,Asia,added_approximate_geographic_anchor
+Vardo Norway,Norway,70.3700,31.1100,arctic_tundra,1;2;3;4;5;6;7;8;10,Europe / North Atlantic,added_approximate_geographic_anchor
+Hammerfest Norway,Norway,70.6600,23.6800,arctic_tundra,1;2;3;4;5;6;7;8;10,Europe / North Atlantic,added_approximate_geographic_anchor
+Svolvaer Lofoten,Norway,68.2300,14.5700,cool_very_wet_coasts,10;16;22;23,Europe / North Atlantic,added_approximate_geographic_anchor
+Yazd,Iran,31.9000,54.3700,cold_highland_desert,6;7;11;12;17;18,Asia,added_approximate_geographic_anchor
+Kerman,Iran,30.2800,57.0800,cold_highland_desert,6;7;11;12;17;18,Asia,added_approximate_geographic_anchor
+Zahedan,Iran,29.5000,60.8600,cold_highland_desert,6;7;11;12;17;18,Asia,added_approximate_geographic_anchor
+Birjand,Iran,32.8700,59.2200,cold_highland_desert,6;7;11;12;17;18,Asia,added_approximate_geographic_anchor
+Tabas,Iran,33.6000,56.9300,cold_highland_desert,6;7;11;12;17;18,Asia,added_approximate_geographic_anchor
+Al Kufrah,Libya,24.1700,23.2700,tropical_dry,11;12;17;18;32,Africa / Indian Ocean,added_approximate_geographic_anchor
+Ghadames,Libya,30.1400,9.5000,tropical_dry,11;12;17;18;32,Africa / Indian Ocean,added_approximate_geographic_anchor
+Brak Libya,Libya,27.5400,14.2700,tropical_dry,11;12;17;18;32,Africa / Indian Ocean,added_approximate_geographic_anchor
+Bukhara,Uzbekistan,39.7700,64.4300,cold_highland_desert,6;7;11;12;17;18,Asia,added_approximate_geographic_anchor
+Khiva,Uzbekistan,41.3800,60.3600,cold_highland_desert,6;7;11;12;17;18,Asia,added_approximate_geographic_anchor
+Mary Turkmenistan,Turkmenistan,37.6000,61.8300,cold_highland_desert,6;7;11;12;17;18,Asia,added_approximate_geographic_anchor
+Balkanabat,Turkmenistan,39.5100,54.3700,cold_highland_desert,6;7;11;12;17;18,Asia,added_approximate_geographic_anchor
+Ashgabat,Turkmenistan,37.9600,58.3300,cold_highland_desert,6;7;11;12;17;18,Asia,added_approximate_geographic_anchor
+Zhezkazgan,Kazakhstan,47.8000,67.7000,cold_highland_desert,6;7;11;12;17;18,Asia,added_approximate_geographic_anchor
+Kyzylorda,Kazakhstan,44.8500,65.5100,cold_highland_desert,6;7;11;12;17;18,Asia,added_approximate_geographic_anchor
+Aktobe,Kazakhstan,50.2800,57.1700,cold_highland_desert,6;7;11;12;17;18,Asia,added_approximate_geographic_anchor
+Ayagoz,Kazakhstan,47.9700,80.4400,cold_highland_desert,6;7;11;12;17;18,Asia,added_approximate_geographic_anchor
+Uyuni,Bolivia,-20.4600,-66.8300,cold_highland_desert,6;7;11;12;17;18,South America,added_approximate_geographic_anchor
+Oruro,Bolivia,-17.9800,-67.1100,cold_highland_desert,6;7;11;12;17;18,South America,added_approximate_geographic_anchor
+Patacamaya,Bolivia,-17.2400,-67.9100,cold_highland_desert,6;7;11;12;17;18,South America,added_approximate_geographic_anchor
+Abra Pampa,Argentina,-22.7200,-65.7000,cold_highland_desert,6;7;11;12;17;18,South America,added_approximate_geographic_anchor
+San Antonio de los Cobres,Argentina,-24.2200,-66.3200,cold_highland_desert,6;7;11;12;17;18,South America,added_approximate_geographic_anchor
+Cerro de Pasco,Peru,-10.6800,-76.2600,cold_highland_desert,6;7;11;12;17;18,South America,added_approximate_geographic_anchor
+Huancayo,Peru,-12.0700,-75.2200,tropical_highland,6;7;8;11;12;16;22;23,South America,added_approximate_geographic_anchor
+Huaraz,Peru,-9.5300,-77.5300,tropical_highland,6;7;8;11;12;16;22;23,South America,added_approximate_geographic_anchor
+Ayacucho Peru,Peru,-13.1600,-74.2200,tropical_highland,6;7;8;11;12;16;22;23,South America,added_approximate_geographic_anchor
+Cajamarca,Peru,-7.1600,-78.5000,tropical_highland,6;7;8;11;12;16;22;23,South America,added_approximate_geographic_anchor
+Riobamba,Ecuador,-1.6700,-78.6500,tropical_highland,6;7;8;11;12;16;22;23,South America,added_approximate_geographic_anchor
+Tulcan,Ecuador,0.8100,-77.7200,tropical_highland,6;7;8;11;12;16;22;23,South America,added_approximate_geographic_anchor
+El Calafate,Argentina,-50.3400,-72.2700,cold_highland_desert,6;7;11;12;17;18,South America,added_approximate_geographic_anchor
+Gobernador Gregores,Argentina,-48.7500,-70.2500,cold_highland_desert,6;7;11;12;17;18,South America,added_approximate_geographic_anchor
+Puerto Deseado,Argentina,-47.7500,-65.9000,cold_highland_desert,6;7;11;12;17;18,South America,added_approximate_geographic_anchor
+Puerto San Julian,Argentina,-49.3100,-67.7300,cold_highland_desert,6;7;11;12;17;18,South America,added_approximate_geographic_anchor
+Esquel,Argentina,-42.9100,-71.3200,cool_very_wet_coasts,10;16;22;23,South America,added_approximate_geographic_anchor
+Rio Grande Tierra del Fuego,Argentina,-53.7900,-67.7000,cold_highland_desert,6;7;11;12;17;18,South America,added_approximate_geographic_anchor
+Puerto Natales,Chile,-51.7300,-72.5100,cool_very_wet_coasts,10;16;22;23,South America,added_approximate_geographic_anchor
+Cochrane Aysen,Chile,-47.2500,-72.5600,cool_very_wet_coasts,10;16;22;23,South America,added_approximate_geographic_anchor
+Bangui,Central African Republic,4.3700,18.5600,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,added_approximate_geographic_anchor
+Impfondo,Republic of the Congo,1.6400,18.0600,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,added_approximate_geographic_anchor
+Ouesso,Republic of the Congo,1.6100,16.0500,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,added_approximate_geographic_anchor
+Franceville Gabon,Gabon,-1.6300,13.5800,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,added_approximate_geographic_anchor
+Oyem Gabon,Gabon,1.6100,11.5800,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,added_approximate_geographic_anchor
+Kribi Cameroon,Cameroon,2.9400,9.9100,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,added_approximate_geographic_anchor
+Yaounde,Cameroon,3.8700,11.5200,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,added_approximate_geographic_anchor
+Bamenda,Cameroon,5.9600,10.1600,tropical_highland,6;7;8;11;12;16;22;23,Africa / Indian Ocean,added_approximate_geographic_anchor
+Kindu,Democratic Republic of the Congo,-2.9500,25.9200,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,added_approximate_geographic_anchor
+Bukavu,Democratic Republic of the Congo,-2.5100,28.8600,tropical_highland,6;7;8;11;12;16;22;23,Africa / Indian Ocean,added_approximate_geographic_anchor
+Butembo,Democratic Republic of the Congo,0.1400,29.2900,tropical_highland,6;7;8;11;12;16;22;23,Africa / Indian Ocean,added_approximate_geographic_anchor
+Jinja Uganda,Uganda,0.4200,33.2000,tropical_highland,6;7;8;11;12;16;22;23,Africa / Indian Ocean,added_approximate_geographic_anchor
+Mombasa Kenya,Kenya,-4.0500,39.6700,subtropical_wet,22;23;29;30,Africa / Indian Ocean,added_approximate_geographic_anchor
+Lamu Kenya,Kenya,-2.2600,40.9000,subtropical_wet,22;23;29;30,Africa / Indian Ocean,added_approximate_geographic_anchor
+Zanzibar,Tanzania,-6.1600,39.2000,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,added_approximate_geographic_anchor
+Pemba Island Tanzania,Tanzania,-5.0600,39.7500,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,added_approximate_geographic_anchor
+Moroni Comoros,Comoros,-11.7200,43.2500,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,added_approximate_geographic_anchor
+Mamoudzou Mayotte,Mayotte,-12.7800,45.2300,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,added_approximate_geographic_anchor
+Victoria Seychelles,Seychelles,-4.6200,55.4500,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,added_approximate_geographic_anchor
+Port Mathurin Rodrigues,Mauritius,-19.6800,63.4200,subtropical_wet,22;23;29;30,Africa / Indian Ocean,added_approximate_geographic_anchor
+Curepipe Mauritius,Mauritius,-20.3200,57.5200,subtropical_wet,22;23;29;30,Africa / Indian Ocean,added_approximate_geographic_anchor
+Mananjary Madagascar,Madagascar,-21.2200,48.3400,subtropical_wet,22;23;29;30,Africa / Indian Ocean,added_approximate_geographic_anchor
+Farafangana Madagascar,Madagascar,-22.8200,47.8200,subtropical_wet,22;23;29;30,Africa / Indian Ocean,added_approximate_geographic_anchor
+Tolagnaro Madagascar,Madagascar,-25.0300,46.9900,subtropical_wet,22;23;29;30,Africa / Indian Ocean,added_approximate_geographic_anchor
+Knysna,South Africa,-34.0400,23.0400,cool_very_wet_coasts,10;16;22;23,Africa / Indian Ocean,added_approximate_geographic_anchor
+Gqeberha,South Africa,-33.9600,25.6200,cool_very_wet_coasts,10;16;22;23,Africa / Indian Ocean,added_approximate_geographic_anchor
+East London South Africa,South Africa,-32.9800,27.8700,cool_very_wet_coasts,10;16;22;23,Africa / Indian Ocean,added_approximate_geographic_anchor
+Coffee Bay Eastern Cape,South Africa,-31.9800,29.1500,cool_very_wet_coasts,10;16;22;23,Africa / Indian Ocean,added_approximate_geographic_anchor
+St Lucia KwaZulu Natal,South Africa,-28.3800,32.4200,subtropical_wet,22;23;29;30,Africa / Indian Ocean,added_approximate_geographic_anchor
+Luganville Vanuatu,Vanuatu,-15.5100,167.1800,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,added_approximate_geographic_anchor
+Isangel Tanna,Vanuatu,-19.5400,169.2700,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,added_approximate_geographic_anchor
+Labasa Fiji,Fiji,-16.4300,179.3700,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,added_approximate_geographic_anchor
+Neiafu Vavau,Tonga,-18.6500,-173.9800,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,added_approximate_geographic_anchor
+Alofi Niue,Niue,-19.0500,-169.9200,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,added_approximate_geographic_anchor
+Aitutaki Cook Islands,Cook Islands,-18.8500,-159.7500,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,added_approximate_geographic_anchor
+Bora Bora,French Polynesia,-16.5000,-151.7400,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,added_approximate_geographic_anchor
+Nuku Hiva,French Polynesia,-8.8800,-140.1000,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,added_approximate_geographic_anchor
+Rangiroa Tuamotu,French Polynesia,-14.9700,-147.6500,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,added_approximate_geographic_anchor
+Adamstown Pitcairn,Pitcairn,-25.0700,-130.1000,subtropical_wet,22;23;29;30,Oceania / Pacific,added_approximate_geographic_anchor
+Hanga Roa Easter Island,Chile,-27.1500,-109.4300,subtropical_wet,22;23;29;30,South America,added_approximate_geographic_anchor
+Munda Solomon Islands,Solomon Islands,-8.3300,157.2600,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,added_approximate_geographic_anchor
+Taro Choiseul,Solomon Islands,-6.7100,156.4000,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,added_approximate_geographic_anchor
+Mount Hagen,Papua New Guinea,-5.8600,144.2300,tropical_highland,6;7;8;11;12;16;22;23,Oceania / Pacific,added_approximate_geographic_anchor
+Kiunga Papua New Guinea,Papua New Guinea,-6.1200,141.3000,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,added_approximate_geographic_anchor
+Daru Papua New Guinea,Papua New Guinea,-9.0800,143.2100,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,added_approximate_geographic_anchor
+Alotau Papua New Guinea,Papua New Guinea,-10.3100,150.4600,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,added_approximate_geographic_anchor
+Buka Bougainville,Papua New Guinea,-5.4300,154.6700,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,added_approximate_geographic_anchor
+Sorong West Papua,Indonesia,-0.8800,131.2500,tropical_extreme_wet,23;29;30;37;38,Asia,added_approximate_geographic_anchor
+Fakfak West Papua,Indonesia,-2.9300,132.3000,tropical_extreme_wet,23;29;30;37;38,Asia,added_approximate_geographic_anchor
+Biak Papua,Indonesia,-1.1800,136.0800,tropical_extreme_wet,23;29;30;37;38,Asia,added_approximate_geographic_anchor
+Nabire Papua,Indonesia,-3.3600,135.5000,tropical_extreme_wet,23;29;30;37;38,Asia,added_approximate_geographic_anchor
+Timika Papua,Indonesia,-4.5400,136.8900,tropical_extreme_wet,23;29;30;37;38,Asia,added_approximate_geographic_anchor
+Wamena Papua,Indonesia,-4.1000,138.9500,tropical_highland,6;7;8;11;12;16;22;23,Asia,added_approximate_geographic_anchor
+Ternate,Indonesia,0.7900,127.3800,tropical_extreme_wet,23;29;30;37;38,Asia,added_approximate_geographic_anchor
+Tobelo,Indonesia,1.7300,127.9800,tropical_extreme_wet,23;29;30;37;38,Asia,added_approximate_geographic_anchor
+Palu,Indonesia,-0.9000,119.8600,tropical_extreme_wet,23;29;30;37;38,Asia,added_approximate_geographic_anchor
+Tanjung Redeb,Indonesia,2.1500,117.5000,tropical_extreme_wet,23;29;30;37;38,Asia,added_approximate_geographic_anchor
+Palangkaraya,Indonesia,-2.2100,113.9200,tropical_extreme_wet,23;29;30;37;38,Asia,added_approximate_geographic_anchor
+Pangkalan Bun,Indonesia,-2.6800,111.6200,tropical_extreme_wet,23;29;30;37;38,Asia,added_approximate_geographic_anchor
+Ketapang Kalimantan,Indonesia,-1.8400,109.9700,tropical_extreme_wet,23;29;30;37;38,Asia,added_approximate_geographic_anchor
+Tanjung Pandan,Indonesia,-2.7500,107.6500,tropical_extreme_wet,23;29;30;37;38,Asia,added_approximate_geographic_anchor
+Pangkalpinang,Indonesia,-2.1300,106.1100,tropical_extreme_wet,23;29;30;37;38,Asia,added_approximate_geographic_anchor
+Jambi,Indonesia,-1.6000,103.6200,tropical_extreme_wet,23;29;30;37;38,Asia,added_approximate_geographic_anchor
+Pekanbaru,Indonesia,0.5100,101.4500,tropical_extreme_wet,23;29;30;37;38,Asia,added_approximate_geographic_anchor
+Ranai Natuna,Indonesia,3.9200,108.3900,tropical_extreme_wet,23;29;30;37;38,Asia,added_approximate_geographic_anchor
+Tawang Arunachal Pradesh,India,27.5900,91.8700,tropical_highland,6;7;8;11;12;16;22;23,Asia,added_approximate_geographic_anchor
+Thimphu Bhutan,Bhutan,27.4700,89.6400,tropical_highland,6;7;8;11;12;16;22;23,Asia,added_approximate_geographic_anchor
+Jomsom Mustang Nepal,Nepal,28.7800,83.7300,tropical_highland,6;7;8;11;12;16;22;23,Asia,added_approximate_geographic_anchor
+Nyingchi Tibet,China,29.5700,94.4700,tropical_highland,6;7;8;11;12;16;22;23,Asia,added_approximate_geographic_anchor
+Banjarnegara Java,Indonesia,-7.4000,109.6800,tropical_highland,6;7;8;11;12;16;22;23,Asia,added_approximate_geographic_anchor
+Cameron Highlands,Malaysia,4.4700,101.3800,tropical_highland,6;7;8;11;12;16;22;23,Asia,added_approximate_geographic_anchor
+Cooktown Queensland,Australia,-15.4700,145.2500,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,added_approximate_geographic_anchor
+Innisfail Queensland,Australia,-17.5300,146.0300,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,added_approximate_geographic_anchor
+Mackay Queensland,Australia,-21.1400,149.1800,subtropical_wet,22;23;29;30,Oceania / Pacific,added_approximate_geographic_anchor
+Rockhampton Queensland,Australia,-23.3800,150.5100,subtropical_wet,22;23;29;30,Oceania / Pacific,added_approximate_geographic_anchor
+Longreach Queensland,Australia,-23.4400,144.2500,tropical_dry,11;12;17;18;32,Oceania / Pacific,added_approximate_geographic_anchor
+Mount Isa Queensland,Australia,-20.7300,139.4900,tropical_dry,11;12;17;18;32,Oceania / Pacific,added_approximate_geographic_anchor
+Tennant Creek,Australia,-19.6500,134.1900,tropical_dry,11;12;17;18;32,Oceania / Pacific,added_approximate_geographic_anchor
+Katherine Northern Territory,Australia,-14.4700,132.2600,tropical_dry,11;12;17;18;32,Oceania / Pacific,added_approximate_geographic_anchor
+Darwin,Australia,-12.4600,130.8400,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,added_approximate_geographic_anchor
+Broome Western Australia,Australia,-17.9600,122.2300,tropical_dry,11;12;17;18;32,Oceania / Pacific,added_approximate_geographic_anchor
+Exmouth Western Australia,Australia,-21.9300,114.1300,tropical_dry,11;12;17;18;32,Oceania / Pacific,added_approximate_geographic_anchor
+Geraldton Western Australia,Australia,-28.7700,114.6100,tropical_dry,11;12;17;18;32,Oceania / Pacific,added_approximate_geographic_anchor
+Esperance Western Australia,Australia,-33.8600,121.8900,cool_very_wet_coasts,10;16;22;23,Oceania / Pacific,added_approximate_geographic_anchor
+Strahan Tasmania,Australia,-42.1500,145.3300,cool_very_wet_coasts,10;16;22;23,Oceania / Pacific,added_approximate_geographic_anchor
+Hobart Tasmania,Australia,-42.8800,147.3300,cool_very_wet_coasts,10;16;22;23,Oceania / Pacific,added_approximate_geographic_anchor
+Launceston Tasmania,Australia,-41.4400,147.1400,cool_very_wet_coasts,10;16;22;23,Oceania / Pacific,added_approximate_geographic_anchor
+Invercargill,New Zealand,-46.4100,168.3500,cool_very_wet_coasts,10;16;22;23,Oceania / Pacific,added_approximate_geographic_anchor
+Dunedin,New Zealand,-45.8800,170.5000,cool_very_wet_coasts,10;16;22;23,Oceania / Pacific,added_approximate_geographic_anchor
+Kingston Jamaica,Jamaica,17.9700,-76.7900,tropical_dry,11;12;17;18;32,Caribbean,added_approximate_geographic_anchor
+Montego Bay,Jamaica,18.4700,-77.9200,tropical_dry,11;12;17;18;32,Caribbean,added_approximate_geographic_anchor
+Roseau Dominica,Dominica,15.3000,-61.3800,tropical_extreme_wet,23;29;30;37;38,Caribbean,added_approximate_geographic_anchor
+Castries Saint Lucia,Saint Lucia,14.0100,-60.9900,tropical_extreme_wet,23;29;30;37;38,Caribbean,added_approximate_geographic_anchor
+Bridgetown Barbados,Barbados,13.1000,-59.6100,tropical_dry,11;12;17;18;32,Caribbean,added_approximate_geographic_anchor
+Saint George Grenada,Grenada,12.0600,-61.7500,tropical_extreme_wet,23;29;30;37;38,Caribbean,added_approximate_geographic_anchor
+Port of Spain,Trinidad and Tobago,10.6600,-61.5200,tropical_extreme_wet,23;29;30;37;38,Caribbean,added_approximate_geographic_anchor
+Willemstad Curacao,Curacao,12.1700,-68.9900,tropical_dry,11;12;17;18;32,Caribbean,added_approximate_geographic_anchor
+Oranjestad Aruba,Aruba,12.5100,-70.0300,tropical_dry,11;12;17;18;32,Caribbean,added_approximate_geographic_anchor
+San Juan Puerto Rico,Puerto Rico,18.4700,-66.1000,tropical_extreme_wet,23;29;30;37;38,Caribbean,added_approximate_geographic_anchor
+Mayaguez Puerto Rico,Puerto Rico,18.2000,-67.1400,tropical_extreme_wet,23;29;30;37;38,Caribbean,added_approximate_geographic_anchor
+Santo Domingo,Dominican Republic,18.4900,-69.9300,tropical_dry,11;12;17;18;32,Caribbean,added_approximate_geographic_anchor
+Puerto Plata,Dominican Republic,19.8000,-70.6900,tropical_extreme_wet,23;29;30;37;38,Caribbean,added_approximate_geographic_anchor
+Punta Cana,Dominican Republic,18.5600,-68.3700,tropical_extreme_wet,23;29;30;37;38,Caribbean,added_approximate_geographic_anchor
+Port au Prince,Haiti,18.5400,-72.3400,tropical_dry,11;12;17;18;32,Caribbean,added_approximate_geographic_anchor
+Cap Haitien,Haiti,19.7600,-72.2000,tropical_extreme_wet,23;29;30;37;38,Caribbean,added_approximate_geographic_anchor
+Les Cayes,Haiti,18.2000,-73.7500,tropical_extreme_wet,23;29;30;37;38,Caribbean,added_approximate_geographic_anchor
+Havana Cuba,Cuba,23.1300,-82.3800,subtropical_wet,22;23;29;30,Caribbean,added_approximate_geographic_anchor
+Santiago de Cuba,Cuba,20.0200,-75.8300,tropical_dry,11;12;17;18;32,Caribbean,added_approximate_geographic_anchor
+Baracoa Cuba,Cuba,20.3500,-74.5000,tropical_extreme_wet,23;29;30;37;38,Caribbean,added_approximate_geographic_anchor
+Nassau Bahamas,Bahamas,25.0500,-77.3500,subtropical_wet,22;23;29;30,Caribbean,added_approximate_geographic_anchor
+Freeport Bahamas,Bahamas,26.5300,-78.7000,subtropical_wet,22;23;29;30,Caribbean,added_approximate_geographic_anchor
+Providenciales,Turks and Caicos Islands,21.7700,-72.2700,tropical_dry,11;12;17;18;32,Caribbean,added_approximate_geographic_anchor
+George Town Cayman Islands,Cayman Islands,19.3000,-81.3800,tropical_dry,11;12;17;18;32,Caribbean,added_approximate_geographic_anchor
+Road Town Tortola,British Virgin Islands,18.4300,-64.6200,tropical_extreme_wet,23;29;30;37;38,Caribbean,added_approximate_geographic_anchor
+Saint Johns Antigua,Antigua and Barbuda,17.1200,-61.8400,tropical_dry,11;12;17;18;32,Caribbean,added_approximate_geographic_anchor
+Philipsburg Saint Maarten,Sint Maarten,18.0300,-63.0500,tropical_dry,11;12;17;18;32,Caribbean,added_approximate_geographic_anchor
+Puerto Lempira Honduras,Honduras,15.2700,-83.7700,tropical_extreme_wet,23;29;30;37;38,Central America,added_approximate_geographic_anchor
+La Ceiba Honduras,Honduras,15.7700,-86.7900,tropical_extreme_wet,23;29;30;37;38,Central America,added_approximate_geographic_anchor
+Bluefields Nicaragua,Nicaragua,12.0100,-83.7600,tropical_extreme_wet,23;29;30;37;38,Central America,added_approximate_geographic_anchor
+Puerto Cabezas Nicaragua,Nicaragua,14.0300,-83.3800,tropical_extreme_wet,23;29;30;37;38,Central America,added_approximate_geographic_anchor
+San Carlos Nicaragua,Nicaragua,11.1300,-84.7800,tropical_extreme_wet,23;29;30;37;38,Central America,added_approximate_geographic_anchor
+Jinotega Nicaragua,Nicaragua,13.0900,-85.9900,tropical_highland,6;7;8;11;12;16;22;23,Central America,added_approximate_geographic_anchor
+Chinandega Nicaragua,Nicaragua,12.6200,-87.1200,tropical_dry,11;12;17;18;32,Central America,added_approximate_geographic_anchor
+Punta Gorda Belize,Belize,16.1000,-88.8000,tropical_extreme_wet,23;29;30;37;38,Central America,added_approximate_geographic_anchor
+Dangriga Belize,Belize,16.9700,-88.2200,tropical_extreme_wet,23;29;30;37;38,Central America,added_approximate_geographic_anchor
+Coban Guatemala,Guatemala,15.4800,-90.3700,tropical_highland,6;7;8;11;12;16;22;23,Central America,added_approximate_geographic_anchor
+Puerto San Jose Guatemala,Guatemala,13.9300,-90.8200,tropical_dry,11;12;17;18;32,Central America,added_approximate_geographic_anchor
+Puerto Obaldia Panama,Panama,8.6700,-77.4200,tropical_extreme_wet,23;29;30;37;38,Central America,added_approximate_geographic_anchor
+Conakry Guinea,Guinea,9.6400,-13.5800,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,added_approximate_geographic_anchor
+Nzerekore Guinea,Guinea,7.7600,-8.8200,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,added_approximate_geographic_anchor
+San Pedro Ivory Coast,Ivory Coast,4.7500,-6.6400,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,added_approximate_geographic_anchor
+Abidjan,Ivory Coast,5.3500,-4.0100,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,added_approximate_geographic_anchor
+Kumasi Ghana,Ghana,6.6900,-1.6200,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,added_approximate_geographic_anchor
+Takoradi Ghana,Ghana,4.9000,-1.7500,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,added_approximate_geographic_anchor
+Kenema Sierra Leone,Sierra Leone,7.8700,-11.1900,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,added_approximate_geographic_anchor
+Zwedru Liberia,Liberia,6.0700,-8.1200,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,added_approximate_geographic_anchor
+Harper Liberia,Liberia,4.3800,-7.7200,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,added_approximate_geographic_anchor
+Port Harcourt Nigeria,Nigeria,4.7800,7.0100,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,added_approximate_geographic_anchor
+Warri Nigeria,Nigeria,5.5200,5.7500,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,added_approximate_geographic_anchor
+"Phoenix, Arizona",United States,33.4500,-112.0700,temperate_dry,11;12;17;18,North America,project_geographic_search_anchor
+Reykjavik,Iceland,64.1400,-21.9400,temperate_humid,8;10;12;16;22;23,Europe / North Atlantic,project_geographic_search_anchor
+Guangzhou,China,23.1300,113.2600,subtropical_wet,22;23;29;30,Asia,project_geographic_search_anchor
+Chennai,India,13.0800,80.2700,tropical_extreme_wet,23;29;30;37;38,Asia,project_geographic_search_anchor
+Loibl Tunnel,Austria,46.4439,14.2492,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Porto,Portugal,41.1500,-8.6100,temperate_humid,16;22;23,Europe / North Atlantic,project_geographic_search_anchor
+Singapore,Singapore,1.3500,103.8200,tropical_extreme_wet,23;29;30;37;38,Asia,project_geographic_search_anchor
+Litschau,Austria,48.9546,15.0383,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Bogota,Colombia,4.7100,-74.0700,tropical_highland,6;7;8;11;12;16;22;23,South America,project_geographic_search_anchor
+Las Vegas,United States,36.1700,-115.1400,temperate_dry,11;12;17;18,North America,project_geographic_search_anchor
+Dublin,Ireland,53.3500,-6.2600,temperate_humid,8;10;12;16;22;23,Europe / North Atlantic,project_geographic_search_anchor
+Fuzhou,China,26.0800,119.3000,subtropical_wet,22;23;29;30,Asia,project_geographic_search_anchor
+Davos,Switzerland,46.8000,9.8400,cold_highland_desert,1;4;5;6;7;11;12;16,Europe / North Atlantic,project_geographic_search_anchor
+Monterrey,Mexico,25.6900,-100.3200,tropical_dry,17;18;32,North America,project_geographic_search_anchor
+El Paso,United States,31.7600,-106.4900,temperate_dry,11;12;17;18,North America,project_geographic_search_anchor
+Santiago de Compostela,Spain,42.8800,-8.5400,temperate_humid,16;22;23,Europe / North Atlantic,project_geographic_search_anchor
+Salvador,Brazil,-12.9700,-38.5000,subtropical_wet,22;23;29;30,South America,project_geographic_search_anchor
+Arequipa,Peru,-16.4000,-71.5400,cold_highland_desert,6;7;11;12;17;18,South America,project_geographic_search_anchor
+Dakar,Senegal,14.7200,-17.4700,tropical_dry,17;18;32,Africa / Indian Ocean,project_geographic_search_anchor
+Manaus,Brazil,-3.1200,-60.0200,tropical_extreme_wet,23;29;30;37;38,South America,project_geographic_search_anchor
+Bella Coola,Canada,52.3700,-126.7500,cool_very_wet_coasts,10;16;22;23,North America,project_geographic_search_anchor
+Cusco,Peru,-13.5300,-71.9700,tropical_highland,6;7;8;11;12;16;22;23,South America,project_geographic_search_anchor
+Albuquerque,United States,35.0800,-106.6500,temperate_dry,11;12;17;18,North America,project_geographic_search_anchor
+Edinburgh,United Kingdom,55.9500,-3.1900,temperate_humid,8;10;12;16;22;23,Europe / North Atlantic,project_geographic_search_anchor
+Nanning,China,22.8200,108.3200,subtropical_wet,22;23;29;30,Asia,project_geographic_search_anchor
+Choibalsan,Mongolia,48.0700,114.5400,cold_highland_desert,6;7;11;12;17;18,Asia,project_geographic_search_anchor
+Luxor,Egypt,25.7000,32.6400,tropical_dry,11;12;17;18;32,Africa / Indian Ocean,project_geographic_search_anchor
+Kochi,India,9.9700,76.2800,tropical_extreme_wet,23;29;30;37;38,Asia,project_geographic_search_anchor
+Puno,Peru,-15.8400,-70.0200,tropical_highland,6;7;8;11;12;16;22;23,South America,project_geographic_search_anchor
+San Diego,United States,32.7200,-117.1600,temperate_dry,11;12;17;18,North America,project_geographic_search_anchor
+"Summit, Greenland",Greenland,72.5800,-38.4600,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,project_geographic_search_anchor
+Bordeaux,France,44.8400,-0.5800,temperate_humid,16;22;23,Europe / North Atlantic,project_geographic_search_anchor
+Recife,Brazil,-8.0500,-34.8800,subtropical_wet,22;23;29;30,South America,project_geographic_search_anchor
+Zermatt,Switzerland,46.0200,7.7500,cold_highland_desert,1;4;5;6;7;11;12;16,Europe / North Atlantic,project_geographic_search_anchor
+Kuala Lumpur,Malaysia,3.1400,101.6900,tropical_extreme_wet,23;29;30;37;38,Asia,project_geographic_search_anchor
+Stavanger,Norway,58.9700,5.7300,cool_very_wet_coasts,10;16;22;23,Europe / North Atlantic,project_geographic_search_anchor
+Amsterdam,Netherlands,52.3700,4.9000,temperate_humid,8;10;12;16;22;23,Europe / North Atlantic,project_geographic_search_anchor
+Chengdu,China,30.5700,104.0700,subtropical_wet,22;23;29;30,Asia,project_geographic_search_anchor
+Durango,Mexico,24.0300,-104.6500,tropical_dry,17;18;32,North America,project_geographic_search_anchor
+Basel / Binningen,Switzerland,47.5411,7.5836,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Akureyri,Iceland,65.6800,-18.1000,cool_very_wet_coasts,10;16;22;23,Europe / North Atlantic,project_geographic_search_anchor
+Hermosillo,Mexico,29.0800,-110.9600,temperate_dry,11;12;17;18,North America,project_geographic_search_anchor
+Tasiilaq,Greenland,65.6100,-37.6400,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,project_geographic_search_anchor
+Atlanta,United States,33.7500,-84.3900,temperate_humid,16;22;23,North America,project_geographic_search_anchor
+Fortaleza,Brazil,-3.7300,-38.5300,subtropical_wet,22;23;29;30,South America,project_geographic_search_anchor
+Ziguinchor,Senegal,12.5600,-16.2700,tropical_dry,17;18;32,Africa / Indian Ocean,project_geographic_search_anchor
+Belem,Brazil,-1.4600,-48.4900,tropical_extreme_wet,23;29;30;37;38,South America,project_geographic_search_anchor
+Chihuahua,Mexico,28.6300,-106.0700,temperate_dry,11;12;17;18,North America,project_geographic_search_anchor
+Krasnoyarsk,Russia,56.0100,92.8700,arctic_tundra,1;2;3;4;5;6;7;8;10,Asia,project_geographic_search_anchor
+Warsaw,Poland,52.2300,21.0100,temperate_humid,8;10;12;16;22;23,Europe / North Atlantic,project_geographic_search_anchor
+Kunming,China,25.0400,102.7200,subtropical_wet,22;23;29;30,Asia,project_geographic_search_anchor
+Cairo,Egypt,30.0400,31.2400,tropical_dry,11;12;17;18;32,Africa / Indian Ocean,project_geographic_search_anchor
+Thiruvananthapuram,India,8.5200,76.9400,tropical_extreme_wet,23;29;30;37;38,Asia,project_geographic_search_anchor
+Addis Ababa,Ethiopia,9.0300,38.7400,tropical_highland,6;7;8;11;12;16;22;23,Africa / Indian Ocean,project_geographic_search_anchor
+Nuuk,Greenland,64.1800,-51.7400,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,project_geographic_search_anchor
+New Orleans,United States,29.9500,-90.0700,temperate_humid,16;22;23,North America,project_geographic_search_anchor
+Brasilia,Brazil,-15.7900,-47.8800,subtropical_wet,22;23;29;30,South America,project_geographic_search_anchor
+Gondar,Ethiopia,12.6000,37.4700,tropical_highland,6;7;8;11;12;16;22;23,Africa / Indian Ocean,project_geographic_search_anchor
+Almeria,Spain,36.8400,-2.4600,temperate_dry,11;12;17;18,Europe / North Atlantic,project_geographic_search_anchor
+"La Paz, Baja California Sur",Mexico,24.1400,-110.3100,tropical_dry,17;18;32,North America,project_geographic_search_anchor
+Mekelle,Ethiopia,13.5000,39.4700,tropical_highland,6;7;8;11;12;16;22;23,Africa / Indian Ocean,project_geographic_search_anchor
+Murcia,Spain,37.9900,-1.1300,temperate_dry,11;12;17;18,Europe / North Atlantic,project_geographic_search_anchor
+"Charleston, South Carolina",United States,32.7800,-79.9300,temperate_humid,16;22;23,North America,project_geographic_search_anchor
+Belo Horizonte,Brazil,-19.9200,-43.9400,subtropical_wet,22;23;29;30,South America,project_geographic_search_anchor
+Kathmandu,Nepal,27.7200,85.3200,cold_highland_desert,1;4;5;6;7;11;12;16,Asia,project_geographic_search_anchor
+Bamako,Mali,12.6500,-8.0000,tropical_dry,17;18;32,Africa / Indian Ocean,project_geographic_search_anchor
+Santarem,Brazil,-2.4400,-54.7100,tropical_extreme_wet,23;29;30;37;38,South America,project_geographic_search_anchor
+List / Sylt,Germany,55.0167,8.4167,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Nairobi,Kenya,-1.2900,36.8200,tropical_highland,6;7;8;11;12;16;22;23,Africa / Indian Ocean,project_geographic_search_anchor
+Eilat,Israel,29.5600,34.9500,temperate_dry,11;12;17;18,Asia,project_geographic_search_anchor
+Munich,Germany,48.1400,11.5800,temperate_humid,8;10;12;16;22;23,Europe / North Atlantic,project_geographic_search_anchor
+Bangkok,Thailand,13.7600,100.5000,tropical_extreme_wet,23;29;30;37;38,Asia,project_geographic_search_anchor
+Hiddensee-Vitte,Germany,54.5750,13.1044,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Eldoret,Kenya,0.5100,35.2700,tropical_highland,6;7;8;11;12;16;22;23,Africa / Indian Ocean,project_geographic_search_anchor
+Isfahan,Iran,32.6500,51.6700,temperate_dry,11;12;17;18,Asia,project_geographic_search_anchor
+San Francisco,United States,37.7700,-122.4200,temperate_humid,16;22;23,North America,project_geographic_search_anchor
+Campo Grande,Brazil,-20.4500,-54.6200,subtropical_wet,22;23;29;30,South America,project_geographic_search_anchor
+Kota Kinabalu,Malaysia,5.9800,116.0700,tropical_extreme_wet,23;29;30;37;38,Asia,project_geographic_search_anchor
+Kanazawa,Japan,36.5600,136.6600,cool_very_wet_coasts,10;16;22;23,Asia,project_geographic_search_anchor
+Kigali,Rwanda,-1.9500,30.0600,tropical_highland,6;7;8;11;12;16;22;23,Africa / Indian Ocean,project_geographic_search_anchor
+Mendoza,Argentina,-32.8900,-68.8300,temperate_dry,11;12;17;18,South America,project_geographic_search_anchor
+Petropavlovsk-Kamchatsky,Russia,53.0200,158.6500,arctic_tundra,1;2;3;4;5;6;7;8;10,Asia,project_geographic_search_anchor
+Moscow,Russia,55.7500,37.6200,temperate_humid,8;10;12;16;22;23,Asia,project_geographic_search_anchor
+Kolkata,India,22.5700,88.3600,subtropical_wet,22;23;29;30,Asia,project_geographic_search_anchor
+Jaipur,India,26.9100,75.7900,tropical_dry,17;18;32,Asia,project_geographic_search_anchor
+Niigata,Japan,37.9200,139.0400,cool_very_wet_coasts,10;16;22;23,Asia,project_geographic_search_anchor
+La Serena,Chile,-29.9000,-71.2500,temperate_dry,11;12;17;18,South America,project_geographic_search_anchor
+Tokyo,Japan,35.6800,139.6900,temperate_humid,16;22;23,Asia,project_geographic_search_anchor
+Cuiaba,Brazil,-15.6000,-56.1000,subtropical_wet,22;23;29;30,South America,project_geographic_search_anchor
+Ouagadougou,Burkina Faso,12.3700,-1.5200,tropical_dry,17;18;32,Africa / Indian Ocean,project_geographic_search_anchor
+Macapa,Brazil,0.0400,-51.0700,tropical_extreme_wet,23;29;30;37;38,South America,project_geographic_search_anchor
+Bordji B. Mokhtar,Algeria,21.3333,0.9500,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Africa / Indian Ocean,project_station_metadata_anchor
+Saint Petersburg,Russia,59.9300,30.3200,temperate_humid,8;10;12;16;22;23,Asia,project_geographic_search_anchor
+Skikda,Algeria,36.9333,6.9500,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Africa / Indian Ocean,project_station_metadata_anchor
+Osaka,Japan,34.6900,135.5000,temperate_humid,16;22;23,Asia,project_geographic_search_anchor
+Asuncion,Paraguay,-25.2600,-57.5800,subtropical_wet,22;23;29;30,South America,project_geographic_search_anchor
+Whitehorse,Canada,60.7200,-135.0500,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,project_geographic_search_anchor
+Seattle,United States,47.6100,-122.3300,temperate_humid,8;10;12;16;22;23,North America,project_geographic_search_anchor
+Mumbai,India,19.0800,72.8800,subtropical_wet,22;23;29;30,Asia,project_geographic_search_anchor
+Copiapo,Chile,-27.3700,-70.3300,cold_highland_desert,6;7;11;12;17;18,South America,project_geographic_search_anchor
+Ahmedabad,India,23.0200,72.5700,tropical_dry,17;18;32,Asia,project_geographic_search_anchor
+Nukualofa,Tonga,-21.1400,-175.2000,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,project_geographic_search_anchor
+Seoul,South Korea,37.5700,126.9800,temperate_humid,16;22;23,Asia,project_geographic_search_anchor
+Santa Cruz de la Sierra,Bolivia,-17.7800,-63.1800,subtropical_wet,22;23;29;30,South America,project_geographic_search_anchor
+Rio Branco,Brazil,-9.9700,-67.8100,tropical_extreme_wet,23;29;30;37;38,South America,project_geographic_search_anchor
+Tindouf,Algeria,27.6667,-8.1333,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Africa / Indian Ocean,project_station_metadata_anchor
+Prince George,Canada,53.9200,-122.7500,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,project_geographic_search_anchor
+"Portland, Oregon",United States,45.5200,-122.6800,temperate_humid,8;10;12;16;22;23,North America,project_geographic_search_anchor
+Dhaka,Bangladesh,23.8100,90.4100,subtropical_wet,22;23;29;30,Asia,project_geographic_search_anchor
+Yangon,Myanmar,16.8700,96.2000,tropical_extreme_wet,23;29;30;37;38,Asia,project_geographic_search_anchor
+Busan,South Korea,35.1800,129.0800,temperate_humid,16;22;23,Asia,project_geographic_search_anchor
+Buenos Aires,Argentina,-34.6000,-58.3800,subtropical_wet,22;23;29;30,South America,project_geographic_search_anchor
+Punta Arenas,Chile,-53.1600,-70.9100,cold_highland_desert,6;7;11;12;17;18,South America,project_geographic_search_anchor
+Mersa Matruh,Egypt,31.3333,27.2167,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Africa / Indian Ocean,project_station_metadata_anchor
+Thunder Bay,Canada,48.3800,-89.2500,arctic_tundra,1;2;3;4;5;6;7;8;10,North America,project_geographic_search_anchor
+Vancouver,Canada,49.2800,-123.1200,temperate_humid,8;10;12;16;22;23,North America,project_geographic_search_anchor
+Nagpur,India,21.1500,79.0900,tropical_dry,17;18;32,Asia,project_geographic_search_anchor
+Port Vila,Vanuatu,-17.7300,168.3200,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,project_geographic_search_anchor
+El Arish,Egypt,31.0833,33.8167,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Africa / Indian Ocean,project_station_metadata_anchor
+Sydney,Australia,-33.8700,151.2100,temperate_humid,16;22;23,Oceania / Pacific,project_geographic_search_anchor
+Cordoba,Argentina,-31.4200,-64.1900,subtropical_wet,22;23;29;30,South America,project_geographic_search_anchor
+Kano,Nigeria,12.0000,8.5200,tropical_dry,17;18;32,Africa / Indian Ocean,project_geographic_search_anchor
+Iquitos,Peru,-3.7500,-73.2500,tropical_extreme_wet,23;29;30;37;38,South America,project_geographic_search_anchor
+Hierro / Aeropuerto,Spain,27.8167,-17.8833,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Montreal,Canada,45.5000,-73.5700,temperate_humid,8;10;12;16;22;23,North America,project_geographic_search_anchor
+Hanoi,Vietnam,21.0300,105.8500,subtropical_wet,22;23;29;30,Asia,project_geographic_search_anchor
+Da Nang,Vietnam,16.0500,108.2000,tropical_extreme_wet,23;29;30;37;38,Asia,project_geographic_search_anchor
+Asturias Airport,Spain,43.5500,-6.0333,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Melbourne,Australia,-37.8100,144.9600,temperate_humid,16;22;23,Oceania / Pacific,project_geographic_search_anchor
+Cape Town,South Africa,-33.9200,18.4200,subtropical_wet,22;23;29;30,Africa / Indian Ocean,project_geographic_search_anchor
+Tegucigalpa,Honduras,14.0700,-87.1900,tropical_dry,17;18;32,Central America,project_geographic_search_anchor
+Menorca / Mahon,Spain,39.8667,4.2333,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Halifax,Canada,44.6500,-63.5700,temperate_humid,8;10;12;16;22;23,North America,project_geographic_search_anchor
+Miami,United States,25.7600,-80.1900,subtropical_wet,22;23;29;30,North America,project_geographic_search_anchor
+Khorog,Tajikistan,37.4900,71.5500,cold_highland_desert,1;4;5;6;7;11;12;16,Asia,project_geographic_search_anchor
+Hyderabad,India,17.3900,78.4900,tropical_dry,17;18;32,Asia,project_geographic_search_anchor
+Noumea,New Caledonia,-22.2800,166.4600,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,project_geographic_search_anchor
+Madri-Colmenar,Spain,40.6500,-3.7333,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Auckland,New Zealand,-36.8500,174.7600,temperate_humid,16;22;23,Oceania / Pacific,project_geographic_search_anchor
+Johannesburg,South Africa,-26.2000,28.0400,subtropical_wet,22;23;29;30,Africa / Indian Ocean,project_geographic_search_anchor
+Rio Gallegos,Argentina,-51.6300,-69.2200,cold_highland_desert,6;7;11;12;17;18,South America,project_geographic_search_anchor
+Leticia,Colombia,-4.2100,-69.9400,tropical_extreme_wet,23;29;30;37;38,South America,project_geographic_search_anchor
+Izana,Spain,28.3000,-16.5000,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Sapporo,Japan,43.0600,141.3500,temperate_humid,8;10;12;16;22;23,Asia,project_geographic_search_anchor
+Quetta,Pakistan,30.1800,66.9800,cold_highland_desert,6;7;11;12;17;18,Asia,project_geographic_search_anchor
+Ho Chi Minh City,Vietnam,10.8200,106.6300,tropical_extreme_wet,23;29;30;37;38,Asia,project_geographic_search_anchor
+Uto,Finland,59.7833,21.3833,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+McMurdo Station,Antarctica,-77.8500,166.6700,arctic_tundra,1;2;3;4;5;6;7;8;10,Antarctica / subantarctic,project_geographic_search_anchor
+Wellington,New Zealand,-41.2900,174.7800,temperate_humid,16;22;23,Oceania / Pacific,project_geographic_search_anchor
+Maputo,Mozambique,-25.9700,32.5800,subtropical_wet,22;23;29;30,Africa / Indian Ocean,project_geographic_search_anchor
+Naryn,Kyrgyzstan,41.4300,76.0000,cold_highland_desert,1;4;5;6;7;11;12;16,Asia,project_geographic_search_anchor
+Medan,Indonesia,3.5900,98.6700,tropical_extreme_wet,23;29;30;37;38,Asia,project_geographic_search_anchor
+Aomori,Japan,40.8200,140.7400,temperate_humid,8;10;12;16;22;23,Asia,project_geographic_search_anchor
+Comodoro Rivadavia,Argentina,-45.8700,-67.4800,cold_highland_desert,6;7;11;12;17;18,South America,project_geographic_search_anchor
+Multan,Pakistan,30.1600,71.5200,tropical_dry,17;18;32,Asia,project_geographic_search_anchor
+Papeete,French Polynesia,-17.5400,-149.5700,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,project_geographic_search_anchor
+Durban,South Africa,-29.8600,31.0200,temperate_humid,16;22;23,Africa / Indian Ocean,project_geographic_search_anchor
+Antananarivo,Madagascar,-18.9100,47.5400,subtropical_wet,22;23;29;30,Africa / Indian Ocean,project_geographic_search_anchor
+Punkaharju / Putikko,Finland,61.8000,29.3170,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Mestia,Georgia,43.0400,42.7300,cold_highland_desert,1;4;5;6;7;11;12;16,Asia,project_geographic_search_anchor
+Manila,Philippines,14.6000,120.9800,tropical_extreme_wet,23;29;30;37;38,Asia,project_geographic_search_anchor
+Helsinki Kaisaniemi / Harju,Finland,60.1833,24.9500,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Trelew,Argentina,-43.2500,-65.3100,cold_highland_desert,6;7;11;12;17;18,South America,project_geographic_search_anchor
+Balikpapan,Indonesia,-1.2700,116.8300,tropical_extreme_wet,23;29;30;37;38,Asia,project_geographic_search_anchor
+Hihifo Ile Wallis,France,-13.2333,-176.1667,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Kandahar,Afghanistan,31.6100,65.7100,tropical_dry,17;18;32,Asia,project_geographic_search_anchor
+Rarotonga,Cook Islands,-21.2200,-159.7700,tropical_extreme_wet,23;29;30;37;38,Oceania / Pacific,project_geographic_search_anchor
+Lille,France,50.5667,3.1000,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+"Aspen, Colorado",United States,39.1900,-106.8200,cold_highland_desert,1;4;5;6;7;11;12;16,North America,project_geographic_search_anchor
+Juba,South Sudan,4.8600,31.5700,tropical_dry,17;18;32,Africa / Indian Ocean,project_geographic_search_anchor
+Bastia,France,42.5500,9.4833,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Cebu,Philippines,10.3200,123.9000,tropical_extreme_wet,23;29;30;37;38,Asia,project_geographic_search_anchor
+La Hague,France,49.7167,-1.9333,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Aktau,Kazakhstan,43.6500,51.1700,cold_highland_desert,6;7;11;12;17;18,Asia,project_geographic_search_anchor
+Flores,Guatemala,16.9300,-89.8900,tropical_dry,17;18;32,Central America,project_geographic_search_anchor
+Manado,Indonesia,1.4900,124.8400,tropical_extreme_wet,23;29;30;37;38,Asia,project_geographic_search_anchor
+Mont Aigoual,France,44.1167,3.5833,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Tehran,Iran,35.6900,51.3900,tropical_dry,17;18;32,Asia,project_geographic_search_anchor
+Camborne,United Kingdom,50.2167,-5.3167,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Kalgoorlie,Australia,-30.7500,121.4700,cold_highland_desert,6;7;11;12;17;18,Oceania / Pacific,project_geographic_search_anchor
+Lodwar,Kenya,3.1200,35.6000,tropical_dry,17;18;32,Africa / Indian Ocean,project_geographic_search_anchor
+Georgetown,Guyana,6.8000,-58.1600,tropical_extreme_wet,23;29;30;37;38,South America,project_geographic_search_anchor
+Davao,Philippines,7.0700,125.6100,tropical_extreme_wet,23;29;30;37;38,Asia,project_geographic_search_anchor
+Banff,Canada,51.1800,-115.5700,cold_highland_desert,1;4;5;6;7;11;12;16,North America,project_geographic_search_anchor
+Ambon,Indonesia,-3.7000,128.1800,tropical_extreme_wet,23;29;30;37;38,Asia,project_geographic_search_anchor
+Dire Dawa,Ethiopia,9.5900,41.8700,tropical_dry,17;18;32,Africa / Indian Ocean,project_geographic_search_anchor
+"Reno, Nevada",United States,39.5300,-119.8100,cold_highland_desert,6;7;11;12;17;18,North America,project_geographic_search_anchor
+Dodoma,Tanzania,-6.1800,35.7500,tropical_dry,17;18;32,Africa / Indian Ocean,project_geographic_search_anchor
+Paramaribo,Suriname,5.8700,-55.1700,tropical_extreme_wet,23;29;30;37;38,South America,project_geographic_search_anchor
+Heraklion Airport,Greece,35.3333,25.1833,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Jeddah,Saudi Arabia,21.4900,39.1900,tropical_dry,11;12;17;18;32,Asia,project_geographic_search_anchor
+Phnom Penh,Cambodia,11.5700,104.9200,tropical_extreme_wet,23;29;30;37;38,Asia,project_geographic_search_anchor
+Thessaloniki Airport,Greece,40.5167,22.9667,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Walvis Bay,Namibia,-22.9600,14.5000,cold_highland_desert,6;7;11;12;17;18,Africa / Indian Ocean,project_geographic_search_anchor
+Merida,Mexico,20.9700,-89.6200,tropical_dry,17;18;32,North America,project_geographic_search_anchor
+Kerkyra Airport,Greece,39.6167,19.9167,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Salt Lake City,United States,40.7600,-111.8900,cold_highland_desert,6;7;11;12;17;18,North America,project_geographic_search_anchor
+Garissa,Kenya,-0.4500,39.6400,tropical_dry,17;18;32,Africa / Indian Ocean,project_geographic_search_anchor
+Honolulu,United States,21.3100,-157.8600,tropical_extreme_wet,23;29;30;37;38,North America,project_geographic_search_anchor
+Samos Airport,Greece,37.7000,26.9167,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Livingstone,Zambia,-17.8400,25.8500,tropical_dry,17;18;32,Africa / Indian Ocean,project_geographic_search_anchor
+Cayenne,French Guiana,4.9400,-52.3300,tropical_extreme_wet,23;29;30;37;38,South America,project_geographic_search_anchor
+Vientiane,Laos,17.9800,102.6300,tropical_extreme_wet,23;29;30;37;38,Asia,project_geographic_search_anchor
+Cozzo Spadaro,Italy,36.6833,15.1333,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Cancun,Mexico,21.1600,-86.8500,tropical_dry,17;18;32,North America,project_geographic_search_anchor
+Dobbiaco,Italy,46.7333,12.2167,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Gaborone,Botswana,-24.6500,25.9100,tropical_dry,17;18;32,Africa / Indian Ocean,project_geographic_search_anchor
+Pisa / S. Giusto,Italy,43.6833,10.3833,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Bulawayo,Zimbabwe,-20.1500,28.5800,tropical_dry,17;18;32,Africa / Indian Ocean,project_geographic_search_anchor
+Kisangani,Democratic Republic of the Congo,0.5200,25.1900,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,project_geographic_search_anchor
+Villahermosa,Mexico,17.9900,-92.9300,tropical_dry,17;18;32,North America,project_geographic_search_anchor
+Ouarzazate,Morocco,30.9333,-6.9000,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Africa / Indian Ocean,project_station_metadata_anchor
+Windhoek,Namibia,-22.5600,17.0800,tropical_dry,17;18;32,Africa / Indian Ocean,project_geographic_search_anchor
+Tanger Aerodrome,Morocco,35.7333,-5.9000,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Africa / Indian Ocean,project_station_metadata_anchor
+Tete,Mozambique,-16.1600,33.5900,tropical_dry,17;18;32,Africa / Indian Ocean,project_geographic_search_anchor
+Mbandaka,Democratic Republic of the Congo,0.0500,18.2600,tropical_extreme_wet,23;29;30;37;38,Africa / Indian Ocean,project_geographic_search_anchor
+Kenitra,Morocco,34.3000,-6.6000,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Africa / Indian Ocean,project_station_metadata_anchor
+Karachi,Pakistan,24.8600,67.0100,tropical_dry,11;12;17;18;32,Asia,project_geographic_search_anchor
+Midelt,Morocco,32.6833,-4.7333,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Africa / Indian Ocean,project_station_metadata_anchor
+Acapulco,Mexico,16.8500,-99.9000,tropical_dry,17;18;32,North America,project_geographic_search_anchor
+Essaouira,Morocco,31.5167,-9.7833,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Africa / Indian Ocean,project_station_metadata_anchor
+Upington,South Africa,-28.4600,21.2400,tropical_dry,17;18;32,Africa / Indian Ocean,project_geographic_search_anchor
+Aioun El Atrouss,Mauritania,16.7000,-9.6000,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Africa / Indian Ocean,project_station_metadata_anchor
+Petrolina,Brazil,-9.3900,-40.5000,tropical_dry,17;18;32,South America,project_geographic_search_anchor
+Nouadhibou,Mauritania,20.9333,-17.0333,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Africa / Indian Ocean,project_station_metadata_anchor
+Jaisalmer,India,26.9200,70.9000,tropical_dry,11;12;17;18;32,Asia,project_geographic_search_anchor
+Veracruz,Mexico,19.1700,-96.1300,tropical_extreme_wet,23;29;30;37;38,North America,project_geographic_search_anchor
+Caracas,Venezuela,10.4800,-66.9000,tropical_dry,17;18;32,South America,project_geographic_search_anchor
+Torungen Fyr,Norway,58.4000,8.8000,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Maracaibo,Venezuela,10.6500,-71.6100,tropical_dry,17;18;32,South America,project_geographic_search_anchor
+Jan Mayen,Norway,70.9333,-8.6667,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Fokstua Ii,Norway,62.1167,9.2833,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Funchal,Portugal,32.6333,-16.9000,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Braganca,Portugal,41.8000,-6.7333,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Flores Acores,Portugal,39.4500,-31.1333,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Faro / Aeroporto,Portugal,37.0167,-7.9667,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Visby Airport,Sweden,57.6667,18.3500,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Stora Spaansberget Spånsfäb,Sweden,60.3822,15.1406,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Holmon,Sweden,63.8069,20.8644,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Europe / North Atlantic,project_station_metadata_anchor
+Podor,Senegal,16.6500,-14.9667,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Africa / Indian Ocean,project_station_metadata_anchor
+Kedougou,Senegal,12.5667,-12.2167,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Africa / Indian Ocean,project_station_metadata_anchor
+Saint-Louis,Senegal,16.0500,-16.4500,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Africa / Indian Ocean,project_station_metadata_anchor
+Gabes,Tunisia,33.8833,10.1000,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Africa / Indian Ocean,project_station_metadata_anchor
+Tunis-Carthage,Tunisia,36.8333,10.2333,supplementary_station_anchor,1;2;3;4;5;6;7;8;10;11;12;16;17;18;22;23;29;30;32;37;38,Africa / Indian Ocean,project_station_metadata_anchor

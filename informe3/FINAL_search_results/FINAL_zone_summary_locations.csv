@@ -1,0 +1,39 @@
+zone,zone_name,stations,missing_to_10
+1,Desierto polar,34,0
+2,Tundra seca,0,10
+3,Tundra húmeda,7,3
+4,Tundra muy húmeda,9,1
+5,Tundra pluvial,7,3
+6,Desierto boreal,1,9
+7,Matorral boreal seco,13,0
+8,Bosque boreal húmedo,44,0
+9,Bosque boreal muy húmedo,51,0
+10,Bosque boreal pluvial,23,0
+11,Desierto templado frío,4,6
+12,Matorral templado frío,13,0
+13,Estepa templada fría,39,0
+14,Bosque húmedo templado frío,125,0
+15,Bosque muy húmedo templado frío,77,0
+16,Bosque pluvial templado frío,29,0
+17,Desierto templado cálido,14,0
+18,Matorral xerófilo templado cálido,21,0
+19,Matorral espinoso templado cálido,40,0
+20,Bosque seco templado cálido,49,0
+21,Bosque húmedo templado cálido,50,0
+22,Bosque muy húmedo templado cálido,7,3
+23,Bosque pluvial templado cálido,0,10
+24,Desierto subtropical,23,0
+25,Matorral xerófilo subtropical,19,0
+26,Floresta espinosa subtropical,26,0
+27,Bosque seco subtropical,52,0
+28,Selva húmeda subtropical,60,0
+29,Selva muy húmeda subtropical,11,0
+30,Selva pluvial subtropical,2,8
+31,Desierto tropical,25,0
+32,Matorral xerófilo tropical,11,0
+33,Floresta espinosa tropical,11,0
+34,Bosque muy seco tropical,32,0
+35,Bosque seco tropical,104,0
+36,Selva húmeda tropical,102,0
+37,Selva muy húmeda tropical,12,0
+38,Selva pluvial tropical,1,9
