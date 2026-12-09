@@ -83,4 +83,5 @@ informe2/
 ├── PaletaZonasVida.csv
 ├── README.md
 └── sistemas.py
+└── informe2_cra.pdf
 ```
